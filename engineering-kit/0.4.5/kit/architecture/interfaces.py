@@ -1,4 +1,4 @@
-"""Materialize the V9 port table, and verify both inline SVG and exported SVG."""
+"""Materialize the workflow port table, and verify both inline SVG and exported SVG."""
 from pathlib import Path
 from xml.etree import ElementTree as ET
 import json
@@ -25,7 +25,7 @@ def interface_text(d):
     rows=ports(d)
     def edges(prefix):
         return table(["边","出端 → 入端","载荷","条件","关系","回路","转交角色"],[r for r in rows if r[0].startswith(prefix)])
-    out=["# V9.1 协作与科研接口","","端口在所属节点内唯一。按工单选用步骤，方向从左栏的出端指向右端的入端。图中的分叉不要求开启全部支线。",""]
+    out=["# Synapse v0.4.5 协作与科研接口","","端口在所属节点内唯一。按工单选用步骤，方向从左栏的出端指向右端的入端。图中的分叉不要求开启全部支线。",""]
     out.extend("- "+k+" · "+v+"。" for k,v in d["relations"].items())
     out+=["","## 跨图交接","",*edges("X"),"",
         "X01 由总控交给研究子线。工单给出任务、目标版本、轮次、分支、调用号、问题、可用来源、权限引用与预算。研究工单独立于正式产品接口。","",
@@ -43,7 +43,7 @@ def interface_text(d):
         "## 显式回路",""]
     out.extend("- "+l["id"]+" · "+l["reason"]+"。"+l["stop"]+"。" for l in d["loops"])
     c=d["contract"]
-    out+=["","## 工单字段与状态","", "项目由母版 "+c["kit"]+" 生成。绑定的轮次为正整数。字段和交接说明见 [工作协议](PROTOCOL.md)。",""]
+    out+=["","## 工单字段与状态","", "项目由工程模板生成，所用模板版本以该项目的实际记录为准。绑定的轮次为正整数。字段和交接说明见 [工作协议](PROTOCOL.md)。",""]
     for k in ("binding","intent","checkpoint","provisional","study","explore","signals","classes"):
         out.append("- "+k+"　"+" / ".join(c[k]))
     out+=[""]+["- "+k+"　"+" / ".join(v) for k,v in c["states"].items()]

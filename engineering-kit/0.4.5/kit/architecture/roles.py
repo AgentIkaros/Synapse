@@ -1,4 +1,4 @@
-"""V9 single-role contract checks. Synthetic read-only examples, no work dispatcher."""
+"""Workflow single-role contract checks. Synthetic read-only examples, no work dispatcher."""
 import json
 from pathlib import Path
 import re

@@ -169,7 +169,7 @@ def prepare(jobfile, scopefile, request, choice, dest, prompt, readback_only=Fal
         if 'TASK.md' in line:
             line = '交接、恢复先核 ORDER.json 与当前工单、上级和有效权限。缺项只报直属上级，禁止沿用旧单或加载全部技能。'
         if 'kit.py work' in line:
-            line = '设计架构由受信任母版在已授权条件下调用既定图工具，缺许可或样式校验失败就回报，不另画替代。'
+            line = '设计架构由受信任模板在已授权条件下调用既定图工具，缺许可或样式校验失败就回报，不另画替代。'
         scoped.append(line)
     header = '\n'.join(scoped)
     text = header.rstrip() + '\n\n' + body

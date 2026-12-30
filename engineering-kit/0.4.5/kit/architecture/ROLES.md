@@ -1,4 +1,4 @@
-# V9 岗位两阶段契约
+# 岗位两阶段契约
 
 Always On Agent（常驻助手）在项目岗位表之外。每个项目各有自己的 P0。转达需求与结果不会改变原授权。分工示意见[对话拓扑](03-conversation-topology.png)。
 
@@ -49,6 +49,6 @@ assert roles.inspect_role(doc, case, phase="join")["missing"] == ["P1", "P2"]
 
 示例成本为合成整数单位，时刻为示例秒。宿主须独立核实授权、实际写入者和资源别名、身份、版本、证据与校差结果。程序只读取本目录图例和内存中的合成快照，不做调度、身份鉴别、生产验权、消息发送或发布。
 
-轮次 round 使用正整数。上游、独审与回执必须逐项同类型匹配。工单字段见 [V9 协议](PROTOCOL.md)。
+轮次 round 使用正整数。上游、独审与回执必须逐项同类型匹配。工单字段见 [工作协议](PROTOCOL.md)。
 
 明示 task、round、version 和 versions 限制必须全部匹配。先行稿的弃用成本使用 discard_cost。

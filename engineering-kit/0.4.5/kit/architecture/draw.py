@@ -88,7 +88,7 @@ def cross(k,which):
     labels.append((k,x+(-22 if anchor=="l" else 22),label_y,anchor))
 def legend(which):
     txt(76,92,("01   通用协作与并行验收" if which=='E' else "02   科研探索与验证"),62,ink,760,"start")
-    txt(78,148,"V9.1    /    母版 0.4.1 · 离线设计    ·    边号   出端→入端   载荷    /    线下为通过条件",27,quiet,500,"start")
+    txt(78,148,"Synapse v0.4.5    ·    边号   出端→入端   载荷    /    线下为通过条件",27,quiet,500,"start")
     for j,(kind,name) in enumerate([('control','派工与回报'),('soft','软依赖 · 可先做'),('data','硬依赖 · 到步核验'),('permission','授权与限制'),('status','只读旁路')]):
         x=1742+j*476
         path(f"M{x} 78h110",colored[kind],4.6,attr=f'marker-end="url(#{kind})"'+(' stroke-dasharray="5 11"' if kind=='status' else (' stroke-dasharray="17 10"' if kind=='soft' else '')))
@@ -99,7 +99,7 @@ def legend(which):
 def footer(t):
     path("M76 2780H4244",faint,2)
     txt(77,2845,t,29,ink,580,'start')
-    txt(4244,2845,'V9.1    /    离线设计    ·    '+credit,25,quiet,570,'end')
+    txt(4244,2845,'Synapse v0.4.5    ·    '+credit,25,quiet,570,'end')
 def note(x,y,h,lines):
     txt(x,y,h,32,ink,685,"start")
     for i,l in enumerate(lines):txt(x,y+53+i*46,l,26,quiet,500,"start")
@@ -143,7 +143,8 @@ def research():
     footer("每一步都受安全、伦理、法律和授权约束。证伪可停一支，保留原目标。没有可行验证或预算用尽时，写清未知和怎样才能再查。")
 def draw(which):
     global S,seen,labels
-    S=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Noto Sans SC, Microsoft YaHei UI, sans-serif">']
+    title = "Synapse v0.4.5 · " + ("通用协作与并行验收" if which == "E" else "科研探索与验证")
+    S=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Noto Sans SC, Microsoft YaHei UI, sans-serif" role="img" aria-labelledby="chart-title"><title id="chart-title">{title}</title>']
     seen=set();labels=[]
     S.append('<defs>')
     for key,col in colored.items():S.append(f'<marker id="{key}" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="{col}" d="M0 0L6 3L0 6Z"/></marker>')
@@ -168,6 +169,6 @@ def draw(which):
     name='01-collaboration' if which=='E' else '02-research'
     svg='\n'.join(S)
     (root/(name+'.svg')).write_text(svg,encoding='utf8')
-    (root/(name+'.html')).write_text('<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>V9.1</title><style>body{margin:0}svg{display:block;width:100%;height:auto}</style><body>'+svg+'</body></html>',encoding='utf8')
+    (root/(name+'.html')).write_text('<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>'+title+'</title><style>body{margin:0}svg{display:block;width:100%;height:auto}</style><body>'+svg+'</body></html>',encoding='utf8')
 if __name__=='__main__':
     for name in 'ER':draw(name)

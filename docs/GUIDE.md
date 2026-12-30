@@ -5,11 +5,11 @@
 使用前请自行核对[许可第 10 条](../LICENSE)及适用条文，确认智能体、模型和已启用的自动回退均符合要求。不要让未经确认的工具先读项目材料来判断能否读取。  
 Before sharing any project material, check [Section 10](../LICENSE), your agent, model and enabled fallbacks yourself.
 
-母版与架构图设计 · [AgentIkaros](https://github.com/AgentIkaros)
+模板与架构图设计 · [AgentIkaros](https://github.com/AgentIkaros)
 
 Synapse 用于在本地创建模块化工程、准备有范围和验收要求的 Swarm 工单，并查看协作、研究与知识图谱的离线示例。它提供工程文件、规则和检查入口；真实执行环境、人员授权与外部服务由使用者另行配置。
 
-上述署名限于母版与架构图设计，不代表全部实现、第三方代码或参考资料均归同一作者所有。详见[署名范围](../engineering-kit/0.4.5/kit/architecture/CREDITS.md)与[第三方清单](THIRD-PARTY.md)。
+上述署名限于模板与架构图设计，不代表全部实现、第三方代码或参考资料均归同一作者所有。详见[署名范围](../engineering-kit/0.4.5/kit/architecture/CREDITS.md)与[第三方清单](THIRD-PARTY.md)。
 
 **Synapse v0.4.5。** 本项目有权许可的自有部分已由 AgentIkaros 正式采纳 Synapse Restricted Source License 1.0 / Synapse 限制性源码许可 1.0。它是独立限制性源码许可；先阅读[许可与使用边界](#许可与使用边界)及完整条文，再按条件使用。
 
@@ -234,7 +234,7 @@ See [AGENTS.md](../AGENTS.md) for the agent entry point. After initialization, f
 
 - 默认离线。准备工单、选择模板和本地回读均不授予派发、真实执行、外部系统写入或发布权限。路由的宿主、型号、档位与额度只演示兼容协议，不能据此认定真实能力、账户、许可或可用余额。
 - 角色、写入范围和验收须分别明确。使用 Google Antigravity 的任务须有非作者独立审查者，逐项核实主张与原始来源的真实支持；链接可打开、结构检查通过均不等于语义审查通过。无引用也需确认是否遗漏应引事实。详见[来源审查](SOURCE-REVIEW.md)。
-- 原生 `--files` 接收任务、批准数组与能力数组，各文件仍限 64 KiB；仅程序生成的 `ORDER.json` 与对应读回上限为 128 KiB。各入口的范围清单、事件和审批限制仍按其原有协议执行；既有工单须用原母版与原授权复核，勿在进行中的任务中混用母版。未知结果先对账，不能依据旧通知或矛盾证据推定已完成。
+- 原生 `--files` 接收任务、批准数组与能力数组，各文件仍限 64 KiB；仅程序生成的 `ORDER.json` 与对应读回上限为 128 KiB。各入口的范围清单、事件和审批限制仍按其原有协议执行；既有工单须用原模板与原授权复核，勿在进行中的任务中混用模板。未知结果先对账，不能依据旧通知或矛盾证据推定已完成。
 - 知识库范围同样约束关系图；来源变化、缺失或无快照时须重新审查。元数据提示不能发现所有内容变化。`show` 按归一化摘要及标题定位；缺失或不唯一时不承诺精确行号。先 `validate` 并核原文，再在获准范围内 `build`。拒绝旧缓存不等于收回已导出的原文、网页或历史产物。
 - 本包研究、恢复、记忆及交换演示使用合成数据。固定轮次演示、`study` / `explore` 与自适应研究是不同入口；真实模型驱动需要获准环境和独立审查，`--dry` 也可能写文件。测试与旧版说明不能替代实际环境验收。
 - 可选的图件重渲染需要使用者提供 Node.js、`playwright-core` 与浏览器等工具；可用 `PLAYWRIGHT_CORE`、`EDGE_BIN` 指定本地路径。LaTeX、字体及模型服务等不是默认随包依赖，不同字体可能改变排版。系统字体文件未随包分发。

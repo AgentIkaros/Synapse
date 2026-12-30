@@ -1,4 +1,4 @@
-"""Render extra job labels on the authorized V9.1 SVG. All connections and coordinates are immutable."""
+"""Render extra job labels on the bundled workflow SVG. All connections and coordinates are immutable."""
 from pathlib import Path
 import json,html,re,sys
 HERE=Path(__file__).resolve().parent
@@ -18,11 +18,14 @@ def build():
                 return head+k+' · '+html.escape(b['tag'])+'</text>'
             svg,count=re.subn(anchor,replace,svg,count=1,flags=re.S)
             if count!=1:raise ValueError(k)
-        markup='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>节点工单 · '+family+'</title><style>body{margin:0}svg{display:block;width:100%;height:auto}</style></head><body>'+svg+'</body></html>'
+        title = "Synapse v0.4.5 · " + ("协作工单图" if family == "E" else "科研工单图")
+        svg, count = re.subn(r'(<title id="chart-title">)[^<]+</title>', r'\g<1>' + title + '</title>', svg, count=1)
+        if count != 1: raise ValueError("missing workflow title")
+        markup='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>'+title+'</title><style>body{margin:0}svg{display:block;width:100%;height:auto}</style></head><body>'+svg+'</body></html>'
         outputs[name+'.html']=markup
     credit_path=HERE.parent/'architecture'/'credit.json'
     by=json.loads(credit_path.read_text("utf-8-sig"))["by"] if credit_path.is_file() else "AgentIkaros"
-    lines=['# 节点工单索引','','母版 0.4.5 · 架构 V9.1 · '+by+'。节点旁的短标签说明用途。开放步骤仅为准备本轮材料，主机授权和独审另行核实。下表与两张图均由 bindings.json 生成。','',
+    lines=['# 节点工单索引','','Synapse v0.4.5 · '+by+'。节点旁的短标签说明用途。开放步骤仅为准备本轮材料，主机授权和独审另行核实。下表与两张图均由 bindings.json 生成。','',
            '| 节点与工作 | 可用岗位 | 必需操作 | 可选操作 |','|---|---|---|---|']
     for k,b in mapping.items():
         lines.append('| '+' | '.join([k+' '+nodes[k]['title'],'、'.join(b['posts']) or '不派单',b['required'] or b['tag'],'、'.join(b['options']) or '无'])+' |')

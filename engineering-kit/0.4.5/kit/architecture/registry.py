@@ -35,7 +35,7 @@ def checked():
     return doc
 
 def card(c):
-    lines=["## 母版 "+c["kit"]+" · V"+c["edition"]+" 交接字段","",
+    lines=["## Synapse v0.4.5 · 交接字段","",
            "按涉及的阶段填写。证据给脱敏引用，原文与推断分开。未用的研究项可省略。",""]
     lines.extend("- "+label+"　"+" / ".join(c[k]) for k,label in NAMES.items())
     lines+=["","工作状态分开记录，不能用接单、计划或归档推定完成。",""]
@@ -51,7 +51,7 @@ def prompt(name,role):
     need(role in c["platforms"].get(name,[]),"unapproved role")
     positions=[r["id"]+" "+r["name"] for r in doc["roles"] if r["id"] in c["roles"][role]]
     return "\n".join([
-        "## 母版 "+c["kit"]+" · 架构 V"+c["edition"]+" · "+role,
+        "## Synapse 工程模板 · "+role,
         "本职责可对应"+"、".join(positions)+"。按工单只接获派岗位。P8 核权与 P9 发布由宿主另行指定。",
         "沿 E02 回读目标、交付、边界和验收，推断另列。明确先对齐则到 E20 复述等待。恢复从 E27 取最新同任务记录，现行指令优先，历史不授予权限。在途先核原单。",
         "E04 允许并行准备。E06 只卡关联核验，草稿未验不计完成。E22 汇合同版必需项后复测，E07 非作者独审，E15 复核已有许可和真实限制。",

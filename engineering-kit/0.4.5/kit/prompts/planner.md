@@ -13,5 +13,5 @@
 
 ## 离线工具调用约束
 
-- 使用母版离线工单时，从受信发行根下的 `engineering-kit/0.4.5/kit/` 运行 `python -I -B -X utf8 kit.py work JOB DEST`，将 `JOB` 和 `DEST` 替换为已获准的输入目录和全新独立输出目录。由 `architecture` 事件选择固定图工具，出图后读取 `projection.json` 与 `receipt.json` 核对结果。缺少宿主许可、图工具或样式校验失败时报告具体缺口，不手绘替代。
+- 使用模板中的离线工单时，从受信发行根下的 `engineering-kit/0.4.5/kit/` 运行 `python -I -B -X utf8 kit.py work JOB DEST`，将 `JOB` 和 `DEST` 替换为已获准的输入目录和全新独立输出目录。由 `architecture` 事件选择固定图工具，出图后读取 `projection.json` 与 `receipt.json` 核对结果。缺少宿主许可、图工具或样式校验失败时报告具体缺口，不手绘替代。
 - 禁止用“应该/大概”替代可测门槛。

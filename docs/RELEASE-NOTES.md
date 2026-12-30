@@ -24,7 +24,7 @@ Synapse 能在本地创建工程，把任务整理成写明职责、允许改动
 
 ## 分享前
 
-AgentIkaros 有权许可的自有部分适用 [Synapse Restricted Source License 1.0](../LICENSE)。再分发时按第 4 条和第 10 条附完整英文许可，明确提示并传递使用限制。请保留[来源及归属](THIRD-PARTY.md#来源及归属)列出的版权、许可和必要声明。[第三方材料](THIRD-PARTY.md)保留独立权利和原许可。[设计署名](../engineering-kit/0.4.5/kit/architecture/CREDITS.md)限母版与架构图。另见[使用边界](GUIDE.md#许可与使用边界)和[中文译文](LICENSE.zh-CN.md)。
+AgentIkaros 有权许可的自有部分适用 [Synapse Restricted Source License 1.0](../LICENSE)。再分发时按第 4 条和第 10 条附完整英文许可，明确提示并传递使用限制。请保留[来源及归属](THIRD-PARTY.md#来源及归属)列出的版权、许可和必要声明。[第三方材料](THIRD-PARTY.md)保留独立权利和原许可。[设计署名](../engineering-kit/0.4.5/kit/architecture/CREDITS.md)限模板与架构图。另见[使用边界](GUIDE.md#许可与使用边界)和[中文译文](LICENSE.zh-CN.md)。
 
 示例、能力清单和测量值仅供离线演示。发行包不含可登录身份、外部模型、真实业务数据或预配置的运行环境。
 

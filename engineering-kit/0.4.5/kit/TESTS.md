@@ -1,6 +1,6 @@
 # 离线验证口径
 
-以下命令在发行根下的 `engineering-kit/0.4.5/kit/` 运行。工单专项检查和浏览器回归均须[另行运行](assign/README.md)，不包含在 `kit.py test` 中。新架构见 [V9 图和接口表](architecture/README.md)。只对明确允许的项目启用多线。依赖紧密和共用写入的任务按顺序执行，可独立产出的任务才拆分。参考 [多智能体规模与协调研究](https://arxiv.org/abs/2512.08296)、[官方子智能体说明](https://learn.chatgpt.com/docs/agent-configuration/subagents)和[交接机制](https://openai.github.io/openai-agents-python/handoffs/)。图中角色与并发上限是本方案的取舍，实际以授权和可用工具为限。
+以下命令在发行根下的 `engineering-kit/0.4.5/kit/` 运行。工单专项检查和浏览器回归均须[另行运行](assign/README.md)，不包含在 `kit.py test` 中。新架构见 [架构图和接口表](architecture/README.md)。只对明确允许的项目启用多线。依赖紧密和共用写入的任务按顺序执行，可独立产出的任务才拆分。参考 [多智能体规模与协调研究](https://arxiv.org/abs/2512.08296)、[官方子智能体说明](https://learn.chatgpt.com/docs/agent-configuration/subagents)和[交接机制](https://openai.github.io/openai-agents-python/handoffs/)。图中角色与并发上限是本方案的取舍，实际以授权和可用工具为限。
 
 | 命令 | 预期和解释 |
 |---|---|

@@ -4,7 +4,7 @@ import subprocess,sys
 ENTRY=None
 if __name__=='__main__':
     if not ENTRY or not Path(ENTRY).is_file():
-        raise SystemExit('未找到已核准的母版入口。仅向直属上级报告。')
+        raise SystemExit('未找到已核准的模板入口。仅向直属上级报告。')
     cmd=[sys.executable,'-I','-B','-X','utf8',ENTRY,'route',*sys.argv[1:]]
     if sys.platform=='win32':
         # route reads arguments and files only. Relay both streams to the original host.

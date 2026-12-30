@@ -2,7 +2,7 @@
 
 ## 来源及归属
 
-Synapse v0.4.5 基于同版工程模板整理。母版与架构图设计署名为 [AgentIkaros](https://github.com/AgentIkaros)，范围见发行包的 `engineering-kit/0.4.5/kit/architecture/CREDITS.md`。该署名不代表全部组件的权属或授权，也不替使用者的项目署名。图谱示例使用通用样式，示例中的合成数据不能作为事实依据。
+Synapse v0.4.5 基于同版工程模板整理。模板与架构图设计署名为 [AgentIkaros](https://github.com/AgentIkaros)，范围见发行包的 `engineering-kit/0.4.5/kit/architecture/CREDITS.md`。该署名不代表全部组件的权属或授权，也不替使用者的项目署名。图谱示例使用通用样式，示例中的合成数据不能作为事实依据。
 
 AgentIkaros 仅对有权许可的自有部分采用 [Synapse Restricted Source License 1.0](../LICENSE)（`LicenseRef-Synapse-Restricted-1.0`），[中文对照](LICENSE.zh-CN.md)供阅读，以完整英文条文为准。使用前请特别核对第 1、10 和 11 条。许可保留 Apache License 2.0 中未受影响的通用条文，不提供标准 Apache License 2.0 备选授权。
 

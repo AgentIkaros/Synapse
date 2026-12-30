@@ -68,13 +68,13 @@ def wire(i,band,src,dst,coords,category,title,pos,cap="",arrow=True):
     end()
 
 push('<svg xmlns="http://www.w3.org/2000/svg" width="4320" height="2900" viewBox="0 0 4320 2900" font-family="Noto Sans SC, Microsoft YaHei UI, sans-serif" role="img" aria-labelledby="t03 d03">')
-push('<title id="t03">03 对话与分工拓扑</title><desc id="d03">机主通过常驻助手联络各项目总控。工程和科研分支按需并行，独审与作者分离。底部说明轻量、普通并行和需独审任务的组合方式。</desc><defs>')
+push('<title id="t03">Synapse v0.4.5 · 03 对话与分工拓扑</title><desc id="d03">机主通过常驻助手联络各项目总控。工程和科研分支按需并行，独审与作者分离。底部说明轻量、普通并行和需独审任务的组合方式。</desc><defs>')
 for k,c in colors.items():
     push(f'<marker id="{k}" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="{c}" d="M0 0L6 3L0 6Z"/></marker>')
 push('</defs>')
 rect(0,0,4320,2900,bg);rect(0,832,4320,230,"#F0F5EF")
 text(76,92,"03   对话与分工拓扑",62,ink,760)
-text(78,148,"V9.1    /    母版 0.4.1    ·    C 是对话线，P 是岗位，E 与 R 是前两图的工作步骤。",28,quiet,510)
+text(78,148,"Synapse v0.4.5    ·    C 是对话线，P 是岗位，E 与 R 是前两图的工作步骤。",28,quiet,510)
 for j,(k,label) in enumerate([("control","派工与回报"),("soft","可先做的草稿"),("data","同版交接与独审"),("permission","授权与边界")]):
     x=1790+j*550
     path(f"M{x} 78h110",colors[k],4.6,attr=f'marker-end="url(#{k})"'+(' stroke-dasharray="17 10"' if k=="soft" else ''))
@@ -201,7 +201,7 @@ for j,(x,title,t,u) in enumerate(steps):
     if j!=3:path(f'M{x+730} 2569h160',a,4,attr='marker-end="url(#control)"')
 path("M76 2780H4244",faint,2)
 text(78,2845,"机主明确指定项目用 Swarm 时，才在同一主会话内编排子线。并发按实际能力和资源安排，多个顶层对话不能代替 Swarm。",28,ink,570)
-text(4244,2845,"V9.1    /    03    ·    "+credit,25,quiet,570,"end")
+text(4244,2845,"Synapse v0.4.5    ·    "+credit,25,quiet,570,"end")
 push("</svg>")
 svg="\n".join(s)
 (root/(stem+".svg")).write_text(svg,encoding="utf8",newline="\n")
@@ -211,7 +211,7 @@ doc={"edition":contract["edition"],"supplement":"03","kit":contract["kit"],
      "hubs":{"e_dispatch":"C0","r_dispatch":"C0"},"policies":decision_rows,"recovery":[list(x[1:]) for x in steps],
      "binding":contract["binding"],"checkpoint":contract["checkpoint"]}
 (root/(stem+".json")).write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\n",encoding="utf8",newline="\n")
-base='<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>03 对话与分工拓扑 · V9.1</title>'
+base='<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Synapse v0.4.5 · 03 对话与分工拓扑</title>'
 print(len(records),len(links))
 
 page=base+"""<style>

@@ -1,4 +1,4 @@
-"""Read-only V9 verification. Requires only the Python 3.10+ standard library."""
+"""Read-only workflow verification. Requires only the Python 3.10+ standard library."""
 from copy import deepcopy
 import json
 from pathlib import Path

@@ -1,4 +1,4 @@
-# 工程母版 0.4.5 · 离线试用
+# Synapse v0.4.5 工程模板 · 离线试用
 
 <!-- synapse-restricted-license:start -->
 **许可结构。** 这是一份连续编号第 1–11 条的独立限制性源码许可：第 1–9 条保持 Apache License 2.0 的原有顺序，未受影响的英文句段沿用原文，仅在必要处作最小衔接；第 10 条列明禁用主体和行为，第 11 条规定违禁后果与恢复。本许可不等同于 Apache License 2.0，不提供并列或备选授权；中文为同序的非官方全译。合格用户的使用、修改、商用、收费分发和支持等一般权利及原有义务保留；指定集团的现有和未来全部产品、服务、模型、工具及智能体运行框架（Agent Harness）均在禁用技术定义内，不限品牌；框架换独立模型、独立框架接禁用模型均不豁免，未采用受禁组件的独立兼容技术不因此受禁。再分发依第 4 条的通用义务及新增传递段、并结合第 10.8 条，转交完整英文许可、提示第 10 条并向下游传递限制及适用声明；第三方原许可不变。本许可不为普通合格用户本地合规使用增设账号、审批或资格检查；项目守卫与外部功能配置另按说明。
@@ -16,21 +16,19 @@ AgentIkaros 已对其有权许可的本项目自有部分，在 v0.4.5 正式采
 AgentIkaros has formally adopted this license for v0.4.5 for the project-owned portions that AgentIkaros is entitled to license. Copyright holder for those portions: AgentIkaros. Independent third-party rights and licenses remain unchanged. This is one independent restricted source license with continuous sections 1–11, not a parallel standard Apache License 2.0 grant. Section 10 excludes the company group defined in section 1, and anyone acting on their behalf or for their benefit, from using, studying or benefiting from this project. For other eligible users, the restriction concerns each use of this project, not unrelated work. The project must not be read, processed, operated or monitored through excluded technology, or provided to excluded recipients through third-party tools, credits, embedded calls or enabled fallbacks; even a single read-only call is prohibited. Past or present use for unrelated work, purchases, accounts, installed software or supported but unused options do not themselves remove eligibility. Independent tools and models, lawful commercial use and resulting income remain permitted when this project's use is independent and all other conditions are met. Section 11 requires eligibility and explicit written consent from each relevant grantor to restore terminated rights; switching tools does not automatically restore them. Other general duties remain governed by their respective provisions. Read the full license before use. Third-party licenses remain independent. This summary does not alter the rights and limits in the full license or provide access to external services.
 <!-- synapse-restricted-license:end -->
 
-[新版说明与切换](../CHANGES-0.4.5.md) · [输入范围与回报](../kit/INPUTS.md) · 本版回归（旧版记录或专属基准未附）
+[新版说明与切换](../CHANGES-0.4.5.md) · [输入范围与回报](../kit/INPUTS.md)
 
 **[打开项目看板](BOARD.html)**　·　[协作节点工单图](assign/01-work.png)　·　[科研节点工单图](assign/02-study.png)　·　[工单规则与实际入口](assign/README.md)
 
-本版按节点、岗位和本轮产物准备最小指引。新建项目自带本项目的空看板，预览为合成示例。已有架构图 V9.1、通用关系图数据协议保留，专属外观和历史记录不随包。个人总控、机器身份、真实记录和授权系统独立管理。
+本版按节点、岗位和本轮产物准备最小指引。新建项目自带本项目的空看板，预览为合成示例。随包提供架构图和通用关系图数据协议，专属外观和历史记录不随包。个人总控、机器身份、真实记录和授权系统独立管理。
 
-**0.4.4 验证**　本地回归（旧版记录或专属基准未附） · 三版对照与验收（旧版记录或专属基准未附） · [项目板协议](panel/CONTRACT.md) · [通用技能目录](skills/INDEX.md)
+[项目板协议](panel/CONTRACT.md) · [通用技能目录](skills/INDEX.md)
 
 **通用关系图**　[离线演示](atlas/index.html) · [校验和出图](atlas/README.md) · [合成清单](atlas/references.csv)
 
-历史版本见 0.4.3 技能研究（旧版记录或专属基准未附） 和 0.4.2 星图说明（旧版记录或专属基准未附）。
+模板与架构图设计 · [AgentIkaros](https://github.com/AgentIkaros)
 
-母版与架构图设计 · [AgentIkaros](https://github.com/AgentIkaros)
-
-此署名限于母版与架构图设计；全部实现及第三方材料的权属不由该署名推定，详见 [署名范围](architecture/CREDITS.md) 与 [第三方清单](../../../docs/THIRD-PARTY.md)。
+此署名限于模板与架构图设计；全部实现及第三方材料的权属不由该署名推定，详见 [署名范围](architecture/CREDITS.md) 与 [第三方清单](../../../docs/THIRD-PARTY.md)。
 
 机主 → Always On Agent（常驻助手） → 各项目总控 → 项目内分工。常驻助手可替换。项目总控各自负责本项目的计划、分工与验收。子线按原路径交回，同一条对话可承担多个相容岗位。
 
@@ -38,7 +36,7 @@ AgentIkaros has formally adopted this license for v0.4.5 for the project-owned p
 
 [协作逻辑图](architecture/01-collaboration.png) · [科研逻辑图](architecture/02-research.png) · [对话与分工](architecture/03-conversation-topology.html) · [工作图](blueprint/README.md) · [选型规则](routing/README.md) · [恢复与 5/5 处置](RECOVERY.md) · [实验口径](TESTS.md)
 
-[架构索引 V9](architecture/README.md) · [运行中探索](architecture/explore/README.md) · [研究取舍](architecture/sources/README.md) · [版本决策](architecture/DECISIONS.md)
+[架构索引](architecture/README.md) · [运行中探索](architecture/explore/README.md) · [研究取舍](architecture/sources/README.md) · [工程约定](architecture/DECISIONS.md)
 
 ## 五分钟试用
 

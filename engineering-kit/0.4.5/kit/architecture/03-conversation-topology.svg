@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="4320" height="2900" viewBox="0 0 4320 2900" font-family="Noto Sans SC, Microsoft YaHei UI, sans-serif" role="img" aria-labelledby="t03 d03">
-<title id="t03">03 对话与分工拓扑</title><desc id="d03">机主通过常驻助手联络各项目总控。工程和科研分支按需并行，独审与作者分离。底部说明轻量、普通并行和需独审任务的组合方式。</desc><defs>
+<title id="t03">Synapse v0.4.5 · 03 对话与分工拓扑</title><desc id="d03">机主通过常驻助手联络各项目总控。工程和科研分支按需并行，独审与作者分离。底部说明轻量、普通并行和需独审任务的组合方式。</desc><defs>
 <marker id="control" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#176755" d="M0 0L6 3L0 6Z"/></marker>
 <marker id="data" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#435E87" d="M0 0L6 3L0 6Z"/></marker>
 <marker id="soft" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#327774" d="M0 0L6 3L0 6Z"/></marker>
@@ -8,7 +8,7 @@
 <rect x="0" y="0" width="4320" height="2900" rx="0" fill="#FCFBF7" stroke="none" stroke-width="0"/>
 <rect x="0" y="832" width="4320" height="230" rx="0" fill="#F0F5EF" stroke="none" stroke-width="0"/>
 <text x="76" y="92" font-size="62" font-weight="760" fill="#162F32" text-anchor="start">03   对话与分工拓扑</text>
-<text x="78" y="148" font-size="28" font-weight="510" fill="#405D61" text-anchor="start">V9.1    /    母版 0.4.1    ·    C 是对话线，P 是岗位，E 与 R 是前两图的工作步骤。</text>
+<text x="78" y="148" font-size="28" font-weight="510" fill="#405D61" text-anchor="start">Synapse v0.4.5    ·    C 是对话线，P 是岗位，E 与 R 是前两图的工作步骤。</text>
 <path d="M1790 78h110" stroke="#176755" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
 <text x="1926" y="87" font-size="28" font-weight="650" fill="#176755" text-anchor="start">派工与回报</text>
 <path d="M2340 78h110" stroke="#327774" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#soft)" stroke-dasharray="17 10"/>
@@ -371,5 +371,5 @@
 <text x="3348" y="2694" font-size="28" font-weight="510" fill="#162F32" text-anchor="start">按当前授权续做，结果不明先对账。</text>
 <path d="M76 2780H4244" stroke="#D6E1DB" stroke-width="2" fill="none" stroke-linejoin="round" />
 <text x="78" y="2845" font-size="28" font-weight="570" fill="#162F32" text-anchor="start">机主明确指定项目用 Swarm 时，才在同一主会话内编排子线。并发按实际能力和资源安排，多个顶层对话不能代替 Swarm。</text>
-<text x="4244" y="2845" font-size="25" font-weight="570" fill="#405D61" text-anchor="end">V9.1    /    03    ·    AgentIkaros</text>
+<text x="4244" y="2845" font-size="25" font-weight="570" fill="#405D61" text-anchor="end">Synapse v0.4.5    ·    AgentIkaros</text>
 </svg>

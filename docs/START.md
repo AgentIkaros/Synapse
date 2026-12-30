@@ -172,7 +172,7 @@
 | `tools/configure.py` | [一句话配置](GUIDE.md#一句话配置)。`plan` 只读生成方案，明确确认后用 `apply` 在同级新目录配置工程 |
 | `tools/scaffold.py`、`tools/new_project.ps1` | 手动新建工程的 Python 入口和可选 PowerShell 包装入口。不要用维护工具接管已有项目 |
 | `tools/smoke.py`、`tools/accept.py` | 冒烟检查与独立验收。验收默认用 Python 和 `--no-git`，显式选 `--powershell` 才按现有执行策略运行包装器。 |
-| `tools/sync_instance.py` | 同版生成工程仅做只读结构核对。只有同版母版之间可显式修复缺失的守卫副本，不覆盖差异文件。不可用于原地升级。 |
+| `tools/sync_instance.py` | 同版生成工程仅做只读结构核对。只有同版模板之间可显式修复缺失的守卫副本，不覆盖差异文件。不可用于原地升级。 |
 | `tools/test_sync_instance.py` | 从发行根单独运行 `python -I -B -X utf8 tools/test_sync_instance.py`。只使用临时合成项目和模板副本，临时目录须位于套件和 Git 工作树之外。`tools/run_tests.py` 不包含这项检查。 |
 | `template/` | 被复制的正本。想提前知道新项目里会有什么，可以看，不要改 |
 | `legacy/` | 独立对照说明、工单和知识库评估工具 |

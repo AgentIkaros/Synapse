@@ -38,7 +38,7 @@ def profile(name):
 def prompt(name,role="executor"):
     profile(name)
     if name!="astra" and role!="executor":raise ValueError("This profile is limited to execution")
-    contract=registry.prompt(name,role).replace("## 母版 ","## 架构契约源版 ",1)
+    contract=registry.prompt(name,role)
     return "\n\n".join([read("COMMON.md").strip(),contract,read(f"adapters/{name}/PROMPT.md").strip(),portal.roles_text(role)])+"\n"
 
 def modules():
@@ -66,7 +66,7 @@ def init(name,dest,role="executor",project=None,title=None,sample=False,requeste
           "本目录不包含既有项目的保护规则或运行时守卫，不得用来覆盖旧项目。科研或调研关系可视化按 atlas/README.md 执行，生成独立离线页。\n"}
     files=registry.export()
     files["INPUTS.md"]=(ROOT/"INPUTS.md").read_bytes()
-    data["USAGE.md"]+="\n双击 BOARD.html 查看项目快照。空板只接受本项目导入，初始数据在 board/initial.json。演示与实际快照分开。节点工单图见 architecture/01-work.png 和 architecture/02-study.png，按 architecture/steps.md 选本步，派工从可信母版 route --order 进入。\n"
+    data["USAGE.md"]+="\n双击 BOARD.html 查看项目快照。空板只接受本项目导入，初始数据在 board/initial.json。演示与实际快照分开。节点工单图见 architecture/01-work.png 和 architecture/02-study.png，按 architecture/steps.md 选本步，派工请使用可信模板中的 `route --order` 入口。\n"
     files.update(atlas.export())
     files.update(select_skills.export(role))
     files.update(viewer.export(project,title,sample))

@@ -1,4 +1,4 @@
-# V9.1 协作与科研接口
+# Synapse v0.4.5 协作与科研接口
 
 端口在所属节点内唯一。按工单选用步骤，方向从左栏的出端指向右端的入端。图中的分叉不要求开启全部支线。
 
@@ -156,7 +156,7 @@ R05 可合用多种方法，或补充领域方法。R07 取证与 R13 的独立�
 
 ## 工单字段与状态
 
-项目由母版 0.4.1 生成。绑定的轮次为正整数。字段和交接说明见 [工作协议](PROTOCOL.md)。
+项目由工程模板生成，所用模板版本以该项目的实际记录为准。绑定的轮次为正整数。字段和交接说明见 [工作协议](PROTOCOL.md)。
 
 - binding　project / target / task / round / version
 - intent　goal / deliverable / boundary / acceptance / assumptions
