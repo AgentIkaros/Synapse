@@ -1,0 +1,12 @@
+{
+  "project": "north-light",
+  "target": "sample",
+  "task": "demo-7-v1",
+  "round": 2,
+  "version": "v1",
+  "node": "E26",
+  "post": "P6",
+  "options": [],
+  "actor": "line-1",
+  "profile": "astra"
+}

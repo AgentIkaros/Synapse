@@ -1,0 +1,47 @@
+{
+  "schema": "visual-language/1",
+  "edition": "paper-1",
+  "family": "Noto Sans SC",
+  "fontFile": "NotoSansSC-VF.ttf",
+  "fontSha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a",
+  "desktop": {
+    "width": 1320,
+    "gutter": 48,
+    "gap": 24,
+    "base": 17,
+    "head": 34
+  },
+  "mobile": {
+    "width": 390,
+    "gutter": 18,
+    "gap": 12,
+    "base": 14,
+    "head": 24
+  },
+  "light": {
+    "canvas": "#FAF8F3",
+    "surface": "#FFFFFF",
+    "ink": "#182D29",
+    "second": "#475F58",
+    "border": "#D3DDD3",
+    "accent": "#145D4D",
+    "pass": "#E1EFE4",
+    "halt": "#F6EBD8",
+    "warn": "#864515",
+    "track": "#EDF1EC",
+    "gate": "#995726"
+  },
+  "dark": {
+    "canvas": "#112421",
+    "surface": "#192F2C",
+    "ink": "#ECF4EF",
+    "second": "#C1D2CA",
+    "border": "#3E5953",
+    "accent": "#8AD5BA",
+    "pass": "#1B4339",
+    "halt": "#463326",
+    "warn": "#FFD4A2",
+    "track": "#203A35",
+    "gate": "#F6C38E"
+  }
+}

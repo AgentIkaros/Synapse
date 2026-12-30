@@ -1,0 +1,56 @@
+{
+  "project": "synthetic",
+  "target": "preserve-exact-integer-sums",
+  "task": "cancellation",
+  "round": 1,
+  "version": "v1",
+  "baseline": "serial-float-v1",
+  "metric": "exact-agreement-all-rows-v1",
+  "budget": 96,
+  "widths": [
+    1,
+    3,
+    6
+  ],
+  "trigger": "plateau",
+  "criterion": "three equal training counts below total",
+  "evaluation": "evaluate two fixed algorithms on the same separate twelve rows once",
+  "cards": [
+    {
+      "id": "P",
+      "kind": "paper",
+      "match": [
+        "float",
+        "order"
+      ],
+      "original": true,
+      "withdrawn": false,
+      "limit": "No uniformly superior method.",
+      "url": "https://nhigham.com/wp-content/uploads/2023/10/high93s.pdf"
+    },
+    {
+      "id": "D",
+      "kind": "method",
+      "match": [
+        "float",
+        "partial"
+      ],
+      "original": true,
+      "withdrawn": false,
+      "limit": "Assumes ordinary IEEE 754 arithmetic. Not an exact solver for arbitrary inputs.",
+      "url": "https://docs.python.org/3/library/math.html#math.fsum"
+    },
+    {
+      "id": "N",
+      "kind": "negative",
+      "match": [
+        "float",
+        "failure"
+      ],
+      "original": true,
+      "withdrawn": false,
+      "limit": "Only measures the three failed chunk-size changes on this local sample.",
+      "url": "local:observed-three-tries"
+    }
+  ]
+}

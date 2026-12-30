@@ -1,0 +1,4 @@
+{
+  "local": {"name": "Local exercise", "independent_sources": false},
+  "agy": {"name": "Google Antigravity", "independent_sources": true}
+}

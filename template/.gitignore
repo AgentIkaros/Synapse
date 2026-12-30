@@ -1,0 +1,54 @@
+# 模板生成的：脚本产物和本机状态，不进版本库
+knowledge/generated/
+knowledge/_private/
+ops/inbox/
+ops/dispatch/
+ops/checks/
+ops/shared-doc/
+ops/autocommit/
+modules/_removed/
+# 缓存和环境
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# 编译产物
+build/
+dist/
+out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.class
+*.aux
+*.log
+*.toc
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# 常见的大文件（要提交的个别文件用 !路径 放行；单个文件超过 autocommit.max_file_mb 时停止整批本地提交）
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.iso
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.parquet

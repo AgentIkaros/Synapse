@@ -1,0 +1,30 @@
+# 模板项目自己的版本库：只收正本，不收备份、缓存和临时产物
+# 备份（整份复制的旧版本）
+_backup/
+# 守卫测试夹具，不入库
+_guardtest/secret/
+# 调研时的临时产物（报告、任务书、测试记录入库）
+_research/tmp_agi_test/
+_research/agy_*
+# 模板实例的生成物和本机状态
+knowledge/generated/
+knowledge/_private/
+ops/inbox/
+ops/dispatch/
+ops/checks/
+ops/shared-doc/
+ops/autocommit/
+modules/_removed/
+# 缓存
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+# 本机设置
+.synapse/settings.local.json

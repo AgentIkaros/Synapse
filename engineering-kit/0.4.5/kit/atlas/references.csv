@@ -1,0 +1,16 @@
+﻿主题,截止,编号,图上,归属,核对方式,类型,年,角色,题名,未上图原因,来源
+人物示例,2026-01-01,f0,是,direct,演示数据,人物,2026,示例,虚构人物1,,占位 https://example.invalid/demo
+人物示例,2026-01-01,f1,是,direct,演示数据,人物,2026,示例,虚构人物2,,占位 https://example.invalid/demo
+人物示例,2026-01-01,f2,是,related,演示数据,人物,2026,示例,虚构人物3,,占位 https://example.invalid/demo
+问题示例,2026-01-01,f0,是,direct,演示数据,问题,2026,示例,虚构问题1,,占位 https://example.invalid/demo
+问题示例,2026-01-01,f1,是,direct,演示数据,问题,2026,示例,虚构问题2,,占位 https://example.invalid/demo
+问题示例,2026-01-01,f2,是,related,演示数据,问题,2026,示例,虚构问题3,,占位 https://example.invalid/demo
+概念示例,2026-01-01,f0,是,direct,演示数据,概念,2026,示例,虚构概念1,,占位 https://example.invalid/demo
+概念示例,2026-01-01,f1,是,direct,演示数据,概念,2026,示例,虚构概念2,,占位 https://example.invalid/demo
+概念示例,2026-01-01,f2,是,related,演示数据,概念,2026,示例,虚构概念3,,占位 https://example.invalid/demo
+文献示例,2026-01-01,f0,是,direct,演示数据,文献,2026,示例,虚构文献1,,占位 https://example.invalid/demo
+文献示例,2026-01-01,f1,是,direct,演示数据,文献,2026,示例,虚构文献2,,占位 https://example.invalid/demo
+文献示例,2026-01-01,f2,是,related,演示数据,文献,2026,示例,虚构文献3,,占位 https://example.invalid/demo
+项目示例,2026-01-01,f0,是,direct,演示数据,项目,2026,示例,虚构项目1,,占位 https://example.invalid/demo
+项目示例,2026-01-01,f1,是,direct,演示数据,项目,2026,示例,虚构项目2,,占位 https://example.invalid/demo
+项目示例,2026-01-01,f2,是,related,演示数据,项目,2026,示例,虚构项目3,,占位 https://example.invalid/demo

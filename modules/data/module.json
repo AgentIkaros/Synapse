@@ -1,0 +1,65 @@
+{
+  "name": "data",
+  "version": "1.8.1",
+  "summary": "数据目录清单：用途、保留期、隐私级别，清理须人工确认",
+  "files": [
+    "RULES.md",
+    "tools/data.py",
+    "tools/setup.py"
+  ],
+  "setup": "tools/setup.py",
+  "selfcheck": [
+    "tools/data.py",
+    "check-new",
+    "--brief"
+  ],
+  "required": [],
+  "config": {
+    "roots": [
+      "."
+    ],
+    "max_depth": 4,
+    "no_manifest_gb": 1.0,
+    "growth_alert_gb": 10.0,
+    "reports_dir": "ops/data",
+    "budget_s": 60,
+    "ref_roots": [
+      "."
+    ],
+    "batch_size": 15,
+    "scan_scheduled_tasks": true,
+    "readonly_manifests": "central"
+  },
+  "requires": [],
+  "root": true,
+  "project": {
+    "scan": {
+      "storage_roots": [
+        "."
+      ],
+      "storage_min_interval_min": 360
+    }
+  },
+  "guard": {
+    "protect_allow_commands": [
+      "storage_scan.py"
+    ]
+  },
+  "hooks": {
+    "tool.after": [
+      {
+        "id": "data.notice",
+        "handler": "modules/data/tools/data.py",
+        "args": [
+          "hook"
+        ],
+        "matcher": [
+          "Bash",
+          "PowerShell",
+          "Write"
+        ],
+        "timeout_s": 10
+      }
+    ]
+  }
+}

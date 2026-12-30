@@ -1,0 +1,7 @@
+{
+  "schema": "task-event/1",
+  "kind": "architecture",
+  "title": "公共目录改版",
+  "project": "catalog",
+  "version": "r-nine"
+}

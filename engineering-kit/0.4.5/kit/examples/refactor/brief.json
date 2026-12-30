@@ -1,0 +1,7 @@
+{
+  "schema": "task-event/1",
+  "kind": "architecture",
+  "title": "工作台重构",
+  "project": "refactor",
+  "version": "r-seven"
+}

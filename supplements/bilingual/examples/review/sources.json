@@ -1,0 +1,13 @@
+[
+  {
+    "id": "basket",
+    "title": "虚构果园称量记录",
+    "origin": "模拟试验登记表 A",
+    "version": "1.0",
+    "kind": "primary",
+    "accessible": true,
+    "lines": [
+      "干燥条件下，样筐质量为 12 kg。"
+    ]
+  }
+]

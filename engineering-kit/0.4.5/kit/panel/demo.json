@@ -1,0 +1,198 @@
+{
+  "schema": "team-board/1",
+  "project": "north-light",
+  "name": "北辰 · 研究工作台",
+  "demo": true,
+  "seq": 1,
+  "now": 1797688800000,
+  "ttl": 120000,
+  "rows": [
+    {
+      "key": "lead",
+      "round": 0,
+      "post": "P0",
+      "node": "E04",
+      "title": "安排本轮评审",
+      "owner": "项目总控",
+      "host": "Codex",
+      "runtime": "active",
+      "attention": "none",
+      "deps": [],
+      "parent": null,
+      "next": "等两份接口回执齐备再合流",
+      "observedAt": 1797688794000,
+      "ok": true,
+      "proof": null
+    },
+    {
+      "key": "scope",
+      "round": 1,
+      "post": "P1",
+      "node": "E05",
+      "title": "核定数据范围",
+      "owner": "架构组",
+      "host": "Codex",
+      "runtime": "idle",
+      "attention": "none",
+      "deps": [
+        "lead"
+      ],
+      "parent": "lead",
+      "next": "与页面和接口逐项核对",
+      "observedAt": 1797688792500,
+      "ok": true,
+      "proof": {
+        "at": 1797688617000,
+        "kind": "delivered",
+        "text": "已锁定本轮输入字段",
+        "artifact": "architecture/interfaces.md"
+      }
+    },
+    {
+      "key": "art",
+      "round": 1,
+      "post": "P2",
+      "node": "E24",
+      "title": "确认首页配色",
+      "owner": "交互设计",
+      "host": "AGY",
+      "runtime": "active",
+      "attention": "input",
+      "deps": [
+        "lead"
+      ],
+      "parent": "lead",
+      "next": "请选深色或浅色作为默认主题",
+      "observedAt": 1797688791000,
+      "ok": true,
+      "proof": null
+    },
+    {
+      "key": "sources",
+      "round": 1,
+      "post": "P6",
+      "node": "R15",
+      "title": "整理参考文献",
+      "owner": "资料核对",
+      "host": "DSH",
+      "runtime": "active",
+      "attention": "none",
+      "deps": [
+        "lead"
+      ],
+      "parent": "lead",
+      "next": "核对余下条目的作者和来源",
+      "observedAt": 1797688789500,
+      "ok": true,
+      "proof": null
+    },
+    {
+      "key": "api",
+      "round": 2,
+      "post": "P4",
+      "node": "E25",
+      "title": "确定接口版本",
+      "owner": "后端开发",
+      "host": "Codex",
+      "runtime": "active",
+      "attention": "approval",
+      "deps": [
+        "scope"
+      ],
+      "parent": "lead",
+      "next": "需确认是否沿用旧接口兼容期",
+      "observedAt": 1797688788000,
+      "ok": true,
+      "proof": null
+    },
+    {
+      "key": "plot",
+      "round": 2,
+      "post": "P3",
+      "node": "E23",
+      "title": "交付关系星图",
+      "owner": "前端实现",
+      "host": "AGY",
+      "runtime": "idle",
+      "attention": "none",
+      "deps": [
+        "scope",
+        "sources"
+      ],
+      "parent": "lead",
+      "next": "打开预览核对来源和标签",
+      "observedAt": 1797688786500,
+      "ok": true,
+      "proof": {
+        "at": 1797688377000,
+        "kind": "delivered",
+        "text": "星图已生成，等待核对",
+        "artifact": "atlas/index.html"
+      }
+    },
+    {
+      "key": "mock",
+      "round": 2,
+      "post": "P3",
+      "node": "E25",
+      "title": "制作空状态页面",
+      "owner": "界面开发",
+      "host": "Codex",
+      "runtime": "active",
+      "attention": "none",
+      "deps": [
+        "art",
+        "scope"
+      ],
+      "parent": "lead",
+      "next": "等待配色前先完成布局",
+      "observedAt": 1797688785000,
+      "ok": true,
+      "proof": null
+    },
+    {
+      "key": "tests",
+      "round": 3,
+      "post": "P6",
+      "node": "E26",
+      "title": "补齐边界用例",
+      "owner": "测试组",
+      "host": "DSH",
+      "runtime": "active",
+      "attention": "none",
+      "deps": [
+        "api",
+        "mock"
+      ],
+      "parent": "lead",
+      "next": "先完成合成数据检查",
+      "observedAt": 1797688783500,
+      "ok": true,
+      "proof": null
+    },
+    {
+      "key": "review",
+      "round": 3,
+      "post": "P7",
+      "node": "E07",
+      "title": "复核星图来源",
+      "owner": "独立审核",
+      "host": "Codex",
+      "runtime": "idle",
+      "attention": "none",
+      "deps": [
+        "plot"
+      ],
+      "parent": "lead",
+      "next": "复核未展示条目",
+      "observedAt": 1797688782000,
+      "ok": true,
+      "proof": {
+        "at": 1797688197000,
+        "kind": "checked",
+        "text": "已核对第一批来源",
+        "artifact": "atlas/references.csv"
+      }
+    }
+  ]
+}

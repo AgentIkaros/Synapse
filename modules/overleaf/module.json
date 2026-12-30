@@ -1,0 +1,36 @@
+{
+  "name": "overleaf",
+  "version": "1.3.0",
+  "summary": "在线协作的 LaTeX 文档：写锁、备份、本地编译查页数",
+  "files": [
+    "RULES.md",
+    "tools/shared_doc.py",
+    "tools/pagecheck.sty",
+    "tools/compile_miktex.cmd"
+  ],
+  "required": [
+    "remote_url",
+    "repo",
+    "main_file",
+    "compile_cmd"
+  ],
+  "config": {
+    "remote_url": "",
+    "repo": "",
+    "remote": "origin",
+    "branch": "master",
+    "main_file": "main.tex",
+    "compile_cmd": "",
+    "backup_dir": "ops/shared-doc/backups",
+    "worktree_root": "ops/shared-doc/worktrees",
+    "retries": 3,
+    "lock_stale_hours": 6,
+    "backup_mode": "zip",
+    "page_budget": {},
+    "owners": {},
+    "prepush": [],
+    "build_timeout_s": 600,
+    "markers": {}
+  },
+  "requires": []
+}

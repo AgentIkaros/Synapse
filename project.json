@@ -1,0 +1,38 @@
+{
+  "name": "Project-Template",
+  "slug": "project-template",
+  "root": ".",
+  "python": "python",
+  "template_root": ".",
+  "inbox": {
+    "dir": "ops/inbox",
+    "wake_status": [
+      "NEED_DECISION",
+      "BLOCKED",
+      "FAILED"
+    ],
+    "batch_wait_s": 60
+  },
+  "guard": {
+    "deny_paths": [],
+    "deny_globs": [],
+    "protect_paths": [
+      "knowledge/generated/**",
+      "knowledge/decisions/**",
+      "knowledge/views/**"
+    ],
+    "protect_allow_commands": [
+      "kb.py",
+      "auto_scan.py",
+      "code_scan.py",
+      "storage_scan.py"
+    ],
+    "deny_commands": [],
+    "ancestor_search": "exclude"
+  },
+  "features": {
+    "ledger": false,
+    "inject": true
+  },
+  "license": "LicenseRef-Synapse-Restricted-1.0"
+}

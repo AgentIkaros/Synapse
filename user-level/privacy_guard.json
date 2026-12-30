@@ -1,0 +1,8 @@
+{
+  "deny_paths": [],
+  "deny_globs": [],
+  "ancestor_search": "exclude",
+  "protect_paths": [],
+  "protect_allow_commands": [],
+  "deny_commands": []
+}

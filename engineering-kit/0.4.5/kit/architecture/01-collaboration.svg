@@ -1,0 +1,556 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4320" height="2900" viewBox="0 0 4320 2900" font-family="Noto Sans SC, Microsoft YaHei UI, sans-serif">
+<defs>
+<marker id="control" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#176755" d="M0 0L6 3L0 6Z"/></marker>
+<marker id="data" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#435E87" d="M0 0L6 3L0 6Z"/></marker>
+<marker id="status" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#7F6689" d="M0 0L6 3L0 6Z"/></marker>
+<marker id="soft" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#327774" d="M0 0L6 3L0 6Z"/></marker>
+<marker id="permission" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#925222" d="M0 0L6 3L0 6Z"/></marker>
+</defs>
+<rect x="0" y="0" width="4320" height="2900" rx="0" fill="#FCFBF7" stroke="none" stroke-width="1"/>
+<rect x="0" y="780" width="4320" height="320" rx="0" fill="#F0F5EF" stroke="none" stroke-width="1"/>
+<text x="76" y="92" font-size="62" font-weight="760" fill="#162F32" text-anchor="start" >01   通用协作与并行验收</text>
+<text x="78" y="148" font-size="27" font-weight="500" fill="#405D61" text-anchor="start" >V9.1    /    母版 0.4.1 · 离线设计    ·    边号   出端→入端   载荷    /    线下为通过条件</text>
+<path d="M1742 78h110" stroke="#176755" stroke-width="4.6" fill="none" marker-end="url(#control)"/>
+<text x="1878" y="87" font-size="28" font-weight="650" fill="#176755" text-anchor="start" >派工与回报</text>
+<path d="M2218 78h110" stroke="#327774" stroke-width="4.6" fill="none" marker-end="url(#soft)" stroke-dasharray="17 10"/>
+<text x="2354" y="87" font-size="28" font-weight="650" fill="#327774" text-anchor="start" >软依赖 · 可先做</text>
+<path d="M2694 78h110" stroke="#435E87" stroke-width="4.6" fill="none" marker-end="url(#data)"/>
+<text x="2830" y="87" font-size="28" font-weight="650" fill="#435E87" text-anchor="start" >硬依赖 · 到步核验</text>
+<path d="M3170 78h110" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)"/>
+<text x="3306" y="87" font-size="28" font-weight="650" fill="#925222" text-anchor="start" >授权与限制</text>
+<path d="M3646 78h110" stroke="#7F6689" stroke-width="4.6" fill="none" marker-end="url(#status)" stroke-dasharray="5 11"/>
+<text x="3782" y="87" font-size="28" font-weight="650" fill="#7F6689" text-anchor="start" >只读旁路</text>
+<text x="1742" y="148" font-size="26" font-weight="500" fill="#405D61" text-anchor="start" >斜框  人工输入       方框  动作       菱形  判断       圆柱  持久记录       胶囊  终点或跨图端口</text>
+<text x="4244" y="89" font-size="39" font-weight="730" fill="#176755" text-anchor="end" >E   /   01</text>
+<path d="M76 184H4244" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<g data-hero="">
+<g data-edge="A01" data-from="E01.o" data-to="E02.i">
+<path d="M355.0 940 L562 940" stroke="#176755" stroke-width="4.6" fill="none" marker-end="url(#control)" stroke-linejoin="round"/>
+<circle cx="355.0" cy="940" r="6.5" fill="#176755"/>
+</g>
+<g data-edge="A02" data-from="E02.o" data-to="E03.i">
+<path d="M842 940 L1017.0 940" stroke="#176755" stroke-width="4.6" fill="none" marker-end="url(#control)" stroke-linejoin="round"/>
+<circle cx="842" cy="940" r="6.5" fill="#176755"/>
+</g>
+<g data-edge="A03" data-from="E03.y" data-to="E04.i">
+<path d="M1359.0 940 L1534 940" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="1359.0" cy="940" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A04" data-from="E04.c" data-to="E05.i">
+<path d="M1814 940 L2020 940" stroke="#176755" stroke-width="4.6" fill="none" marker-end="url(#control)" stroke-linejoin="round"/>
+<circle cx="1814" cy="940" r="6.5" fill="#176755"/>
+</g>
+<g data-edge="A05" data-from="E05.o" data-to="E06.i">
+<path d="M2300 940 L2475.0 940" stroke="#435E87" stroke-width="4.6" fill="none" marker-end="url(#data)" stroke-linejoin="round"/>
+<circle cx="2300" cy="940" r="6.5" fill="#435E87"/>
+</g>
+<g data-edge="A06" data-from="E06.y" data-to="E22.i">
+<path d="M2817.0 940 L2992 940" stroke="#435E87" stroke-width="4.6" fill="none" marker-end="url(#data)" stroke-linejoin="round"/>
+<circle cx="2817.0" cy="940" r="6.5" fill="#435E87"/>
+</g>
+<g data-edge="A07" data-from="E22.o" data-to="E07.i">
+<path d="M3272 940 L3447.0 940" stroke="#435E87" stroke-width="4.6" fill="none" marker-end="url(#data)" stroke-linejoin="round"/>
+<circle cx="3272" cy="940" r="6.5" fill="#435E87"/>
+</g>
+<g data-edge="A08" data-from="E03.n" data-to="E09.i">
+<path d="M1138 840.9 L1138 612 L842 612" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="1138" cy="840.9" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A09" data-from="E09.o" data-to="E01.i">
+<path d="M562 612 L216 612 L216 855" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="562" cy="612" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A10" data-from="E01.a" data-to="E03.a">
+<path d="M161 1025 L161 1530 L1188 1530 L1188 1080.0" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="161" cy="1025" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A11" data-from="E01.x" data-to="E11.i">
+<path d="M77.0 940 L30 940 L30 336 L562 336" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="77.0" cy="940" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A12" data-from="E07.y" data-to="E08.i">
+<path d="M3789.0 940 L3964 940" stroke="#435E87" stroke-width="4.6" fill="none" marker-end="url(#data)" stroke-linejoin="round"/>
+<circle cx="3789.0" cy="940" r="6.5" fill="#435E87"/>
+</g>
+<g data-edge="A13" data-from="E06.n" data-to="E04.f">
+<path d="M2772 976.8 L2772 1640 L1554 1640 L1554 1024" stroke="#176755" stroke-width="4.6" fill="none" marker-end="url(#control)" stroke-linejoin="round"/>
+<circle cx="2772" cy="976.8" r="6.5" fill="#176755"/>
+</g>
+<g data-edge="A14" data-from="E07.n" data-to="E03.f">
+<path d="M3618 1080.0 L3618 1784 L1253 1784 L1253 1026.8" stroke="#176755" stroke-width="4.6" fill="none" marker-end="url(#control)" stroke-linejoin="round"/>
+<circle cx="3618" cy="1080.0" r="6.5" fill="#176755"/>
+</g>
+<g data-edge="A15" data-from="E22.q" data-to="E12.i">
+<path d="M3072 856 L3072 542.9" stroke="#435E87" stroke-width="4.6" fill="none" marker-end="url(#data)" stroke-linejoin="round"/>
+<circle cx="3072" cy="856" r="6.5" fill="#435E87"/>
+</g>
+<g data-edge="A16" data-from="E12.y" data-to="E22.b">
+<path d="M3192 542.9 L3192 856" stroke="#435E87" stroke-width="4.6" fill="none" marker-end="url(#data)" stroke-linejoin="round"/>
+<circle cx="3192" cy="542.9" r="6.5" fill="#435E87"/>
+</g>
+<g data-edge="A17" data-from="E12.n" data-to="E13.i">
+<path d="M3303.0 452 L3478 452" stroke="#435E87" stroke-width="4.6" fill="none" marker-end="url(#data)" stroke-linejoin="round"/>
+<circle cx="3303.0" cy="452" r="6.5" fill="#435E87"/>
+</g>
+<g data-edge="A18" data-from="E08.s" data-to="E14.i">
+<path d="M4104 835.0 L4104 557.0" stroke="#7F6689" stroke-width="4.6" fill="none" marker-end="url(#status)" stroke-linejoin="round" stroke-dasharray="5 11"/>
+<circle cx="4104" cy="835.0" r="6.5" fill="#7F6689"/>
+</g>
+<g data-edge="A19" data-from="E08.o" data-to="E15.i">
+<path d="M4104 1045.0 L4104 1930.0" stroke="#435E87" stroke-width="4.6" fill="none" marker-end="url(#data)" stroke-linejoin="round"/>
+<circle cx="4104" cy="1045.0" r="6.5" fill="#435E87"/>
+</g>
+<g data-edge="A20" data-from="E18.o" data-to="E15.p">
+<path d="M3394 2070 L3933.0 2070" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="3394" cy="2070" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A21" data-from="E15.y" data-to="E16.i">
+<path d="M4104 2210.0 L4104 2591" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="4104" cy="2210.0" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A22" data-from="E15.n" data-to="E17.i">
+<path d="M4039 2156.8 L4039 2350 L3684 2350 L3684 2591" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="4039" cy="2156.8" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A23" data-from="E03.x" data-to="E11.d">
+<path d="M1248 849.1 L1248 336 L842 336" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="1248" cy="849.1" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A24" data-from="E12.z" data-to="E03.k">
+<path d="M3132 312.0 L3132 224 L1312 224 L1312 901.5" stroke="#176755" stroke-width="4.6" fill="none" marker-end="url(#control)" stroke-linejoin="round"/>
+<circle cx="3132" cy="312.0" r="6.5" fill="#176755"/>
+</g>
+<g data-edge="A25" data-from="E02.q" data-to="E20.i">
+<path d="M586 1024 L586 1236" stroke="#176755" stroke-width="4.6" fill="none" marker-end="url(#control)" stroke-linejoin="round"/>
+<circle cx="586" cy="1024" r="6.5" fill="#176755"/>
+</g>
+<g data-edge="A26" data-from="E20.o" data-to="E01.q">
+<path d="M425 1320 L271 1320 L271 1025" stroke="#176755" stroke-width="4.6" fill="none" marker-end="url(#control)" stroke-linejoin="round"/>
+<circle cx="425" cy="1320" r="6.5" fill="#176755"/>
+</g>
+<g data-edge="A27" data-from="E15.q" data-to="E19.i">
+<path d="M3982 2110.1 L3982 2245 L3424 2245 L3424 2366" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="3982" cy="2110.1" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A28" data-from="E19.o" data-to="E21.i">
+<path d="M3284 2450 L3013.0 2450" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="3284" cy="2450" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A29" data-from="E21.o" data-to="E18.i">
+<path d="M2874 2365 L2874 2070 L3114 2070" stroke="#925222" stroke-width="4.6" fill="none" marker-end="url(#permission)" stroke-linejoin="round"/>
+<circle cx="2874" cy="2365" r="6.5" fill="#925222"/>
+</g>
+<g data-edge="A30" data-from="E04.d0" data-to="E23.i">
+<path d="M1609 856 L1609 427 L2020 427" stroke="#327774" stroke-width="4.6" fill="none" marker-end="url(#soft)" stroke-linejoin="round" stroke-dasharray="17 10"/>
+<circle cx="1609" cy="856" r="6.5" fill="#327774"/>
+</g>
+<g data-edge="A31" data-from="E23.o" data-to="E06.d0">
+<path d="M2300 427 L2710 427 L2710 852.4" stroke="#327774" stroke-width="4.6" fill="none" marker-end="url(#soft)" stroke-linejoin="round" stroke-dasharray="17 10"/>
+<circle cx="2300" cy="427" r="6.5" fill="#327774"/>
+</g>
+<g data-edge="A32" data-from="E04.d1" data-to="E24.i">
+<path d="M1739 856 L1739 680 L2020 680" stroke="#327774" stroke-width="4.6" fill="none" marker-end="url(#soft)" stroke-linejoin="round" stroke-dasharray="17 10"/>
+<circle cx="1739" cy="856" r="6.5" fill="#327774"/>
+</g>
+<g data-edge="A33" data-from="E24.o" data-to="E06.d1">
+<path d="M2300 680 L2582 680 L2582 852.4" stroke="#327774" stroke-width="4.6" fill="none" marker-end="url(#soft)" stroke-linejoin="round" stroke-dasharray="17 10"/>
+<circle cx="2300" cy="680" r="6.5" fill="#327774"/>
+</g>
+<g data-edge="A34" data-from="E04.d2" data-to="E25.i">
+<path d="M1739 1024 L1739 1200 L2020 1200" stroke="#327774" stroke-width="4.6" fill="none" marker-end="url(#soft)" stroke-linejoin="round" stroke-dasharray="17 10"/>
+<circle cx="1739" cy="1024" r="6.5" fill="#327774"/>
+</g>
+<g data-edge="A35" data-from="E25.o" data-to="E06.d2">
+<path d="M2300 1200 L2582 1200 L2582 1027.6" stroke="#327774" stroke-width="4.6" fill="none" marker-end="url(#soft)" stroke-linejoin="round" stroke-dasharray="17 10"/>
+<circle cx="2300" cy="1200" r="6.5" fill="#327774"/>
+</g>
+<g data-edge="A36" data-from="E04.d3" data-to="E26.i">
+<path d="M1609 1024 L1609 1460 L2020 1460" stroke="#327774" stroke-width="4.6" fill="none" marker-end="url(#soft)" stroke-linejoin="round" stroke-dasharray="17 10"/>
+<circle cx="1609" cy="1024" r="6.5" fill="#327774"/>
+</g>
+<g data-edge="A37" data-from="E26.o" data-to="E06.d3">
+<path d="M2300 1460 L2710 1460 L2710 1027.6" stroke="#327774" stroke-width="4.6" fill="none" marker-end="url(#soft)" stroke-linejoin="round" stroke-dasharray="17 10"/>
+<circle cx="2300" cy="1460" r="6.5" fill="#327774"/>
+</g>
+<g data-edge="A38" data-from="E27.o" data-to="E02.r">
+<path d="M844 1230.4 L844 1110 L822 1110 L822 1024" stroke="#176755" stroke-width="4.6" fill="none" marker-end="url(#control)" stroke-linejoin="round"/>
+<circle cx="844" cy="1230.4" r="6.5" fill="#176755"/>
+</g>
+<rect x="1426.5" y="269" width="255" height="78" rx="38" fill="#F9F7F1" stroke="#176755" stroke-width="3"/>
+<text x="1554" y="317" font-size="26" font-weight="680" fill="#176755" text-anchor="middle" >至 R01.j</text>
+<g data-edge="X01" data-from="E04.r" data-to="R01.j">
+<path d="M1554 856 L1554 347" stroke="#176755" stroke-width="4.6" fill="none" marker-end="url(#control)" stroke-linejoin="round"/>
+<circle cx="1554" cy="856" r="6.5" fill="#176755"/>
+</g>
+<rect x="2638.5" y="269" width="255" height="78" rx="38" fill="#F9F7F1" stroke="#435E87" stroke-width="3"/>
+<text x="2766" y="317" font-size="26" font-weight="680" fill="#435E87" text-anchor="middle" >来自 R14.r</text>
+<g data-edge="X02" data-from="R14.r" data-to="E06.r">
+<path d="M2766 347 L2766 898.2" stroke="#435E87" stroke-width="4.6" fill="none" marker-end="url(#data)" stroke-linejoin="round"/>
+<circle cx="2766" cy="347" r="6.5" fill="#435E87"/>
+</g>
+<text x="84" y="1645" font-size="32" font-weight="685" fill="#162F32" text-anchor="start" >先对齐意图，恢复时只补缺口</text>
+<text x="84" y="1698" font-size="26" font-weight="500" fill="#405D61" text-anchor="start" >首次回读目标、交付、约束、验收，把推断单列。</text>
+<text x="84" y="1744" font-size="26" font-weight="500" fill="#405D61" text-anchor="start" >恢复看最新项目记录。新要求优先，记录不授予权限。</text>
+<text x="84" y="1790" font-size="26" font-weight="500" fill="#405D61" text-anchor="start" >复用仍适用的许可，在途先对账。</text>
+<text x="2870" y="1214" font-size="32" font-weight="685" fill="#162F32" text-anchor="start" >先行稿不算完成</text>
+<text x="2870" y="1267" font-size="26" font-weight="500" fill="#405D61" text-anchor="start" >记录临时假设、版本、弃用成本和待核字段。</text>
+<text x="2870" y="1313" font-size="26" font-weight="500" fill="#405D61" text-anchor="start" >接口到达，逐支核对差异及适用版本。</text>
+<text x="2870" y="1468" font-size="32" font-weight="685" fill="#162F32" text-anchor="start" >缺项只拦对应步骤</text>
+<text x="2870" y="1521" font-size="26" font-weight="500" fill="#405D61" text-anchor="start" >优先关键路径、解锁多且返工少的工作。</text>
+<text x="2870" y="1567" font-size="26" font-weight="500" fill="#405D61" text-anchor="start" >按资源分批，收齐必需的同版证据再合入。</text>
+<text x="80" y="1921" font-size="37" font-weight="720" fill="#162F32" text-anchor="start" >岗位何时可以开始</text>
+<text x="552" y="1921" font-size="26" font-weight="510" fill="#405D61" text-anchor="start" >机主 → Always On Agent（常驻助手） → 各项目总控 → 项目内分工。汇报沿原路径返回。</text>
+<text x="80" y="1999" font-size="27" font-weight="650" fill="#176755" text-anchor="start" >角色</text>
+<text x="522" y="1999" font-size="27" font-weight="650" fill="#176755" text-anchor="start" >可先行</text>
+<text x="1062" y="1999" font-size="27" font-weight="650" fill="#176755" text-anchor="start" >对应步骤的核验条件</text>
+<text x="1806" y="1999" font-size="27" font-weight="650" fill="#176755" text-anchor="start" >正式交回</text>
+<text x="2310" y="1999" font-size="27" font-weight="650" fill="#176755" text-anchor="start" >升级给</text>
+<path d="M78 2018H2524" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="80" y="2069" font-size="26" font-weight="700" fill="#176755" text-anchor="start" >P0</text>
+<text x="150" y="2069" font-size="28" font-weight="660" fill="#162F32" text-anchor="start" >项目总控</text>
+<text x="522" y="2069" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >梳理范围和问题</text>
+<text x="1062" y="2069" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >机主目标和权限明确</text>
+<text x="1806" y="2069" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >范围工单</text>
+<text x="2310" y="2069" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >常驻助手</text>
+<path d="M78 2088H2524" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="80" y="2140" font-size="26" font-weight="700" fill="#176755" text-anchor="start" >P1</text>
+<text x="150" y="2140" font-size="28" font-weight="660" fill="#162F32" text-anchor="start" >架构与领域</text>
+<text x="522" y="2140" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >列接口假设</text>
+<text x="1062" y="2140" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >范围工单确认</text>
+<text x="1806" y="2140" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >接口契约</text>
+<text x="2310" y="2140" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >P0</text>
+<path d="M78 2159H2524" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="80" y="2211" font-size="26" font-weight="700" fill="#176755" text-anchor="start" >P2</text>
+<text x="150" y="2211" font-size="28" font-weight="660" fill="#162F32" text-anchor="start" >美术与交互</text>
+<text x="522" y="2211" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >试画流程和状态</text>
+<text x="1062" y="2211" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >已核对接口状态</text>
+<text x="1806" y="2211" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >交互原型</text>
+<text x="2310" y="2211" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >P0</text>
+<path d="M78 2230H2524" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="80" y="2282" font-size="26" font-weight="700" fill="#176755" text-anchor="start" >P3</text>
+<text x="150" y="2282" font-size="28" font-weight="660" fill="#162F32" text-anchor="start" >前端</text>
+<text x="522" y="2282" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >用假数据搭页面</text>
+<text x="1062" y="2282" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >接口与原型一致</text>
+<text x="1806" y="2282" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >前端构件</text>
+<text x="2310" y="2282" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >P0</text>
+<path d="M78 2301H2524" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="80" y="2353" font-size="26" font-weight="700" fill="#176755" text-anchor="start" >P4</text>
+<text x="150" y="2353" font-size="28" font-weight="660" fill="#162F32" text-anchor="start" >后端</text>
+<text x="522" y="2353" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >写模拟服务</text>
+<text x="1062" y="2353" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >符合接口与约束</text>
+<text x="1806" y="2353" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >后端构件</text>
+<text x="2310" y="2353" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >P0</text>
+<path d="M78 2372H2524" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="80" y="2424" font-size="26" font-weight="700" fill="#176755" text-anchor="start" >P5</text>
+<text x="150" y="2424" font-size="28" font-weight="660" fill="#162F32" text-anchor="start" >集成</text>
+<text x="522" y="2424" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >准备联调夹具</text>
+<text x="1062" y="2424" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >前后端同版匹配</text>
+<text x="1806" y="2424" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >集成版本</text>
+<text x="2310" y="2424" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >P0</text>
+<path d="M78 2443H2524" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="80" y="2495" font-size="26" font-weight="700" fill="#176755" text-anchor="start" >P6</text>
+<text x="150" y="2495" font-size="28" font-weight="660" fill="#162F32" text-anchor="start" >测试</text>
+<text x="522" y="2495" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >编写用例和反例</text>
+<text x="1062" y="2495" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >取得同版集成件</text>
+<text x="1806" y="2495" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >同版测试证据</text>
+<text x="2310" y="2495" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >P0</text>
+<path d="M78 2514H2524" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="80" y="2566" font-size="26" font-weight="700" fill="#176755" text-anchor="start" >P7</text>
+<text x="150" y="2566" font-size="28" font-weight="660" fill="#162F32" text-anchor="start" >独立审核</text>
+<text x="522" y="2566" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >列独审检查项</text>
+<text x="1062" y="2566" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >未参与制作且同版可验</text>
+<text x="1806" y="2566" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >独审结论</text>
+<text x="2310" y="2566" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >P0</text>
+<path d="M78 2585H2524" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="80" y="2637" font-size="26" font-weight="700" fill="#176755" text-anchor="start" >P8</text>
+<text x="150" y="2637" font-size="28" font-weight="660" fill="#162F32" text-anchor="start" >授权决策</text>
+<text x="522" y="2637" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >梳理现有许可</text>
+<text x="1062" y="2637" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >机主许可适用</text>
+<text x="1806" y="2637" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >许可核对结果</text>
+<text x="2310" y="2637" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >P0</text>
+<path d="M78 2656H2524" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="80" y="2708" font-size="26" font-weight="700" fill="#176755" text-anchor="start" >P9</text>
+<text x="150" y="2708" font-size="28" font-weight="660" fill="#162F32" text-anchor="start" >发布</text>
+<text x="522" y="2708" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >准备交付清单</text>
+<text x="1062" y="2708" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >独审通过且许可适用</text>
+<text x="1806" y="2708" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >目标端回执</text>
+<text x="2310" y="2708" font-size="27" font-weight="510" fill="#162F32" text-anchor="start" >P0</text>
+<path d="M78 2727H2524" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="2703" y="1921" font-size="35" font-weight="680" fill="#162F32" text-anchor="start" >发布前复核已有许可</text>
+<text x="2730" y="2620" font-size="26" font-weight="570" fill="#162F32" text-anchor="start" >只核原条件，不另加期限。</text>
+<text x="2730" y="2670" font-size="25" font-weight="510" fill="#405D61" text-anchor="start" >许可已覆盖，不必逐次请示。</text>
+<text x="2730" y="2720" font-size="25" font-weight="510" fill="#405D61" text-anchor="start" >独审、授权和平台条件都要满足。</text>
+<path d="M76 2780H4244" stroke="#D6E1DB" stroke-width="2" fill="none" />
+<text x="77" y="2845" font-size="29" font-weight="580" fill="#162F32" text-anchor="start" >明确要求先对齐时，复述后等待确认。其余工作按现有授权推进。撤回、叫停或平台拒绝优先，同一文件只设一名写入者。</text>
+<text x="4244" y="2845" font-size="25" font-weight="570" fill="#405D61" text-anchor="end" >V9.1    /    离线设计    ·    AgentIkaros</text>
+<g data-node="E01" transform="translate(216 940)">
+<path d="M-124 -85H154L124 85H-154Z" stroke="#925222" stroke-width="4" fill="#F8EDE0" />
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#925222" text-anchor="middle" >E01</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >机主提愿望</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >目标、产物与边界</text>
+</g>
+<g data-node="E02" transform="translate(702 940)">
+<rect x="-140" y="-84" width="280" height="168" rx="15" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#176755" text-anchor="middle" >E02</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >回读意图与拆步</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >目标、交付、边界、验收</text>
+</g>
+<g data-node="E03" transform="translate(1188 940)">
+<path d="M-171 0L0 -140 171 0 0 140Z" stroke="#805928" stroke-width="4" fill="#FFFCF6" />
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#805928" text-anchor="middle" >E03</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >本步获准？</text>
+<text x="0" y="47" font-size="20" font-weight="490" fill="#405D61" text-anchor="middle" >按原许可与政策核对</text>
+</g>
+<g data-node="E04" transform="translate(1674 940)">
+<rect x="-140" y="-84" width="280" height="168" rx="15" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#176755" text-anchor="middle" >E04</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >并行派工</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >按就绪与资源分批</text>
+</g>
+<g data-node="E05" transform="translate(2160 940)">
+<path d="M-140 -85C-140 -113 140 -113 140 -85V84C140 112 -140 112 -140 84Z" stroke="#435E87" stroke-width="4" fill="#F0F3FA" />
+<path d="M-140 -85C-140 -57 140 -57 140 -85" stroke="#435E87" stroke-width="2.8" fill="none" />
+<text x="0" y="-24" font-size="25" font-weight="700" fill="#435E87" text-anchor="middle" >E05</text>
+<text x="0" y="24" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >正式接口</text>
+<text x="0" y="64" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >版本、字段与约束</text>
+</g>
+<g data-node="E06" transform="translate(2646 940)">
+<path d="M-171 0L0 -140 171 0 0 140Z" stroke="#805928" stroke-width="4" fill="#FFFCF6" />
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#805928" text-anchor="middle" >E06</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >逐支对得上？</text>
+<text x="0" y="47" font-size="20" font-weight="490" fill="#405D61" text-anchor="middle" >缺接口只等本步</text>
+</g>
+<g data-node="E22" transform="translate(3132 940)">
+<rect x="-140" y="-84" width="280" height="168" rx="15" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#176755" text-anchor="middle" >E22</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >合入并复测</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >按需汇合必需项</text>
+</g>
+<g data-node="E07" transform="translate(3618 940)">
+<path d="M-171 0L0 -140 171 0 0 140Z" stroke="#805928" stroke-width="4" fill="#FFFCF6" />
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#805928" text-anchor="middle" >E07</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >独审通过？</text>
+<text x="0" y="47" font-size="20" font-weight="490" fill="#405D61" text-anchor="middle" >非作者核同版证据</text>
+</g>
+<g data-node="E08" transform="translate(4104 940)">
+<path d="M-140 -85C-140 -113 140 -113 140 -85V84C140 112 -140 112 -140 84Z" stroke="#435E87" stroke-width="4" fill="#F0F3FA" />
+<path d="M-140 -85C-140 -57 140 -57 140 -85" stroke="#435E87" stroke-width="2.8" fill="none" />
+<text x="0" y="-24" font-size="25" font-weight="700" fill="#435E87" text-anchor="middle" >E08</text>
+<text x="0" y="24" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >总控记账</text>
+<text x="0" y="64" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >同单去重，只计已验</text>
+</g>
+<g data-node="E09" transform="translate(702 612)">
+<rect x="-140" y="-84" width="280" height="168" rx="15" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#176755" text-anchor="middle" >E09</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >总控归集</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >只列未覆盖项</text>
+</g>
+<g data-node="E11" transform="translate(702 336)">
+<rect x="-140" y="-84" width="280" height="168" rx="82" fill="#F4F1EB" stroke="#405D61" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#405D61" text-anchor="middle" >E11</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >停受限步骤</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >保留其他获准支线</text>
+</g>
+<g data-node="E12" transform="translate(3132 452)">
+<path d="M-171 0L0 -140 171 0 0 140Z" stroke="#805928" stroke-width="4" fill="#FFFCF6" />
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#805928" text-anchor="middle" >E12</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >原单已成？</text>
+<text x="0" y="47" font-size="20" font-weight="490" fill="#405D61" text-anchor="middle" >先查目标端</text>
+</g>
+<g data-node="E13" transform="translate(3618 452)">
+<rect x="-140" y="-84" width="280" height="168" rx="82" fill="#F4F1EB" stroke="#405D61" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#405D61" text-anchor="middle" >E13</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >停写待核</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >失联不自动重发</text>
+</g>
+<g data-node="E14" transform="translate(4104 452)">
+<path d="M-140 -85C-140 -113 140 -113 140 -85V84C140 112 -140 112 -140 84Z" stroke="#435E87" stroke-width="4" fill="#F0F3FA" />
+<path d="M-140 -85C-140 -57 140 -57 140 -85" stroke="#435E87" stroke-width="2.8" fill="none" />
+<text x="0" y="-24" font-size="25" font-weight="700" fill="#435E87" text-anchor="middle" >E14</text>
+<text x="0" y="24" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >只读看板</text>
+<text x="0" y="64" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >证据时间与已验数</text>
+</g>
+<g data-node="E20" transform="translate(565 1320)">
+<rect x="-140" y="-84" width="280" height="168" rx="15" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#176755" text-anchor="middle" >E20</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >复述与澄清</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >先对齐则等确认</text>
+</g>
+<g data-node="E23" transform="translate(2160 427)">
+<rect x="-140" y="-84" width="280" height="168" rx="15" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#176755" text-anchor="middle" >E23</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >调研与文书</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >列来源，先写结构</text>
+</g>
+<g data-node="E24" transform="translate(2160 680)">
+<rect x="-140" y="-84" width="280" height="168" rx="15" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#176755" text-anchor="middle" >E24</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >美术与交互</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >画流程和状态草图</text>
+</g>
+<g data-node="E25" transform="translate(2160 1200)">
+<rect x="-140" y="-84" width="280" height="168" rx="15" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#176755" text-anchor="middle" >E25</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >前后端替身</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >用假数据联调</text>
+</g>
+<g data-node="E26" transform="translate(2160 1460)">
+<rect x="-140" y="-84" width="280" height="168" rx="15" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#176755" text-anchor="middle" >E26</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >测试与集成</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >准备夹具和边界用例</text>
+</g>
+<g data-node="E15" transform="translate(4104 2070)">
+<path d="M-171 0L0 -140 171 0 0 140Z" stroke="#805928" stroke-width="4" fill="#FFFCF6" />
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#805928" text-anchor="middle" >E15</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >允许发布？</text>
+<text x="0" y="47" font-size="20" font-weight="490" fill="#405D61" text-anchor="middle" >原授权与平台均满足</text>
+</g>
+<g data-node="E16" transform="translate(4104 2675)">
+<rect x="-140" y="-84" width="280" height="168" rx="82" fill="#F4F1EB" stroke="#405D61" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#405D61" text-anchor="middle" >E16</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >交给发布岗</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >获准可自动发版</text>
+</g>
+<g data-node="E17" transform="translate(3684 2675)">
+<rect x="-140" y="-84" width="280" height="168" rx="82" fill="#F4F1EB" stroke="#405D61" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#405D61" text-anchor="middle" >E17</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >保留候选</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >未通过就不发</text>
+</g>
+<g data-node="E18" transform="translate(3254 2070)">
+<path d="M-140 -85C-140 -113 140 -113 140 -85V84C140 112 -140 112 -140 84Z" stroke="#435E87" stroke-width="4" fill="#F0F3FA" />
+<path d="M-140 -85C-140 -57 140 -57 140 -85" stroke="#435E87" stroke-width="2.8" fill="none" />
+<text x="0" y="-24" font-size="25" font-weight="700" fill="#435E87" text-anchor="middle" >E18</text>
+<text x="0" y="24" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >许可与政策</text>
+<text x="0" y="64" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >原范围内持续复用</text>
+</g>
+<g data-node="E19" transform="translate(3424 2450)">
+<rect x="-140" y="-84" width="280" height="168" rx="15" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#176755" text-anchor="middle" >E19</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >总控归集</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >只报未覆盖项</text>
+</g>
+<g data-node="E21" transform="translate(2874 2450)">
+<path d="M-124 -85H154L124 85H-154Z" stroke="#925222" stroke-width="4" fill="#F8EDE0" />
+<text x="0" y="-38" font-size="25" font-weight="700" fill="#925222" text-anchor="middle" >E21</text>
+<text x="0" y="10" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >机主答复</text>
+<text x="0" y="47" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >按项决定或拒绝</text>
+</g>
+<g data-node="E27" transform="translate(964 1320)">
+<path d="M-140 -85C-140 -113 140 -113 140 -85V84C140 112 -140 112 -140 84Z" stroke="#435E87" stroke-width="4" fill="#F0F3FA" />
+<path d="M-140 -85C-140 -57 140 -57 140 -85" stroke="#435E87" stroke-width="2.8" fill="none" />
+<text x="0" y="-24" font-size="25" font-weight="700" fill="#435E87" text-anchor="middle" >E27</text>
+<text x="0" y="24" font-size="32" font-weight="720" fill="#162F32" text-anchor="middle" >恢复原任务</text>
+<text x="0" y="64" font-size="23" font-weight="490" fill="#405D61" text-anchor="middle" >角色、在途、证据与余项</text>
+</g>
+<text x="458.5" y="879" font-size="23" font-weight="675" fill="#176755" text-anchor="middle" >A01  o→i</text>
+<text x="458.5" y="917" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >目标</text>
+<text x="458.5" y="979" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >按项目转派</text>
+<text x="929.5" y="879" font-size="23" font-weight="675" fill="#176755" text-anchor="middle" >A02  o→i</text>
+<text x="929.5" y="917" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >工作单</text>
+<text x="929.5" y="979" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >目标已对齐</text>
+<text x="1446.5" y="879" font-size="23" font-weight="675" fill="#925222" text-anchor="middle" >A03  y→i</text>
+<text x="1446.5" y="917" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >许可</text>
+<text x="1446.5" y="979" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >一处一写手</text>
+<text x="1917.0" y="879" font-size="23" font-weight="675" fill="#176755" text-anchor="middle" >A04  c→i</text>
+<text x="1917.0" y="917" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >接口工单</text>
+<text x="1917.0" y="979" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >责任人确认</text>
+<text x="2387.5" y="879" font-size="23" font-weight="675" fill="#435E87" text-anchor="middle" >A05  o→i</text>
+<text x="2387.5" y="917" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >真接口</text>
+<text x="2387.5" y="979" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >版本已确认</text>
+<text x="2904.5" y="879" font-size="23" font-weight="675" fill="#435E87" text-anchor="middle" >A06  y→i</text>
+<text x="2904.5" y="917" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >匹配凭据</text>
+<text x="2904.5" y="979" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >必需项已齐</text>
+<text x="3359.5" y="879" font-size="23" font-weight="675" fill="#435E87" text-anchor="middle" >A07  o→i</text>
+<text x="3359.5" y="917" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >同版产物</text>
+<text x="3359.5" y="979" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >复测已留证</text>
+<text x="1002" y="551" font-size="23" font-weight="675" fill="#925222" text-anchor="middle" >A08  n→i</text>
+<text x="1002" y="589" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >缺口</text>
+<text x="1002" y="651" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >允许申请</text>
+<text x="387" y="551" font-size="23" font-weight="675" fill="#925222" text-anchor="middle" >A09  o→i</text>
+<text x="387" y="589" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >申请</text>
+<text x="387" y="651" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >经常驻助手</text>
+<text x="662" y="1469" font-size="23" font-weight="675" fill="#925222" text-anchor="middle" >A10  a→a</text>
+<text x="662" y="1507" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >答复</text>
+<text x="662" y="1569" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >回原单核对获准项</text>
+<text x="302" y="275" font-size="23" font-weight="675" fill="#925222" text-anchor="middle" >A11  x→i</text>
+<text x="302" y="313" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >停止</text>
+<text x="302" y="375" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >机主随时叫停</text>
+<text x="3876.5" y="879" font-size="23" font-weight="675" fill="#435E87" text-anchor="middle" >A12  y→i</text>
+<text x="3876.5" y="917" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >结论</text>
+<text x="3876.5" y="979" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >审核通过</text>
+<text x="2180" y="1579" font-size="23" font-weight="675" fill="#176755" text-anchor="middle" >A13  n→f</text>
+<text x="2180" y="1617" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >差异单</text>
+<text x="2180" y="1679" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >只返工受影响的原支线，重新核对版本</text>
+<text x="2260" y="1723" font-size="23" font-weight="675" fill="#176755" text-anchor="middle" >A14  n→f</text>
+<text x="2260" y="1761" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >退修单</text>
+<text x="2260" y="1823" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >回原线核权，重验受影响的下游</text>
+<text x="3050" y="738" font-size="23" font-weight="675" fill="#435E87" text-anchor="end" >A15  q→i · 查单</text>
+<text x="3050" y="775" font-size="22" font-weight="540" fill="#405D61" text-anchor="end" >失联或恢复先核对</text>
+<text x="3213" y="713" font-size="23" font-weight="675" fill="#435E87" text-anchor="start" >A16  y→b · 原证</text>
+<text x="3213" y="750" font-size="22" font-weight="540" fill="#405D61" text-anchor="start" >只补回执</text>
+<text x="3390.5" y="391" font-size="23" font-weight="675" fill="#435E87" text-anchor="middle" >A17  n→i</text>
+<text x="3390.5" y="429" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >疑单</text>
+<text x="3390.5" y="491" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >结果不明</text>
+<text x="4082" y="671" font-size="23" font-weight="675" fill="#7F6689" text-anchor="end" >A18  s→i · 状态</text>
+<text x="4082" y="708" font-size="22" font-weight="540" fill="#405D61" text-anchor="end" >只读不回写</text>
+<text x="4078" y="1495" font-size="23" font-weight="675" fill="#435E87" text-anchor="end" >A19  o→i · 待发候选</text>
+<text x="4078" y="1532" font-size="22" font-weight="540" fill="#405D61" text-anchor="end" >独审通过且版本未变</text>
+<text x="3663.5" y="2009" font-size="23" font-weight="675" fill="#925222" text-anchor="middle" >A20  o→p</text>
+<text x="3663.5" y="2047" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >授权依据</text>
+<text x="3663.5" y="2109" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >原许可适用，未撤回且政策允许</text>
+<text x="4082" y="2488" font-size="23" font-weight="675" fill="#925222" text-anchor="end" >A21  y→i · 交接单</text>
+<text x="4082" y="2525" font-size="22" font-weight="540" fill="#405D61" text-anchor="end" >许可和独审齐全</text>
+<text x="3867" y="2289" font-size="23" font-weight="675" fill="#925222" text-anchor="middle" >A22  n→i</text>
+<text x="3867" y="2327" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >停发</text>
+<text x="3867" y="2389" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >拒绝或无需发</text>
+<text x="1053" y="275" font-size="23" font-weight="675" fill="#925222" text-anchor="middle" >A23  x→d</text>
+<text x="1053" y="313" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >限制</text>
+<text x="1053" y="375" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >撤回、越权或拒绝</text>
+<text x="2180" y="271" font-size="23" font-weight="675" fill="#176755" text-anchor="middle" >A24  z→k · 重核单</text>
+<text x="2180" y="308" font-size="22" font-weight="540" fill="#405D61" text-anchor="middle" >证实未执行才回原单验权</text>
+<text x="563" y="1120" font-size="23" font-weight="675" fill="#176755" text-anchor="end" >A25  q→i · 核对项</text>
+<text x="563" y="1157" font-size="22" font-weight="540" fill="#405D61" text-anchor="end" >先对齐或有关键歧义</text>
+<text x="351" y="1259" font-size="23" font-weight="675" fill="#176755" text-anchor="middle" >A26  o→q</text>
+<text x="351" y="1297" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >复述</text>
+<text x="351" y="1359" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >只问必要项</text>
+<text x="3617" y="2184" font-size="23" font-weight="675" fill="#925222" text-anchor="middle" >A27  q→i</text>
+<text x="3617" y="2222" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >待补项</text>
+<text x="3617" y="2284" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >许可未覆盖且可申请</text>
+<text x="3148.5" y="2389" font-size="23" font-weight="675" fill="#925222" text-anchor="middle" >A28  o→i</text>
+<text x="3148.5" y="2427" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >申请</text>
+<text x="3148.5" y="2489" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >合并后转达</text>
+<text x="2895" y="2241" font-size="23" font-weight="675" fill="#925222" text-anchor="start" >A29  o→i · 答复</text>
+<text x="2895" y="2278" font-size="22" font-weight="540" fill="#405D61" text-anchor="start" >按实际决定记录</text>
+<text x="1810" y="366" font-size="23" font-weight="675" fill="#327774" text-anchor="middle" >A30  d0→i</text>
+<text x="1810" y="404" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >课题</text>
+<text x="1810" y="466" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >范围清楚</text>
+<text x="2505" y="366" font-size="23" font-weight="675" fill="#327774" text-anchor="middle" >A31  o→d0</text>
+<text x="2505" y="404" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >草稿</text>
+<text x="2505" y="466" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >临时未验</text>
+<text x="1882" y="619" font-size="23" font-weight="675" fill="#327774" text-anchor="middle" >A32  d1→i</text>
+<text x="1882" y="657" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >场景</text>
+<text x="1882" y="719" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >目标清楚</text>
+<text x="2444" y="619" font-size="23" font-weight="675" fill="#327774" text-anchor="middle" >A33  o→d1</text>
+<text x="2444" y="657" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >原型</text>
+<text x="2444" y="719" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >临时未验</text>
+<text x="1882" y="1139" font-size="23" font-weight="675" fill="#327774" text-anchor="middle" >A34  d2→i</text>
+<text x="1882" y="1177" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >暂定字段</text>
+<text x="1882" y="1239" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >假设可撤</text>
+<text x="2444" y="1139" font-size="23" font-weight="675" fill="#327774" text-anchor="middle" >A35  o→d2</text>
+<text x="2444" y="1177" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >替身</text>
+<text x="2444" y="1239" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >临时未验</text>
+<text x="1810" y="1399" font-size="23" font-weight="675" fill="#327774" text-anchor="middle" >A36  d3→i</text>
+<text x="1810" y="1437" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >边界</text>
+<text x="1810" y="1499" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >验收已定</text>
+<text x="2505" y="1399" font-size="23" font-weight="675" fill="#327774" text-anchor="middle" >A37  o→d3</text>
+<text x="2505" y="1437" font-size="24" font-weight="650" fill="#162F32" text-anchor="middle" >夹具</text>
+<text x="2505" y="1499" font-size="22" font-weight="520" fill="#405D61" text-anchor="middle" >临时未验</text>
+<text x="867" y="1108" font-size="23" font-weight="675" fill="#176755" text-anchor="start" >A38  o→r · 续办单</text>
+<text x="867" y="1145" font-size="22" font-weight="540" fill="#405D61" text-anchor="start" >核现权与新要求</text>
+<text x="1532" y="531" font-size="23" font-weight="675" fill="#176755" text-anchor="end" >X01  r→j · 科研工单</text>
+<text x="1532" y="568" font-size="22" font-weight="540" fill="#405D61" text-anchor="end" >已获准研究</text>
+<text x="2788" y="533" font-size="23" font-weight="675" fill="#435E87" text-anchor="start" >X02  r→r · 研究回执</text>
+<text x="2788" y="570" font-size="22" font-weight="540" fill="#405D61" text-anchor="start" >同单同版核证</text>
+</g></svg>

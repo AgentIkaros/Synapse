@@ -1,0 +1,38 @@
+{
+  "binding": {
+    "project": "north-light",
+    "target": "sample",
+    "task": "demo-7-v1",
+    "round": 3,
+    "version": "v1",
+    "node": "R07",
+    "post": "P6",
+    "options": [],
+    "actor": "line-1",
+    "profile": "astra"
+  },
+  "state": "ready",
+  "read_only": false,
+  "authors": [
+    "line-1"
+  ],
+  "available": [
+    "interfaces",
+    "method",
+    "atlas",
+    "order-check",
+    "academic-paper-draft",
+    "dispatch",
+    "handover",
+    "kb-note",
+    "kb-read",
+    "paper-writing-pipeline"
+  ],
+  "access": {
+    "parent": "project-lead",
+    "readable_inputs": [],
+    "writable_outputs": [],
+    "frozen_inputs": [],
+    "parent_inputs": []
+  }
+}

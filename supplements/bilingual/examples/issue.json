@@ -1,0 +1,22 @@
+{
+  "binding": {
+    "project": "orchard",
+    "target": "catalog",
+    "task": "check-catalog",
+    "round": 1,
+    "version": "0.4.5",
+    "node": "E26",
+    "post": "P5",
+    "options": [],
+    "actor": "worker",
+    "profile": "local",
+    "execution": {
+      "channels": [
+        "local"
+      ],
+      "reviewer": null
+    }
+  },
+  "kind": "read",
+  "path": "inputs/labels.csv"
+}

@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "purpose": "Smoke check only. Fictional observatory props, no benchmark scores.",
+  "records": [
+    {"id":"prop","key":"stage","source":"fiction#A","parts":[[0,"纸月"]],"count":1,"start":1,"scope":"lab","end":8},
+    {"id":"note","key":"cue","source":"fiction#B","parts":[[1,"钟"],[0,"风"]],"count":2,"start":2,"scope":"lab","parents":["prop"],"pending":true}
+  ],
+  "cases": [
+    ["smoke-cue","cue",3,6,"ok","风钟",["fiction#A","fiction#B"],true],
+    ["smoke-limit","cue",3,5,"budget","",[],true],
+    ["smoke-expiry","cue",8,6,"lineage","",[],false]
+  ]
+}

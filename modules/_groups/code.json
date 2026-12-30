@@ -1,0 +1,11 @@
+{
+  "name": "code",
+  "summary": "写代码的项目：basic 加代码索引和统一测试",
+  "includes": [
+    "basic"
+  ],
+  "modules": [
+    "codeindex",
+    "checks"
+  ]
+}

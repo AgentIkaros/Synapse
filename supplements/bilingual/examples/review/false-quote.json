@@ -1,0 +1,39 @@
+{
+  "packet_key": "b464878fe5a1ba9f017bdadc0f54c1f011051b61adf609f8907bcb1ce63bffe9",
+  "artifact_digest": "b41d3380e3302aa76578ed7f918546c98bf8e489ae586b2226e3dd017ce01911",
+  "sources_digest": "af4c4b6236180771b94a7b261ca4947f06e3d75265985f58cf9448b0c7198e5f",
+  "reviewer": "checker",
+  "independent": true,
+  "omissions_checked": true,
+  "decision": "confirmed",
+  "rows": [
+    {
+      "line": 1,
+      "claims": [
+        {
+          "claim": "在干燥条件下，样筐的质量为 12 kg。",
+          "source": "basket",
+          "locator": "表 A，第 1 行",
+          "line": 1,
+          "quote": "干燥条件下，样筐质量为 21 kg。",
+          "support": "direct",
+          "values": [
+            {
+              "number": "12",
+              "unit": "kg"
+            }
+          ],
+          "conditions": "干燥条件下",
+          "rationale": "同一只样筐，原记录和报告都限定干燥条件，质量与单位一致。",
+          "verdict": "supported"
+        }
+      ],
+      "no_citation_reason": ""
+    },
+    {
+      "line": 2,
+      "claims": [],
+      "no_citation_reason": "这是一条后续操作建议，不陈述外部事实。"
+    }
+  ]
+}

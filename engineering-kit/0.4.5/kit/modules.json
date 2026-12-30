@@ -1,0 +1,35 @@
+{
+  "version": "0.4.5",
+  "entry": "offline",
+  "allowed_actions": [
+    "render",
+    "init-new",
+    "read-host-facts",
+    "local-replay"
+  ],
+  "modules": {
+    "roles": "check-before-action",
+    "skill_guidance": "skills/INDEX.md",
+    "node_bindings": "architecture/bindings.json",
+    "board": "BOARD.html",
+    "routing": "trusted-facts-only",
+    "handoff": "synthetic-ledger",
+    "reconnect": "diagnose-only",
+    "memory": "off",
+    "exchange": "off",
+    "research": "manual-bounded",
+    "status": "manual-local",
+    "architecture": "local-event-experiment",
+    "scholar": "relation-atlas/1.0",
+    "workflow": "architecture/workflow.json",
+    "guide": "architecture/README.md",
+    "protocol": "architecture/PROTOCOL.md",
+    "alignment": "offline-replay",
+    "exploration": "offline-bounded",
+    "research_relations": "atlas/README.md",
+    "atlas_schema": "atlas/atlas.schema.json"
+  },
+  "external_dispatch": false,
+  "install_hooks": false,
+  "auto_publish": false
+}

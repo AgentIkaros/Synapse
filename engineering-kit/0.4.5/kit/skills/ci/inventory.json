@@ -1,0 +1,65 @@
+[
+  {
+    "name": "coordinator",
+    "relative": "kit/prompts/coordinator.md",
+    "bytes": 8274,
+    "catalog_bytes": 332,
+    "chars": 3696,
+    "normalized_bytes": 8274,
+    "catalog_chars": 132
+  },
+  {
+    "name": "dispatch",
+    "relative": "kit/skills/cards/dispatch/SKILL.md",
+    "bytes": 10431,
+    "catalog_bytes": 197,
+    "chars": 4549,
+    "normalized_bytes": 10431,
+    "catalog_chars": 85
+  },
+  {
+    "name": "handover",
+    "relative": "kit/skills/cards/handover/SKILL.md",
+    "bytes": 4014,
+    "catalog_bytes": 296,
+    "chars": 1821,
+    "normalized_bytes": 3961,
+    "catalog_chars": 118
+  },
+  {
+    "name": "kb",
+    "relative": "kit/skills/cards/kb-read/SKILL.md",
+    "bytes": 5656,
+    "catalog_bytes": 326,
+    "chars": 2769,
+    "normalized_bytes": 5587,
+    "catalog_chars": 124
+  },
+  {
+    "name": "academic-paper-draft",
+    "relative": "kit/skills/cards/academic-paper-draft/SKILL.md",
+    "bytes": 7226,
+    "catalog_bytes": 314,
+    "chars": 3666,
+    "normalized_bytes": 7226,
+    "catalog_chars": 144
+  },
+  {
+    "name": "paper-writing-pipeline",
+    "relative": "kit/skills/cards/paper-writing-pipeline/SKILL.md",
+    "bytes": 9447,
+    "catalog_bytes": 447,
+    "chars": 5603,
+    "normalized_bytes": 9447,
+    "catalog_chars": 187
+  },
+  {
+    "name": "dispatch-gate",
+    "relative": "kit/skills/cards/dispatch/SKILL.md",
+    "bytes": 10906,
+    "catalog_bytes": 359,
+    "chars": 4720,
+    "normalized_bytes": 10906,
+    "catalog_chars": 153
+  }
+]

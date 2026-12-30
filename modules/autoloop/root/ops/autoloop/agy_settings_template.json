@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [],
+    "deny": [
+      "command(regex:(?is).*\\b(rm|del|erase|rmdir|rd|Remove-Item|taskkill|Stop-Process|shutdown)\\s.*)",
+      "command(regex:(?is).*git\\s+(push|merge|reset\\s+--hard|worktree\\s+remove|branch\\s+-D|checkout\\s+master|switch\\s+master).*)",
+      "command(regex:(?is).*(persona|[/\\\\]private|secrets).*)",
+      "command(regex:(?is).*\\b(curl|wget|Invoke-WebRequest|iwr|Invoke-RestMethod|irm|Start-BitsTransfer|ssh|scp|ftp|Send-MailMessage|WebClient|HttpClient)\\b.*)",
+      "mcp(*)"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "team",
+  "summary": "多人协作的项目：basic 加协作区和数据目录",
+  "includes": [
+    "basic"
+  ],
+  "modules": [
+    "collab",
+    "data"
+  ]
+}

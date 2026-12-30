@@ -1,0 +1,31 @@
+{
+  "01-work": {
+    "edges": 40,
+    "segments": 69,
+    "labels": 281,
+    "lidClearance": {
+      "E05": 12.6,
+      "E08": 12.6,
+      "E14": 12.6,
+      "E18": 12.6,
+      "E27": 12.6
+    },
+    "errors": [],
+    "textBoxPairs": [],
+    "repeated": true
+  },
+  "02-study": {
+    "edges": 35,
+    "segments": 52,
+    "labels": 264,
+    "lidClearance": {
+      "R06": 12.6,
+      "R09": 12.6,
+      "R14": 12.6,
+      "R24": 12.6
+    },
+    "errors": [],
+    "textBoxPairs": [],
+    "repeated": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "codeindex",
+  "version": "1.0.0",
+  "summary": "代码索引：查符号、文件和依赖，压缩前后台更新",
+  "order": 60,
+  "detect": [
+    "knowledge/tools/code_scan.py"
+  ],
+  "agents_marker": "code_scan.py --query",
+  "project": {
+    "scan": {
+      "enabled": true,
+      "cpu_max_pct": 70,
+      "min_interval_min": 30,
+      "time_budget_s": 180,
+      "code_roots": [
+        "."
+      ],
+      "code_exclude": [
+        ".git",
+        "node_modules",
+        ".venv",
+        "venv",
+        "__pycache__",
+        "dist",
+        "build",
+        "knowledge/generated"
+      ]
+    }
+  },
+  "guard": {
+    "protect_allow_commands": [
+      "auto_scan.py",
+      "code_scan.py"
+    ]
+  },
+  "root": true,
+  "agents": "AGENTS.part.md",
+  "requires": []
+}

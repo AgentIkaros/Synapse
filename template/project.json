@@ -1,0 +1,49 @@
+{
+  "name": "{{PROJECT_NAME}}",
+  "slug": "{{PROJECT_SLUG}}",
+  "root": "{{PROJECT_ROOT}}",
+  "python": "{{PYTHON}}",
+  "template_root": "{{TEMPLATE_ROOT}}",
+  "guard": {
+    "deny_paths": [],
+    "deny_globs": [],
+    "protect_paths": [],
+    "protect_allow_commands": [],
+    "deny_commands": [
+      {
+        "pattern": "(?<![\\w.-])(?<!git )rm\\s+(?:[^\\s;|&]+\\s+)*?(?:-[a-zA-Z]*[rR][a-zA-Z]*|--recursive)(?=[\\s;|&]|$)",
+        "reason": "不做递归删除：先列出内容，逐个删或挪到归档目录"
+      },
+      {
+        "pattern": "(?<!git )\\b(?:Remove-Item|ri|rm|rmdir|rd|del|erase)\\b[^;|&\\n]*?\\s-r(?:e(?:c(?:u(?:r(?:s(?:e)?)?)?)?)?)?(?=[\\s:;|&]|$)",
+        "reason": "不做递归删除（Remove-Item -Recurse）：先列出内容，逐个删或挪到归档目录"
+      },
+      {
+        "pattern": "\\b(?:rd|rmdir)\\s+(?:/q\\s+)?/s\\b",
+        "reason": "不做递归删除（rd /s）：先列出内容，逐个删或挪到归档目录"
+      },
+      {
+        "pattern": "\\bgit\\s+(?:-\\S+\\s+(?:[^\\s-]\\S*\\s+)?)*stash\\b(?!\\s+(?:list|show)\\b)",
+        "reason": "不用 git stash：会把别人的未提交改动藏起来；要保存进度就提交到自己的分支"
+      },
+      {
+        "pattern": "\\bgit\\s+(?:-\\S+\\s+(?:[^\\s-]\\S*\\s+)?)*reset\\b[^;|&\\n]*--hard\\b",
+        "reason": "不用 git reset --hard：会丢掉未提交的改动；先说明要回退什么，用 git revert 或新提交"
+      },
+      {
+        "pattern": "\\bgit\\s+(?:-\\S+\\s+(?:[^\\s-]\\S*\\s+)?)*clean\\b[^;|&\\n]*(?:\\s-[a-zA-Z]*f|--force)",
+        "reason": "不用 git clean -f：会永久删掉未跟踪文件；先 git clean -n 列出来，逐个处理"
+      }
+    ],
+    "ancestor_search": "exclude",
+    "readonly_paths": [
+      "{{TEMPLATE_ROOT}}/**"
+    ],
+    "readonly_exempt_when_project_in": [
+      "{{TEMPLATE_ROOT}}"
+    ],
+    "readonly_allow_commands": [],
+    "readonly_reason": "是项目模板的正本，对别的项目只读：可以读、可以运行 tools/new_project.ps1 把它生成到你自己的项目目录，不要在里面改任何东西。发现模板有问题，告诉用户或总协调，由模板这条线来改"
+  },
+  "license": "LicenseRef-Synapse-Restricted-1.0"
+}

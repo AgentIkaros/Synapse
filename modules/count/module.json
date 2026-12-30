@@ -1,0 +1,12 @@
+{
+  "name": "count",
+  "version": "1.0.0",
+  "summary": "文本计数：W1 词数、句数和汉字数",
+  "order": 70,
+  "detect": [
+    "ops/count.py"
+  ],
+  "root": true,
+  "agents": "AGENTS.part.md",
+  "requires": []
+}

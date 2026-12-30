@@ -1,0 +1,8 @@
+{
+  "id": "astra",
+  "model": "gpt-6.3-astra",
+  "version": "0.1.0",
+  "transport": "offline",
+  "live_verified": false,
+  "tools_parallel_default": false
+}

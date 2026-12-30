@@ -1,0 +1,8 @@
+{
+  "id": "agy",
+  "model": "gemini-4-neon-medium",
+  "version": "0.1.0",
+  "transport": "offline",
+  "live_verified": false,
+  "tools_parallel_default": false
+}

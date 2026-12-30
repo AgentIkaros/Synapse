@@ -1,0 +1,36 @@
+{
+  "project": "refactor",
+  "version": "r-seven",
+  "reviews": [
+    {
+      "id": "scope",
+      "author": "lead",
+      "round": 1,
+      "decision": "passed",
+      "reviewer": "examiner",
+      "proof": "06a64a0d386f2c656b7c9e090d3391d0ba0a7dc941b122bd4cb6120d69ae8833",
+      "at": 1797594700,
+      "expires": 1797595800
+    },
+    {
+      "id": "adapter",
+      "author": "model",
+      "round": 1,
+      "decision": "passed",
+      "reviewer": "examiner",
+      "proof": "d7c939eaad5198faccc7ace44cc3d7b8692dde8b20aeaa9d44a6831fefa11423",
+      "at": 1797594720,
+      "expires": 1797595800
+    },
+    {
+      "id": "sample",
+      "author": "verify",
+      "round": 1,
+      "decision": "pending",
+      "reviewer": "examiner",
+      "proof": "",
+      "at": 1797594740,
+      "expires": 1797595800
+    }
+  ]
+}

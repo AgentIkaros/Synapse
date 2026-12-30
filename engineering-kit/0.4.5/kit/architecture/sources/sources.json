@@ -1,0 +1,257 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "title": "ICMJE · Preparing a Manuscript for Submission to a Medical Journal",
+      "url": "https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html",
+      "location": "g. References → i. General Considerations",
+      "nodes": [
+        "R15",
+        "R12",
+        "R21"
+      ],
+      "category": "建议",
+      "source": "尽量引用原始研究，检查引文能否支持主张，留意撤稿。",
+      "use": "把综述当作检索入口。对关键断言回查原论文的方法、结果和表图，记录版本、更正或撤稿状态。",
+      "limit": "医学稿件指南。只有摘要时标明核验层级，不把摘要扩写成全文结论。"
+    },
+    {
+      "id": "S02",
+      "title": "Cochrane Handbook · Chapter 4: Searching for and selecting studies",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+      "location": "Key Points、§§4.5、4.6.1–4.6.4",
+      "nodes": [
+        "R15",
+        "R18",
+        "R14",
+        "R21"
+      ],
+      "category": "建议",
+      "source": "记录检索过程，取得候选全文并识别同一研究的不同报告；可先试用筛选标准。",
+      "use": "保存检索库、检索式、日期和纳排理由。把同研究的多份报告串联，按研究计数，试筛有分歧的材料。 运行中遇阻时换同义词和主题词，再按相似机制查邻域方法。",
+      "limit": "适用于证据综合。一般查证不宣称做完了系统综述，检索不到也不等于研究不存在。 邻域迁移需另验前提。"
+    },
+    {
+      "id": "S03",
+      "title": "NASA GSFC-HDBK-8004 · Guideline for Failure Modes and Effects Analysis and Risk Assessment",
+      "url": "https://standards.nasa.gov/sites/default/files/standards/GSFC/Baseline/0/GSFC-HDBK-8004_Approved_1.pdf",
+      "location": "§4.1 General，正文第 12 页",
+      "nodes": [
+        "R16",
+        "R07"
+      ],
+      "category": "可选",
+      "source": "工程失效模式分析追踪单项失效的原因、影响、可能性、探测和缓解，随设计与测试更新。",
+      "use": "预演时先假定目标落空，倒推原因。若能识别具体部件或流程，再列失效模式、信号、后果和缓解动作，并在运行中更新。",
+      "limit": "倒推问题是本模板的提问方式。FMECA 是结构化工程分析；只列担忧不能称完成 FMECA，也不代表 NASA 认证。"
+    },
+    {
+      "id": "S04",
+      "title": "STROBE Statement · Combined checklist for observational studies",
+      "url": "https://www.strobe-statement.org/fileadmin/Strobe/uploads/checklists/STROBE_checklist_v4_combined.pdf",
+      "location": "合并表第 7、9、12、16、19、20 项，PDF 第 1–2 页",
+      "nodes": [
+        "R17",
+        "R05",
+        "R13",
+        "R08",
+        "R22"
+      ],
+      "category": "建议",
+      "source": "报告潜在混杂、偏差来源、调整方法、估计精度和解释的局限。",
+      "use": "先列竞争解释和可区分它们的证据。观察研究对照调整前后结果，检查偏差方向与敏感性，限制因果措辞。",
+      "limit": "它是观察性流行病学报告清单。列出或调整混杂因素无法单独证明因果识别成立。"
+    },
+    {
+      "id": "S05",
+      "title": "NIST/SEMATECH · What are the steps of DOE?",
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section1/pri14.htm",
+      "location": "§5.1.4，实际注意事项及序贯或迭代段",
+      "nodes": [
+        "R17",
+        "R18",
+        "R07",
+        "R14",
+        "R19"
+      ],
+      "category": "建议",
+      "source": "先检查量具与试验可行性，留应变余量，观察漂移并记录变更；可以分小步试验。",
+      "use": "列资源、依赖和可完成的验证范围。先小规模跑通测量与记录流程，运行中核漂移、资源消耗和非计划变更。",
+      "limit": "面向受控工程实验。预试只能确认已检查的环节，不能据此宣称主假设成立；原始记录依权限和保留期管理。"
+    },
+    {
+      "id": "S06",
+      "title": "NIST/SEMATECH · Mirror-Image foldover designs",
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3381.htm",
+      "location": "§5.3.3.8.1，首段及分辨率 III 到 IV 的示例",
+      "nodes": [
+        "R05",
+        "R12",
+        "R13",
+        "R22"
+      ],
+      "category": "可选",
+      "source": "对适宜的分数因子设计，镜像折叠可分离主效应与二因素交互的混杂。",
+      "use": "先列别名关系。若目标效应仍混杂，补相反符号的设计点或另做确认；补完重核可估计的效应。",
+      "limit": "限定在适用设计，不能保证所有交互都可分离。无法补组时明确哪些效应无法归因。"
+    },
+    {
+      "id": "S07",
+      "title": "Center for Open Science · Preregistration",
+      "url": "https://www.cos.io/initiatives/prereg",
+      "location": "Transparent Changes；FAQ 关于探索与确认及已开始研究的调整",
+      "nodes": [
+        "R06",
+        "R07",
+        "R08",
+        "R14",
+        "R23"
+      ],
+      "category": "建议",
+      "source": "区分预定与探索性分析，透明披露计划的变化与未报告的原定分析。",
+      "use": "在看到目标结果前记明假设、方法、判据和退出规则。保留原版，新增偏离时间、当时已见信息、原因及影响。",
+      "limit": "本地事前记录不等于正式预注册。已见数据须标明；事后发现保留探索身份，重新确认另取适当证据。"
+    },
+    {
+      "id": "S08",
+      "title": "Cochrane Handbook · Chapter 5: Collecting data",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+      "location": "§5.2.1 与 §5.4 Step 4，数据提取表试用",
+      "nodes": [
+        "R18",
+        "R15",
+        "R12"
+      ],
+      "category": "可选",
+      "source": "建议在正式提取前试用数据表，并与来源核对提取结果和字段。",
+      "use": "用少量获准报告试填，核对字段定义、缺漏和原文位置。若规则变更，注明旧记录哪些需要重查。",
+      "limit": "面向综述数据提取。小样本试填不证明覆盖完整，也不能替代相应领域的独立核对。"
+    },
+    {
+      "id": "S09",
+      "title": "NIST Technical Note 1297 · Reporting Uncertainty",
+      "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-7-reporting-uncertainty",
+      "location": "§§7.1–7.3",
+      "nodes": [
+        "R05",
+        "R07",
+        "R08",
+        "R12",
+        "R23"
+      ],
+      "category": "建议",
+      "source": "说明不确定度分量和评定方式；给出扩展不确定度时说明覆盖因子，并说明概率解释的依据。",
+      "use": "测量任务记录单位、误差来源和合成方法。按事前判据判断不确定度是否影响结论，跨界且无明确规则时补证或保留未决。",
+      "limit": "只适用于量值测量。跨界处理是本模板的保守建议；覆盖因子不能脱离假设直接换成固定置信水平。"
+    },
+    {
+      "id": "S10",
+      "title": "National Academies · Reproducibility and Replicability in Science",
+      "url": "https://www.nationalacademies.org/read/25303/chapter/3",
+      "location": "Summary → Definitions，2019 年",
+      "nodes": [
+        "R13",
+        "R08",
+        "R12",
+        "R23"
+      ],
+      "category": "建议",
+      "source": "区分同数据、同计算条件的复算和使用自有新数据检验同一科学问题的重复研究。",
+      "use": "分别记录输入、代码、环境与差异，另标是否使用独立新数据。指定能推翻结论的检查，分开报告通过项与未验项。",
+      "limit": "术语沿用该报告。换执行者不自动产生新数据；一次差异需要解释，不直接判定理论为假。"
+    },
+    {
+      "id": "S11",
+      "title": "Cochrane Handbook · Chapter 13: Assessing risk of bias due to missing evidence in a meta-analysis",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13",
+      "location": "Key Points 与 §13.1 Introduction",
+      "nodes": [
+        "R08",
+        "R12",
+        "R14",
+        "R21"
+      ],
+      "category": "建议",
+      "source": "结果的方向、大小或显著性影响报告选择，会使综合证据出现偏差。",
+      "use": "逐项对照原计划，保留零结果、反向结果、失败运行和缺失理由。区分结果接近零、精度不足和根本没有结果。",
+      "limit": "针对证据综合的缺报风险。内部完整入档不要求公开原数据；未报告不能按零效应填补。"
+    },
+    {
+      "id": "S12",
+      "title": "Tong、Sainsbury、Craig · COREQ: a 32-item checklist for interviews and focus groups",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17872937/",
+      "location": "作者摘要 Methods 与 Results，PMID 17872937，DOI 10.1093/intqhc/mzm042",
+      "nodes": [
+        "R05",
+        "R13",
+        "R14",
+        "R21"
+      ],
+      "category": "可选",
+      "source": "作者摘要涉及研究者反思、抽样与情境、记录方式、主题形成和参与者核对。",
+      "use": "访谈或焦点小组保留取样理由、研究者立场和主题推导路径。用相反材料检查解释，说明是否有条件进行参与者核对。",
+      "limit": "仅核作者摘要，未核全文清单。相反材料检查是模板建议；不能据此要求联系参与者、公开引文或给所有定性研究打分。"
+    },
+    {
+      "id": "S13",
+      "title": "NIST/SEMATECH · Are the model residuals well-behaved?",
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section2/pri24.htm",
+      "location": "§5.2.4，残差假设与偏离",
+      "nodes": [
+        "R19",
+        "R20"
+      ],
+      "category": "可选",
+      "source": "检查残差是否随时间、预测量或因素设置呈现未解释结构。",
+      "use": "若残差持续呈现结构，记录触发图样、输入和版本，先查漂移、异常点来源与假设，再决定是否重建模型。",
+      "limit": "限符合相应假设的拟合任务。图样是诊断线索，不能据此直接删点或锁定原因。"
+    },
+    {
+      "id": "S14",
+      "title": "NIST/SEMATECH · How to confirm DOE results (confirmatory runs)",
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section4/pri46.htm",
+      "location": "§5.4.6，原环境复现与异常检查清单",
+      "nodes": [
+        "R19",
+        "R20",
+        "R23",
+        "R24"
+      ],
+      "category": "建议",
+      "source": "确认运行尽量重现初始环境；意外结果应核环境变化、设置、模型和预测值。",
+      "use": "先分开记录条件变化、实现错误和解释冲突。修正后按原口径重跑，列预期、实测与未解释差异；必要时另立后续试验。",
+      "limit": "工程确认不等于独立新数据复制。更换指标或目标后只能另列结果，不能混算增益。"
+    },
+    {
+      "id": "S15",
+      "title": "NASA Systems Engineering Handbook, Rev. 2",
+      "url": "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf",
+      "location": "§6.8.1.2 Process Activities，PDF 第 177–180 页",
+      "nodes": [
+        "R17",
+        "R20",
+        "R22",
+        "R24"
+      ],
+      "category": "建议",
+      "source": "比较候选方案时纳入成本、风险和约束，检查不确定性是否足以改变排序。",
+      "use": "给竞争解释各写一条不同预测，优先做能改变判断且获准、可负担的最小检查。先约定结果对应的去向，不能区分就保留未知。",
+      "limit": "最小区分试验是模板推导。决策分析本身不证明因果，资源不足也不能简化掉必要的有效性检查。"
+    },
+    {
+      "id": "S16",
+      "title": "Cochrane Handbook · Chapter 15: Interpreting results and drawing conclusions",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15",
+      "location": "§15.3.2，P 值与统计显著性",
+      "nodes": [
+        "R08",
+        "R21",
+        "R24"
+      ],
+      "category": "建议",
+      "source": "不能把较大的 P 值直接解释为干预毫无效果，需结合区间和效应大小。",
+      "use": "查阴性结果时核精度和可排除的效应范围。证据不足就记录未知、可区分所欠证据及下次触发条件。",
+      "limit": "只讨论相应统计推断。资料空白无法证明无效或首创；定性研究与证明不套用 P 值规则。"
+    }
+  ]
+}

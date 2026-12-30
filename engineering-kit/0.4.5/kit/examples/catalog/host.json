@@ -1,0 +1,75 @@
+{
+  "project": "catalog",
+  "version": "r-nine",
+  "lead": "editor",
+  "confirmed": true,
+  "expires_at": 1797595800,
+  "identity": {
+    "project": "catalog",
+    "version": "r-nine",
+    "line": "editor",
+    "confirmed": true,
+    "expires_at": 1797595800
+  },
+  "lines": [
+    {
+      "id": "editor",
+      "parent": null
+    },
+    {
+      "id": "index",
+      "parent": "editor"
+    },
+    {
+      "id": "proof",
+      "parent": "editor"
+    },
+    {
+      "id": "print",
+      "parent": "editor"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "draft",
+      "line": "editor",
+      "round": 1
+    },
+    {
+      "id": "clean",
+      "line": "index",
+      "round": 1
+    },
+    {
+      "id": "source",
+      "line": "proof",
+      "round": 1
+    },
+    {
+      "id": "make",
+      "line": "print",
+      "round": 2
+    },
+    {
+      "id": "check",
+      "line": "proof",
+      "round": 2
+    },
+    {
+      "id": "export",
+      "line": "print",
+      "round": 3
+    }
+  ],
+  "requests": [],
+  "decisions": [],
+  "example": true,
+  "clock": 1797595200,
+  "tool": "work-map-local/1",
+  "allow_local_render": true,
+  "inputs": {
+    "plan": "818492bce0bd966ca48ab075b9f24d816145fbf6527e3f538b1f0ddcfcd1ed99",
+    "reviews": "5006903d2edec9854e48de0dc23766cae9db229f33337287db004ecea7fa2733",
+    "brief": "da1e696762df2225cc6a4fae6ce4a4edf3fcd8a8b97804a1973c6df69d3a1d12"
+  }
+}

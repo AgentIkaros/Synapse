@@ -1,0 +1,42 @@
+{
+  "binding": {
+    "project": "orchard",
+    "target": "catalog",
+    "task": "check-catalog",
+    "round": 1,
+    "version": "0.4.5",
+    "node": "E26",
+    "post": "P5",
+    "options": [],
+    "actor": "worker",
+    "profile": "local",
+    "execution": {
+      "channels": [
+        "local",
+        "agy"
+      ],
+      "reviewer": "checker"
+    }
+  },
+  "state": "ready",
+  "read_only": false,
+  "authors": [
+    "writer"
+  ],
+  "available": [],
+  "access": {
+    "parent": "lead",
+    "readable_inputs": [
+      "inputs/list.csv"
+    ],
+    "writable_outputs": [
+      "out/report.md"
+    ],
+    "frozen_inputs": [
+      "inputs/list.csv"
+    ],
+    "parent_inputs": [
+      "inputs/labels.csv"
+    ]
+  }
+}

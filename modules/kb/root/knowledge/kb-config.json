@@ -1,0 +1,4 @@
+{
+  "_说明": "本项目知识库的配置。只写和缺省值不同的项；全部可配项和缺省值见 knowledge/tools/kb.py 的 DEFAULT_CONFIG。",
+  "project": "{{PROJECT_NAME}}"
+}

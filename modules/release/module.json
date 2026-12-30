@@ -1,0 +1,19 @@
+{
+  "name": "release",
+  "version": "1.1.0",
+  "summary": "单一数源：程序出发布包，文档和图表只读它",
+  "files": [
+    "RULES.md",
+    "tools/release.py",
+    "tools/table_to_values.py"
+  ],
+  "required": [],
+  "config": {
+    "releases_dir": "releases",
+    "scan_globs": [
+      "**/*.tex"
+    ],
+    "units": {}
+  },
+  "requires": []
+}

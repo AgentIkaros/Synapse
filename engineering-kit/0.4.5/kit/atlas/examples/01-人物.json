@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "kind": "人物",
+  "topic": "人物示例",
+  "description": "完全虚构的离线练习，网址是占位符。",
+  "source": "https://example.invalid/demo",
+  "groups": [
+    "主线",
+    "旁支"
+  ],
+  "nodes": [
+    {
+      "id": "f0",
+      "title": "虚构人物1",
+      "year": "2026",
+      "kind": "人物",
+      "role": "示例",
+      "basis": "演示数据",
+      "source": {
+        "占位": "https://example.invalid/demo"
+      },
+      "scope": "direct",
+      "label": "人物1",
+      "detail": "虚构数据，仅验证格式与交互。",
+      "group": 0,
+      "slot": 0
+    },
+    {
+      "id": "f1",
+      "title": "虚构人物2",
+      "year": "2026",
+      "kind": "人物",
+      "role": "示例",
+      "basis": "演示数据",
+      "source": {
+        "占位": "https://example.invalid/demo"
+      },
+      "scope": "direct",
+      "label": "人物2",
+      "detail": "虚构数据，仅验证格式与交互。",
+      "group": 0,
+      "slot": 1
+    },
+    {
+      "id": "f2",
+      "title": "虚构人物3",
+      "year": "2026",
+      "kind": "人物",
+      "role": "示例",
+      "basis": "演示数据",
+      "source": {
+        "占位": "https://example.invalid/demo"
+      },
+      "scope": "related",
+      "label": "人物3",
+      "detail": "虚构数据，仅验证格式与交互。",
+      "group": 1,
+      "slot": 2
+    }
+  ],
+  "edges": [
+    {
+      "a": "root",
+      "b": "f0",
+      "type": "verified",
+      "strength": 1,
+      "why": "演示连接",
+      "source": "https://example.invalid/demo"
+    },
+    {
+      "a": "root",
+      "b": "f1",
+      "type": "verified",
+      "strength": 1,
+      "why": "演示连接",
+      "source": "https://example.invalid/demo"
+    },
+    {
+      "a": "root",
+      "b": "f2",
+      "type": "inferred",
+      "strength": 1,
+      "why": "演示连接",
+      "source": "https://example.invalid/demo"
+    }
+  ],
+  "coverage": {
+    "asOf": "2026-01-01",
+    "scope": "仅限虚构夹具",
+    "selection": "演示",
+    "displayed": 3,
+    "checked": 2,
+    "related": 1,
+    "pending": 0
+  },
+  "supplement": []
+}

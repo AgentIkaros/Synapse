@@ -1,0 +1,14 @@
+{
+  "name": "kbviz",
+  "version": "1.0.0",
+  "summary": "知识库图谱页：条目关系画成可离线打开的网页",
+  "requires": [
+    "kb"
+  ],
+  "order": 90,
+  "detect": [
+    "knowledge/tools/render.py"
+  ],
+  "root": true,
+  "agents": "AGENTS.part.md"
+}

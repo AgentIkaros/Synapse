@@ -1,0 +1,13 @@
+{
+  "name": "checks",
+  "version": "1.0.0",
+  "summary": "统一测试：一条命令跑项目登记的检查并计数",
+  "order": 45,
+  "detect": [
+    "ops/checks.py"
+  ],
+  "agents_marker": "ops/checks.py run",
+  "root": true,
+  "agents": "AGENTS.part.md",
+  "requires": []
+}

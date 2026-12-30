@@ -1,0 +1,56 @@
+{
+  "project": "catalog",
+  "version": "r-nine",
+  "reviews": [
+    {
+      "id": "draft",
+      "author": "editor",
+      "round": 1,
+      "decision": "passed",
+      "reviewer": "examiner",
+      "proof": "78d268056ea41d758fea0efee35cedf712301a2418dbd7c5959552722f4ccd92",
+      "at": 1797594700,
+      "expires": 1797595800
+    },
+    {
+      "id": "clean",
+      "author": "index",
+      "round": 1,
+      "decision": "passed",
+      "reviewer": "examiner",
+      "proof": "d97b2b46b9e43b7c5b8dce309b91e4b82d847e74cc5b559378c22cc16a095872",
+      "at": 1797594720,
+      "expires": 1797595800
+    },
+    {
+      "id": "source",
+      "author": "proof",
+      "round": 1,
+      "decision": "passed",
+      "reviewer": "examiner",
+      "proof": "8fd4118fdfb2ed645e9db5739ddd9df9b203a456425f75f2341cc3999b3d8312",
+      "at": 1797594740,
+      "expires": 1797595800
+    },
+    {
+      "id": "make",
+      "author": "print",
+      "round": 2,
+      "decision": "passed",
+      "reviewer": "examiner",
+      "proof": "4fde359eba82c8578b39fbe3b97de47c470701f9719f6c5e3648a77950242172",
+      "at": 1797594760,
+      "expires": 1797595800
+    },
+    {
+      "id": "check",
+      "author": "proof",
+      "round": 2,
+      "decision": "failed",
+      "reviewer": "examiner",
+      "proof": "c628508fd410e11a1e6c4ef06596a4dd340fd4da75ea05543423ef48ecbb005f",
+      "at": 1797594780,
+      "expires": 1797595800
+    }
+  ]
+}

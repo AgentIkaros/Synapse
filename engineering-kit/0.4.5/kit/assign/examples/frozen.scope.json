@@ -1,0 +1,45 @@
+{
+  "binding": {
+    "project": "north-light",
+    "target": "sample",
+    "task": "demo-7-v1",
+    "round": 8,
+    "version": "v1",
+    "node": "E26",
+    "post": "P6",
+    "options": [],
+    "actor": "line-1",
+    "profile": "astra"
+  },
+  "state": "ready",
+  "read_only": true,
+  "authors": [
+    "line-1"
+  ],
+  "available": [
+    "interfaces",
+    "method",
+    "atlas",
+    "order-check",
+    "academic-paper-draft",
+    "dispatch",
+    "handover",
+    "kb-note",
+    "kb-read",
+    "paper-writing-pipeline"
+  ],
+  "access": {
+    "parent": "project-lead",
+    "readable_inputs": [
+      "increment07/solver.py",
+      "increment08/compute.py"
+    ],
+    "writable_outputs": [],
+    "frozen_inputs": [
+      "increment05/case/bundle.json"
+    ],
+    "parent_inputs": [
+      "increment05/case/bundle.json"
+    ]
+  }
+}

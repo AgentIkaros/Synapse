@@ -1,0 +1,69 @@
+{
+  "name": "coscientist",
+  "version": "1.1.0",
+  "summary": "构思锦标赛：评审、Elo 排序、进化与元评审",
+  "order": 86,
+  "detect": [
+    "ops/autoloop/cosci.py"
+  ],
+  "root": true,
+  "files": [
+    "README.md"
+  ],
+  "agents": "AGENTS.part.md",
+  "requires": [
+    "autoloop"
+  ],
+  "config": {
+    "enabled": false,
+    "state_dir": "auto/cosci",
+    "pool": "auto/hypotheses.jsonl",
+    "criteria": [
+      "alignment",
+      "plausibility",
+      "novelty",
+      "testability",
+      "safety"
+    ],
+    "pass_mean": 6.0,
+    "fail_floor": 4.0,
+    "full_review_requires_search": true,
+    "proximity": {
+      "link_threshold": 0.35,
+      "dup_threshold": 0.8
+    },
+    "tournament": {
+      "top_k_debate": 6,
+      "matches_per_call": 6,
+      "min_matches": 3,
+      "k_factor": 32.0,
+      "requires_full_review": true,
+      "max_matches_per_hyp": 10,
+      "max_debate_turns": 10
+    },
+    "evolve": {
+      "parent_top_k": 5
+    },
+    "convergence": {
+      "top_n": 10,
+      "patience": 3,
+      "min_gain": 5.0
+    },
+    "budget": {
+      "max_hypotheses": 60,
+      "max_matches": 400
+    },
+    "observation_outcomes": [
+      "already_explained",
+      "other_more_likely",
+      "missing_piece",
+      "neutral",
+      "disproved"
+    ],
+    "promote": {
+      "top_k": 2,
+      "one_per_cluster": true,
+      "require_full_review": true
+    }
+  }
+}

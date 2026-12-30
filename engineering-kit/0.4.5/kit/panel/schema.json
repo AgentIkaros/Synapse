@@ -1,0 +1,247 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "team-board/1",
+  "description": "结构约束。重复字段、512 KiB、项目绑定、图引用和环、时序与撤销由 io.js 在读取时核对。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "project",
+    "name",
+    "demo",
+    "seq",
+    "now",
+    "ttl",
+    "rows"
+  ],
+  "properties": {
+    "schema": {
+      "const": "team-board/1"
+    },
+    "project": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]{1,48}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[A-Za-z0-9\\u3400-\\u9fff ，。、；：？！·《》（）【】“”‘’—…()_+%-]+$",
+      "not": {
+        "pattern": "^ | $"
+      }
+    },
+    "demo": {
+      "type": "boolean"
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "now": {
+      "type": "integer",
+      "minimum": 1000000000000,
+      "maximum": 9999999999999
+    },
+    "ttl": {
+      "const": 120000
+    },
+    "rows": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "key",
+          "round",
+          "post",
+          "node",
+          "title",
+          "owner",
+          "host",
+          "runtime",
+          "attention",
+          "deps",
+          "parent",
+          "next",
+          "observedAt",
+          "ok",
+          "proof"
+        ],
+        "properties": {
+          "key": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]{1,48}$"
+          },
+          "round": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "post": {
+            "type": "string",
+            "pattern": "^P[0-9]$"
+          },
+          "node": {
+            "type": "string",
+            "pattern": "^(?:E(?:0[1-9]|1[1-9]|2[0-7])|R(?:0[1-9]|1[0-9]|2[0-4]))$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80,
+            "pattern": "^[A-Za-z0-9\\u3400-\\u9fff ，。、；：？！·《》（）【】“”‘’—…()_+%-]+$",
+            "not": {
+              "pattern": "^ | $"
+            }
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9\\u3400-\\u9fff ，。、；：？！·《》（）【】“”‘’—…()_+%-]+$",
+            "not": {
+              "pattern": "^ | $"
+            }
+          },
+          "host": {
+            "enum": [
+              "Codex",
+              "AGY",
+              "DSH",
+              "Local"
+            ]
+          },
+          "runtime": {
+            "enum": [
+              "active",
+              "idle",
+              "unknown"
+            ]
+          },
+          "attention": {
+            "enum": [
+              "none",
+              "input",
+              "approval",
+              "internal"
+            ]
+          },
+          "deps": {
+            "type": "array",
+            "maxItems": 99,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]{1,48}$"
+            }
+          },
+          "parent": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9-]{1,48}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "next": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240,
+            "pattern": "^[A-Za-z0-9\\u3400-\\u9fff ，。、；：？！·《》（）【】“”‘’—…()_+%-]+$",
+            "not": {
+              "pattern": "^ | $"
+            }
+          },
+          "observedAt": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1000000000000,
+                "maximum": 9999999999999
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "ok": {
+            "type": "boolean"
+          },
+          "proof": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "at",
+                  "kind",
+                  "text",
+                  "artifact"
+                ],
+                "properties": {
+                  "at": {
+                    "type": "integer",
+                    "minimum": 1000000000000,
+                    "maximum": 9999999999999
+                  },
+                  "kind": {
+                    "enum": [
+                      "checked",
+                      "delivered"
+                    ]
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 240,
+                    "pattern": "^[A-Za-z0-9\\u3400-\\u9fff ，。、；：？！·《》（）【】“”‘’—…()_+%-]+$",
+                    "not": {
+                      "pattern": "^ | $"
+                    }
+                  },
+                  "artifact": {
+                    "enum": [
+                      null,
+                      "atlas/index.html",
+                      "atlas/references.csv",
+                      "architecture/interfaces.md",
+                      "architecture/01-collaboration.png",
+                      "architecture/02-research.png",
+                      "TASK.md",
+                      "STATUS.md"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "if": {
+          "properties": {
+            "ok": {
+              "const": true
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "observedAt": {
+              "type": "integer",
+              "minimum": 1000000000000,
+              "maximum": 9999999999999
+            }
+          }
+        }
+      }
+    }
+  }
+}

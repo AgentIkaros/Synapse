@@ -1,0 +1,11 @@
+{
+  "id": "deepseek",
+  "model": "deepseek-flash",
+  "version": "DeepSeek-V4.1-Flash-1214",
+  "version_checked_utc": "2026-12-18",
+  "transport": "offline",
+  "live_verified": false,
+  "tools_parallel_default": false,
+  "thinking": {"type": "enabled"},
+  "reasoning_effort": "high"
+}

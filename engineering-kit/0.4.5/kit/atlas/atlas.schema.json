@@ -1,0 +1,386 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:synapse:relation-atlas:1.0.0",
+  "title": "关系星图 v1.0 · 含覆盖清单",
+  "description": "checked 只计直接条目。图内计 nodes，图外及待核计 supplement。坐标、端点和数量联查使用随附校验器。",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^(?!root$)[a-zA-Z0-9_-]{1,16}$"
+    },
+    "url": {
+      "type": "string",
+      "maxLength": 2048,
+      "pattern": "^https://[a-zA-Z0-9-]+(?:\\.[a-zA-Z0-9-]+)+(?:[/?#][^\\s\\\\]*)?$"
+    },
+    "sources": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 32,
+      "propertyNames": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 60,
+        "pattern": "\\S"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/url"
+      }
+    },
+    "node": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "year",
+        "kind",
+        "role",
+        "basis",
+        "source",
+        "scope",
+        "label",
+        "detail",
+        "group",
+        "slot"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800,
+          "pattern": "\\S"
+        },
+        "year": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20,
+          "pattern": "\\S"
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 10,
+          "pattern": "\\S"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50,
+          "pattern": "\\S"
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "pattern": "\\S"
+        },
+        "authors": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000,
+          "pattern": "\\S"
+        },
+        "source": {
+          "$ref": "#/$defs/sources"
+        },
+        "scope": {
+          "enum": [
+            "direct",
+            "related"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 9,
+          "pattern": "\\S"
+        },
+        "detail": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000,
+          "pattern": "\\S"
+        },
+        "group": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "slot": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7
+        }
+      },
+      "additionalProperties": false
+    },
+    "edge": {
+      "type": "object",
+      "required": [
+        "a",
+        "b",
+        "type",
+        "strength",
+        "why",
+        "source"
+      ],
+      "properties": {
+        "a": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,16}$"
+        },
+        "b": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "enum": [
+            "verified",
+            "inferred"
+          ]
+        },
+        "strength": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "pattern": "\\S"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/url"
+            },
+            {
+              "const": ""
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "type": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "source": {
+            "$ref": "#/$defs/url"
+          }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "asOf",
+        "scope",
+        "selection",
+        "displayed",
+        "checked",
+        "related",
+        "pending"
+      ],
+      "properties": {
+        "asOf": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800,
+          "pattern": "\\S"
+        },
+        "selection": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800,
+          "pattern": "\\S"
+        },
+        "displayed": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 32
+        },
+        "checked": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5032
+        },
+        "related": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5032
+        },
+        "pending": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000
+        }
+      },
+      "additionalProperties": false
+    },
+    "supplement": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "year",
+        "kind",
+        "role",
+        "basis",
+        "source",
+        "status",
+        "reason"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800,
+          "pattern": "\\S"
+        },
+        "year": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20,
+          "pattern": "\\S"
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 10,
+          "pattern": "\\S"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50,
+          "pattern": "\\S"
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "pattern": "\\S"
+        },
+        "authors": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000,
+          "pattern": "\\S"
+        },
+        "source": {
+          "$ref": "#/$defs/sources"
+        },
+        "status": {
+          "enum": [
+            "direct",
+            "related",
+            "pending"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250,
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "required": [
+    "version",
+    "kind",
+    "topic",
+    "description",
+    "source",
+    "groups",
+    "nodes",
+    "edges",
+    "coverage",
+    "supplement"
+  ],
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "kind": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6,
+      "pattern": "\\S"
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 12,
+      "pattern": "\\S"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 800,
+      "pattern": "\\S"
+    },
+    "source": {
+      "$ref": "#/$defs/url"
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 10,
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "maxItems": 4,
+      "uniqueItems": true
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/node"
+      },
+      "minItems": 1,
+      "maxItems": 32
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/edge"
+      },
+      "minItems": 1,
+      "maxItems": 528
+    },
+    "coverage": {
+      "$ref": "#/$defs/coverage"
+    },
+    "supplement": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/supplement"
+      },
+      "minItems": 0,
+      "maxItems": 5000
+    }
+  },
+  "additionalProperties": false
+}

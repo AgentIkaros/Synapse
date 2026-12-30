@@ -1,0 +1,76 @@
+{
+  "name": "autoloop",
+  "version": "3.1.0",
+  "summary": "自主迭代研究：方向组合、假设池、检索、经验与门禁",
+  "order": 85,
+  "detect": [
+    "ops/autoloop/auto_driver.py"
+  ],
+  "root": true,
+  "files": [
+    "README.md"
+  ],
+  "agents": "AGENTS.part.md",
+  "requires": [
+    "kb"
+  ],
+  "config": {
+    "artifacts_dir": "auto",
+    "summary_file": "",
+    "supervisor_model": "",
+    "executor_model": "",
+    "round_max_min": 90,
+    "script_max_min": 15,
+    "probe_max_min": 2,
+    "max_branches": 2,
+    "max_branches_hard_cap": 3,
+    "cpu_threads_total": 2,
+    "retro_every": 4,
+    "diminishing_patience": 2,
+    "min_confirmed_for_paper": 3,
+    "repro_required_for_confirmed": true,
+    "paper_hook": {
+      "enabled": true,
+      "gate_script": "ops/paper/paper_gate.py",
+      "proposal_out": "paper/PROPOSAL.md",
+      "auto_draft": false
+    },
+    "portfolio_eval_every": 3,
+    "deep_retro_every": 6,
+    "resource_guard": {
+      "cpu_procs_total": 2,
+      "priority": "BelowNormal",
+      "guard_import_hint": "cpu_guard|cpulimit|throttle",
+      "gpu_lease_cmd": ""
+    },
+    "search_broker": {
+      "mode": "delegated_brief",
+      "approved_by": "",
+      "allowed_apis": [
+        "firecrawl_cli"
+      ],
+      "cli": "",
+      "bib_ledger_path": "literature/bib_verified.csv"
+    },
+    "lessons": {
+      "recall_top_k": 5,
+      "delta_bounds": [
+        -2.0,
+        1.5
+      ]
+    },
+    "portfolio": {
+      "file": "portfolio.json",
+      "weights": {
+        "E": 0.45,
+        "V": 0.25,
+        "J": 0.3
+      },
+      "thresholds": {
+        "scale_up": 7.0,
+        "hold": 5.0,
+        "pivot": 3.5
+      }
+    }
+  }
+}

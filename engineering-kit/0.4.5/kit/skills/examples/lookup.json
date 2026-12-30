@@ -1,0 +1,5 @@
+{
+  "text": "查知识库，核对已确认的列数",
+  "named": ["kb-read"],
+  "read_only": true
+}

@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict';
+import * as fs from 'node:fs';
+import {spawnSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import {join} from 'node:path';
+import {tmpdir} from 'node:os';
+const tmp=fs.mkdtempSync(join(tmpdir(),'file-refs-cli-')),root=join(tmp,'approved'), db=join(tmp,'only-index.sqlite');
+fs.mkdirSync(root);fs.writeFileSync(join(root,'copy-one.txt'),'test fixture: only original');
+const cli=fileURLToPath(new URL('./cli.mjs',import.meta.url));
+let seq=0;
+const cmd=(role,op,v,expected=0,opt)=>{
+ let arg=v;
+ if(typeof v==='object'){arg=join(tmp,'arg-'+(++seq)+'.json');fs.writeFileSync(arg,JSON.stringify(v));}
+ const r=spawnSync(process.execPath,[cli,db,role,op,arg,...(opt?[opt]:[])],{encoding:'utf8',timeout:7000});
+ assert.equal(r.status,expected,op+' '+r.stderr+' '+r.stdout);
+ return JSON.parse(r.stdout);
+};
+const obj={projectId:'learn',kind:'task',objectId:'review'},line={projectId:'learn',kind:'line',objectId:'source-index'};
+cmd('policy-admin','bootstrap',{roots:[{id:'authorised',projectId:'learn',base:root,grants:{operator:true,controller:false}}],
+ objects:[{object:obj,grants:{operator:true,controller:false}},{object:line,grants:{operator:true,controller:false}}]});
+const {groupId}=cmd('operator','group',{object:obj,group:{topic:'脱敏索引样例'}});
+const entry={object:obj,file:{groupId,rootId:'authorised',rel:'copy-one.txt',label:'索引样例',version:'draft-a'}};
+const rejected={...entry,file:{...entry.file,version:'bad',rel:'../outside.txt'}};
+const fingerprint=f=>createHash('sha256').update(fs.readFileSync(f)).digest('hex');
+const original=fingerprint(join(root,'copy-one.txt')),before=fingerprint(db);
+const dry=cmd('operator','organize',[entry,rejected],3);
+assert.deepEqual(dry.results,[{entry:1,status:'would-index'},{entry:2,status:'rejected',reason:'invalid relative file'}]);
+assert.equal(fingerprint(db),before);
+assert.deepEqual(cmd('controller','view',obj),{groups:[]});
+const applied=cmd('operator','organize',[entry,rejected],3,'--apply');
+assert.equal(applied.results[0].status,'indexed');
+assert.equal(applied.results[1].status,'rejected');
+const fileId=applied.results[0].fileId;
+assert.equal(cmd('operator','organize',[entry],0,'--apply').results[0].status,'unchanged');
+cmd('operator','link',{object:line,fileId});
+cmd('operator','current',{object:obj,fileId});
+const ui=cmd('controller','view',line);
+assert.equal(ui.groups[0].versions[0].current,true);
+assert.equal(cmd('controller','reverse',fileId).links.length,2);
+assert.equal(fingerprint(join(root,'copy-one.txt')),original);
+assert.deepEqual(fs.readdirSync(root),['copy-one.txt']);
+assert.ok(!JSON.stringify({dry,applied,ui}).includes(root));
+const payload={pass:true,checks:['actual subprocess commands','dry-run database hash unchanged','apply partial receipt and per-row transaction','repeat manifest is idempotent','original hash/path unchanged','CLI forward/reverse lists and explicit final'],dryRun:dry,apply:applied,example:ui};
+const out=JSON.stringify(payload,null,2);if(process.argv[2])fs.writeFileSync(process.argv[2],out+'\n');console.log(out);

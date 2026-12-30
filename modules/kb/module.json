@@ -1,0 +1,58 @@
+{
+  "name": "kb",
+  "version": "1.0.1",
+  "summary": "知识库：决定记录、知识条目、交接、查询和索引",
+  "order": 20,
+  "detect": [
+    "knowledge/tools/kb.py"
+  ],
+  "agents_marker": "kb.py query",
+  "hooks": {
+    "tool.after": [
+      {
+        "id": "kb.entry-check",
+        "handler": ".synapse/hooks/entry_check.py",
+        "args": [],
+        "matcher": [
+          "Edit",
+          "Write"
+        ],
+        "timeout_s": 30
+      }
+    ],
+    "user.prompt": [
+      {
+        "id": "kb.inject",
+        "handler": "knowledge/tools/kb.py",
+        "args": [
+          "inject"
+        ],
+        "timeout_s": 5
+      }
+    ]
+  },
+  "project": {
+    "paths": {
+      "handover": "knowledge/handover",
+      "plans": "knowledge/plans"
+    },
+    "features": {
+      "ledger": true,
+      "inject": true
+    }
+  },
+  "guard": {
+    "protect_paths": [
+      "knowledge/generated/**",
+      "knowledge/decisions/**",
+      "knowledge/agi-decisions/**",
+      "knowledge/views/**"
+    ],
+    "protect_allow_commands": [
+      "kb.py"
+    ]
+  },
+  "root": true,
+  "agents": "AGENTS.part.md",
+  "requires": []
+}

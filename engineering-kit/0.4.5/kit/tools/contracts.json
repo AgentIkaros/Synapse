@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "mode": "synthetic-only",
+  "strict_readonly": {
+    "deny": [
+      "kb.show"
+    ],
+    "reason": "A query can also write. Use the verified synthetic fixture only."
+  },
+  "task": "demo-1",
+  "revision": "v1",
+  "tools": {
+    "kb.lookup": {
+      "effect": "read",
+      "resource": "fixture:article"
+    },
+    "dispatch.check": {
+      "effect": "read",
+      "resource": "fixture:card"
+    },
+    "research.stage": {
+      "effect": "write",
+      "resource": "fixture:proposal"
+    }
+  },
+  "grants": {
+    "reader": [
+      "kb.lookup",
+      "dispatch.check"
+    ],
+    "worker": [
+      "kb.lookup",
+      "research.stage"
+    ]
+  }
+}

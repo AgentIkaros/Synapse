@@ -1,0 +1,20 @@
+/* Semantic colors used by the integration layer. Bootstrap remains upstream. */
+:root,
+[data-bs-theme="light"] {
+  --synapse-surface: #ffffff;
+  --synapse-text: #172033;
+  --synapse-muted: #475569;
+  --synapse-accent: #0b5ed7;
+  --synapse-on-accent: #ffffff;
+  --synapse-border: #64748b;
+  --synapse-focus: #084298;
+}
+[data-bs-theme="dark"] {
+  --synapse-surface: #101827;
+  --synapse-text: #f8fafc;
+  --synapse-muted: #cbd5e1;
+  --synapse-accent: #0b5ed7;
+  --synapse-on-accent: #ffffff;
+  --synapse-border: #94a3b8;
+  --synapse-focus: #93c5fd;
+}

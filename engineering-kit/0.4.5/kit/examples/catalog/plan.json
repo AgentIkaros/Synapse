@@ -1,0 +1,97 @@
+{
+  "schema": "work-map/1",
+  "project": "catalog",
+  "version": "r-nine",
+  "lines": [
+    {
+      "id": "editor",
+      "label": "编辑总控",
+      "parent": null
+    },
+    {
+      "id": "index",
+      "label": "数据组",
+      "parent": "editor"
+    },
+    {
+      "id": "proof",
+      "label": "校对组",
+      "parent": "editor"
+    },
+    {
+      "id": "print",
+      "label": "排版组",
+      "parent": "editor"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "draft",
+      "label": "核定条目范围",
+      "line": "editor",
+      "round": 1
+    },
+    {
+      "id": "clean",
+      "label": "清理重复条目",
+      "line": "index",
+      "round": 1
+    },
+    {
+      "id": "source",
+      "label": "复核公开来源",
+      "line": "proof",
+      "round": 1
+    },
+    {
+      "id": "make",
+      "label": "生成新目录",
+      "line": "print",
+      "round": 2
+    },
+    {
+      "id": "check",
+      "label": "核对目录链接",
+      "line": "proof",
+      "round": 2
+    },
+    {
+      "id": "export",
+      "label": "输出阅读版",
+      "line": "print",
+      "round": 3
+    }
+  ],
+  "edges": [
+    {
+      "source": "draft",
+      "target": "clean",
+      "kind": "depends"
+    },
+    {
+      "source": "draft",
+      "target": "source",
+      "kind": "depends"
+    },
+    {
+      "source": "clean",
+      "target": "make",
+      "kind": "gate"
+    },
+    {
+      "source": "source",
+      "target": "make",
+      "kind": "gate"
+    },
+    {
+      "source": "make",
+      "target": "check",
+      "kind": "depends"
+    },
+    {
+      "source": "check",
+      "target": "export",
+      "kind": "gate"
+    }
+  ]
+}

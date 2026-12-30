@@ -1,0 +1,17 @@
+{
+  "name": "uiux",
+  "version": "1.0.0",
+  "summary": "离线 Bootstrap 组件演示、可访问输入与显式质检",
+  "files": ["README.md", "RULES.md", "css/tokens.css", "css/ux.css", "css/theme-flat.css", "js/composer.js", "tokens/tokens.json", "docs/CONTRACT.md", "docs/COMPONENTS.md", "docs/ACCEPTANCE.md", "docs/REQ_TEMPLATE.md", "docs/ICONS.md", "demo/index.html", "tools/uiux_check.py", "test_uiux.py", "tests/test_uiux.py", "tests/composer.test.cjs", "vendor/bootstrap.min.css", "vendor/LICENSE"],
+  "requires": [],
+  "required": [],
+  "selfcheck": ["tools/uiux_check.py", "tokens"],
+  "config": {
+    "scan_globs": ["css/*.css"],
+    "exclude": ["vendor/**", "**/node_modules/**"],
+    "token_files": ["modules/uiux/css/tokens.css"],
+    "framework": "Bootstrap CSS",
+    "framework_version": "5.3.3",
+    "network": false
+  }
+}

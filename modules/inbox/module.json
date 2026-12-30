@@ -1,0 +1,26 @@
+{
+  "name": "inbox",
+  "version": "1.0.0",
+  "summary": "收件箱和待决汇总：各线回报、要用户定的事",
+  "order": 30,
+  "detect": [
+    "ops/inbox.py"
+  ],
+  "agents_marker": "ops/inbox.py send",
+  "project": {
+    "inbox": {
+      "dir": "ops/inbox",
+      "wake_status": [
+        "NEED_DECISION",
+        "BLOCKED",
+        "FAILED"
+      ],
+      "batch_wait_s": 60,
+      "file": "",
+      "away_after_turns": 1
+    }
+  },
+  "root": true,
+  "agents": "AGENTS.part.md",
+  "requires": []
+}

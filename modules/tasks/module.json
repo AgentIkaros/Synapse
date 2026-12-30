@@ -1,0 +1,13 @@
+{
+  "name": "tasks",
+  "version": "1.0.0",
+  "summary": "到期待办：有时间点的事登记，开工先看到期的",
+  "order": 10,
+  "detect": [
+    "ops/tasks.py"
+  ],
+  "agents_marker": "ops/tasks.py due",
+  "root": true,
+  "agents": "AGENTS.part.md",
+  "requires": []
+}

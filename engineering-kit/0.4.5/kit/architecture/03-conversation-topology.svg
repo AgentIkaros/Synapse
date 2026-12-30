@@ -1,0 +1,375 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4320" height="2900" viewBox="0 0 4320 2900" font-family="Noto Sans SC, Microsoft YaHei UI, sans-serif" role="img" aria-labelledby="t03 d03">
+<title id="t03">03 对话与分工拓扑</title><desc id="d03">机主通过常驻助手联络各项目总控。工程和科研分支按需并行，独审与作者分离。底部说明轻量、普通并行和需独审任务的组合方式。</desc><defs>
+<marker id="control" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#176755" d="M0 0L6 3L0 6Z"/></marker>
+<marker id="data" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#435E87" d="M0 0L6 3L0 6Z"/></marker>
+<marker id="soft" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#327774" d="M0 0L6 3L0 6Z"/></marker>
+<marker id="permission" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#925222" d="M0 0L6 3L0 6Z"/></marker>
+</defs>
+<rect x="0" y="0" width="4320" height="2900" rx="0" fill="#FCFBF7" stroke="none" stroke-width="0"/>
+<rect x="0" y="832" width="4320" height="230" rx="0" fill="#F0F5EF" stroke="none" stroke-width="0"/>
+<text x="76" y="92" font-size="62" font-weight="760" fill="#162F32" text-anchor="start">03   对话与分工拓扑</text>
+<text x="78" y="148" font-size="28" font-weight="510" fill="#405D61" text-anchor="start">V9.1    /    母版 0.4.1    ·    C 是对话线，P 是岗位，E 与 R 是前两图的工作步骤。</text>
+<path d="M1790 78h110" stroke="#176755" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+<text x="1926" y="87" font-size="28" font-weight="650" fill="#176755" text-anchor="start">派工与回报</text>
+<path d="M2340 78h110" stroke="#327774" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#soft)" stroke-dasharray="17 10"/>
+<text x="2476" y="87" font-size="28" font-weight="650" fill="#327774" text-anchor="start">可先做的草稿</text>
+<path d="M2890 78h110" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<text x="3026" y="87" font-size="28" font-weight="650" fill="#435E87" text-anchor="start">同版交接与独审</text>
+<path d="M3440 78h110" stroke="#925222" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#permission)"/>
+<text x="3576" y="87" font-size="28" font-weight="650" fill="#925222" text-anchor="start">授权与边界</text>
+<text x="1790" y="148" font-size="27" font-weight="510" fill="#405D61" text-anchor="start">下方展开一个项目。两处 C0 是同一条总控对话，接单与汇报共用一个入口。</text>
+<text x="4244" y="89" font-size="39" font-weight="730" fill="#176755" text-anchor="end">C   /   03</text>
+<path d="M76 184H4244" stroke="#D6E1DB" stroke-width="2" fill="none" stroke-linejoin="round" />
+<g data-hero="">
+<g data-band="main" data-edge="w01" data-from="human" data-to="entry_in">
+<path d="M345 947 L485 947" stroke="#925222" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#permission)"/>
+<circle cx="345" cy="947" r="6.4" fill="#925222"/>
+<text x="415" y="923" font-size="27" font-weight="650" fill="#925222" text-anchor="middle">需求</text>
+<text x="415" y="989" font-size="24" font-weight="500" fill="#405D61" text-anchor="middle">授权</text>
+</g>
+<g data-band="main" data-edge="w02" data-from="entry_in" data-to="lead_in">
+<path d="M815 947 L992 947" stroke="#176755" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+<circle cx="815" cy="947" r="6.4" fill="#176755"/>
+<text x="903" y="923" font-size="27" font-weight="650" fill="#176755" text-anchor="middle">原工单</text>
+<text x="903" y="989" font-size="24" font-weight="500" fill="#405D61" text-anchor="middle">已获准</text>
+</g>
+<g data-band="light" data-edge="w03" data-from="lead_in" data-to="light">
+<path d="M1364 947 L2005 947" stroke="#176755" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+<circle cx="1364" cy="947" r="6.4" fill="#176755"/>
+<text x="1700" y="923" font-size="27" font-weight="650" fill="#176755" text-anchor="middle">原线继续</text>
+<text x="1700" y="989" font-size="24" font-weight="500" fill="#405D61" text-anchor="middle">无需拆开时</text>
+</g>
+<g data-band="light" data-edge="w04" data-from="light" data-to="lead_out">
+<path d="M2635 947 L3317 947" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<circle cx="2635" cy="947" r="6.4" fill="#435E87"/>
+<text x="2935" y="923" font-size="27" font-weight="650" fill="#435E87" text-anchor="middle">产物与证据</text>
+<text x="2935" y="989" font-size="24" font-weight="500" fill="#405D61" text-anchor="middle">自检单列</text>
+</g>
+<g data-band="eng" data-edge="e0" data-from="lead_in" data-to="e_dispatch">
+<path d="M1364 891 L1484 891 L1484 365" stroke="#176755" stroke-width="4.6" fill="none" stroke-linejoin="round" />
+<circle cx="1364" cy="891" r="6.4" fill="#176755"/>
+</g>
+<g data-band="eng" data-edge="e1" data-from="e_dispatch" data-to="c1">
+<path d="M1484 365 L1744 365" stroke="#176755" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+<circle cx="1484" cy="365" r="6.4" fill="#176755"/>
+<text x="1614" y="341" font-size="27" font-weight="650" fill="#176755" text-anchor="middle">接口复杂时</text>
+</g>
+<g data-band="eng" data-edge="e2" data-from="e_dispatch" data-to="c2">
+<path d="M1484 566 L1744 566" stroke="#327774" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#soft)" stroke-dasharray="17 10"/>
+<circle cx="1484" cy="566" r="6.4" fill="#327774"/>
+<text x="1614" y="542" font-size="27" font-weight="650" fill="#327774" text-anchor="middle">先画草图</text>
+</g>
+<g data-band="eng" data-edge="e3" data-from="e_dispatch" data-to="c3">
+<path d="M1484 767 L1744 767" stroke="#327774" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#soft)" stroke-dasharray="17 10"/>
+<circle cx="1484" cy="767" r="6.4" fill="#327774"/>
+<text x="1614" y="743" font-size="27" font-weight="650" fill="#327774" text-anchor="middle">先做替身</text>
+</g>
+<g data-band="study" data-edge="r0" data-from="lead_in" data-to="r_dispatch">
+<path d="M1364 1003 L1484 1003 L1484 1530" stroke="#176755" stroke-width="4.6" fill="none" stroke-linejoin="round" />
+<circle cx="1364" cy="1003" r="6.4" fill="#176755"/>
+</g>
+<g data-band="study" data-edge="r1" data-from="r_dispatch" data-to="c5">
+<path d="M1484 1128 L1744 1128" stroke="#176755" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+<circle cx="1484" cy="1128" r="6.4" fill="#176755"/>
+<text x="1614" y="1104" font-size="27" font-weight="650" fill="#176755" text-anchor="middle">需定方法时</text>
+</g>
+<g data-band="study" data-edge="r2" data-from="r_dispatch" data-to="c6">
+<path d="M1484 1329 L1744 1329" stroke="#176755" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+<circle cx="1484" cy="1329" r="6.4" fill="#176755"/>
+<text x="1614" y="1305" font-size="27" font-weight="650" fill="#176755" text-anchor="middle">先查原文</text>
+</g>
+<g data-band="study" data-edge="r3" data-from="r_dispatch" data-to="c7">
+<path d="M1484 1530 L1744 1530" stroke="#327774" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#soft)" stroke-dasharray="17 10"/>
+<circle cx="1484" cy="1530" r="6.4" fill="#327774"/>
+<text x="1614" y="1506" font-size="27" font-weight="650" fill="#327774" text-anchor="middle">先备数据</text>
+</g>
+<g data-band="eng" data-edge="e4" data-from="c1" data-to="c4">
+<path d="M2212 365 L2770 365 L2770 483" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<circle cx="2212" cy="365" r="6.4" fill="#435E87"/>
+<text x="2414" y="341" font-size="27" font-weight="650" fill="#435E87" text-anchor="middle">接口契约</text>
+<text x="2414" y="407" font-size="24" font-weight="500" fill="#405D61" text-anchor="middle">可复用已有版本</text>
+</g>
+<g data-band="eng" data-edge="e5" data-from="c2" data-to="c4">
+<path d="M2212 566 L2558 566" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<circle cx="2212" cy="566" r="6.4" fill="#435E87"/>
+<text x="2384" y="542" font-size="27" font-weight="650" fill="#435E87" text-anchor="middle">前端构件</text>
+<text x="2384" y="608" font-size="24" font-weight="500" fill="#405D61" text-anchor="middle">核对接口</text>
+</g>
+<g data-band="eng" data-edge="e6" data-from="c3" data-to="c4">
+<path d="M2212 767 L2770 767 L2770 649" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<circle cx="2212" cy="767" r="6.4" fill="#435E87"/>
+<text x="2414" y="743" font-size="27" font-weight="650" fill="#435E87" text-anchor="middle">后端构件</text>
+<text x="2414" y="809" font-size="24" font-weight="500" fill="#405D61" text-anchor="middle">核对版本</text>
+</g>
+<g data-band="eng" data-edge="e7" data-from="c4" data-to="lead_out">
+<path d="M2982 566 L3140 566 L3140 902 L3317 902" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<circle cx="2982" cy="566" r="6.4" fill="#435E87"/>
+<text x="3114" y="707" font-size="27" font-weight="670" fill="#435E87" text-anchor="end">集成版本</text>
+<text x="3114" y="749" font-size="25" font-weight="510" fill="#405D61" text-anchor="end">同版测试证据</text>
+</g>
+<g data-band="study" data-edge="r4" data-from="c5" data-to="research_log">
+<path d="M2212 1128 L2770 1128 L2770 1223" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<circle cx="2212" cy="1128" r="6.4" fill="#435E87"/>
+<text x="2414" y="1104" font-size="27" font-weight="650" fill="#435E87" text-anchor="middle">方案与判据</text>
+<text x="2414" y="1170" font-size="24" font-weight="500" fill="#405D61" text-anchor="middle">执行前锁定</text>
+</g>
+<g data-band="study" data-edge="r5" data-from="c6" data-to="research_log">
+<path d="M2212 1329 L2558 1329" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<circle cx="2212" cy="1329" r="6.4" fill="#435E87"/>
+<text x="2384" y="1305" font-size="27" font-weight="650" fill="#435E87" text-anchor="middle">来源与局限</text>
+<text x="2384" y="1371" font-size="24" font-weight="500" fill="#405D61" text-anchor="middle">分清已知与未知</text>
+</g>
+<g data-band="study" data-edge="r6" data-from="c7" data-to="research_log">
+<path d="M2212 1530 L2770 1530 L2770 1435" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<circle cx="2212" cy="1530" r="6.4" fill="#435E87"/>
+<text x="2414" y="1506" font-size="27" font-weight="650" fill="#435E87" text-anchor="middle">观察与反例</text>
+<text x="2414" y="1572" font-size="24" font-weight="500" fill="#405D61" text-anchor="middle">受控换路</text>
+</g>
+<g data-band="study" data-edge="r7" data-from="research_log" data-to="lead_out">
+<path d="M2982 1329 L3140 1329 L3140 992 L3317 992" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<circle cx="2982" cy="1329" r="6.4" fill="#435E87"/>
+<text x="3114" y="1162" font-size="27" font-weight="670" fill="#435E87" text-anchor="end">先交证据</text>
+<text x="3114" y="1204" font-size="25" font-weight="510" fill="#405D61" text-anchor="end">核齐后回 X02</text>
+</g>
+<g data-band="audit" data-edge="v1" data-from="lead_out" data-to="audit">
+<path d="M3424 855 L3424 484" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<circle cx="3424" cy="855" r="6.4" fill="#435E87"/>
+<text x="3396" y="599" font-size="27" font-weight="670" fill="#435E87" text-anchor="end">送审</text>
+<text x="3396" y="641" font-size="25" font-weight="510" fill="#405D61" text-anchor="end">同版证据</text>
+</g>
+<g data-band="audit" data-edge="v2" data-from="audit" data-to="lead_out">
+<path d="M3596 484 L3596 855" stroke="#435E87" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#data)"/>
+<circle cx="3596" cy="484" r="6.4" fill="#435E87"/>
+<text x="3624" y="599" font-size="27" font-weight="670" fill="#435E87" text-anchor="start">结论与反例</text>
+<text x="3624" y="641" font-size="25" font-weight="510" fill="#405D61" text-anchor="start">通过或退修</text>
+</g>
+<g data-band="main" data-edge="w05" data-from="lead_out" data-to="entry_out">
+<path d="M3703 947 L3891 947" stroke="#176755" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+<circle cx="3703" cy="947" r="6.4" fill="#176755"/>
+<text x="3797" y="923" font-size="27" font-weight="650" fill="#176755" text-anchor="middle">结论</text>
+<text x="3797" y="989" font-size="24" font-weight="500" fill="#405D61" text-anchor="middle">证据与余项</text>
+</g>
+<g data-band="audit" data-edge="w06" data-from="lead_out" data-to="lead_in">
+<path d="M3510 1039 L3510 1690 L1178 1690 L1178 1039" stroke="#176755" stroke-width="4.6" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+<circle cx="3510" cy="1039" r="6.4" fill="#176755"/>
+<text x="2320" y="1666" font-size="27" font-weight="650" fill="#176755" text-anchor="middle">退修回原单   ·   原写手修受影响的部分，再送同版复验</text>
+</g>
+<g data-band="main" data-node="human" data-conversation="">
+<path d="M123 859H367L323 1035H79Z" stroke="#925222" stroke-width="4" fill="#F8EDE0" stroke-linejoin="round" />
+<text x="223" y="903" font-size="26" font-weight="690" fill="#925222" text-anchor="middle">授权来源</text>
+<text x="223" y="956" font-size="35" font-weight="720" fill="#162F32" text-anchor="middle">机主</text>
+<text x="223" y="1001" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">目标与边界</text>
+</g>
+<g data-band="main" data-node="entry_in" data-conversation="">
+<rect x="485" y="859" width="330" height="176" rx="88" fill="#F4F1EB" stroke="#405D61" stroke-width="4"/>
+<text x="650" y="903" font-size="26" font-weight="690" fill="#405D61" text-anchor="middle">常驻助手</text>
+<text x="650" y="956" font-size="31" font-weight="720" fill="#162F32" text-anchor="middle">Always On Agent</text>
+<text x="650" y="1001" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">按项目派工与跟踪</text>
+</g>
+<g data-band="main" data-node="lead_in" data-conversation="C0">
+<rect x="992" y="855" width="372" height="184" rx="16" fill="#E2F1E9" stroke="#176755" stroke-width="5"/>
+<text x="1178" y="903" font-size="26" font-weight="690" fill="#176755" text-anchor="middle">C0   ·   P0</text>
+<text x="1178" y="956" font-size="35" font-weight="720" fill="#162F32" text-anchor="middle">项目总控</text>
+<text x="1178" y="1001" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">对齐、拆分与定取舍</text>
+</g>
+<g data-band="light" data-node="light" data-conversation="">
+<rect x="2005" y="879" width="630" height="136" rx="68" fill="#FCFBF7" stroke="#176755" stroke-width="4"/>
+<text x="2320" y="940" font-size="34" font-weight="700" fill="#162F32" text-anchor="middle">轻量任务   ·   复用一条执行线</text>
+<text x="2320" y="983" font-size="25" font-weight="540" fill="#405D61" text-anchor="middle">同一写手连续做完，交回实证</text>
+</g>
+<g data-band="eng" data-node="c1" data-conversation="C1">
+<rect x="1744" y="291" width="468" height="148" rx="16" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="1978" y="325" font-size="26" font-weight="690" fill="#176755" text-anchor="middle">C1   ·   P1   /   可选</text>
+<text x="1978" y="374" font-size="33" font-weight="720" fill="#162F32" text-anchor="middle">工程子规划</text>
+<text x="1978" y="415" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">拆接口、约束与验收点</text>
+</g>
+<g data-band="eng" data-node="c2" data-conversation="C2">
+<rect x="1744" y="492" width="468" height="148" rx="16" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="1978" y="526" font-size="26" font-weight="690" fill="#176755" text-anchor="middle">C2   ·   P2 + P3</text>
+<text x="1978" y="575" font-size="33" font-weight="720" fill="#162F32" text-anchor="middle">视觉与前端</text>
+<text x="1978" y="616" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">画交互、搭页面、核接口</text>
+</g>
+<g data-band="eng" data-node="c3" data-conversation="C3">
+<rect x="1744" y="693" width="468" height="148" rx="16" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="1978" y="727" font-size="26" font-weight="690" fill="#176755" text-anchor="middle">C3   ·   P4</text>
+<text x="1978" y="776" font-size="33" font-weight="720" fill="#162F32" text-anchor="middle">后端与数据</text>
+<text x="1978" y="817" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">模拟服务先行，再接真接口</text>
+</g>
+<g data-band="eng" data-node="c4" data-conversation="C4">
+<rect x="2558" y="483" width="424" height="166" rx="16" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="2770" y="522" font-size="26" font-weight="690" fill="#176755" text-anchor="middle">C4   ·   P5 + P6</text>
+<text x="2770" y="575" font-size="35" font-weight="720" fill="#162F32" text-anchor="middle">集成与测试</text>
+<text x="2770" y="620" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">只合必需项，复测同一版</text>
+</g>
+<g data-band="study" data-node="c5" data-conversation="C5">
+<rect x="1744" y="1054" width="468" height="148" rx="16" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="1978" y="1088" font-size="26" font-weight="690" fill="#176755" text-anchor="middle">C5   ·   P1   /   可选</text>
+<text x="1978" y="1137" font-size="33" font-weight="720" fill="#162F32" text-anchor="middle">科研子规划</text>
+<text x="1978" y="1178" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">列竞争解释，设计判别试验</text>
+</g>
+<g data-band="study" data-node="c6" data-conversation="C6">
+<rect x="1744" y="1255" width="468" height="148" rx="16" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="1978" y="1289" font-size="26" font-weight="690" fill="#176755" text-anchor="middle">C6   ·   执行   /   R15 · R21</text>
+<text x="1978" y="1338" font-size="33" font-weight="720" fill="#162F32" text-anchor="middle">研究情报</text>
+<text x="1978" y="1379" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">查原文、负结果与邻域方法</text>
+</g>
+<g data-band="study" data-node="c7" data-conversation="C7">
+<rect x="1744" y="1456" width="468" height="148" rx="16" fill="#EEF6F0" stroke="#176755" stroke-width="4"/>
+<text x="1978" y="1490" font-size="26" font-weight="690" fill="#176755" text-anchor="middle">C7   ·   执行   /   R07 · R22</text>
+<text x="1978" y="1539" font-size="33" font-weight="720" fill="#162F32" text-anchor="middle">实施与分析</text>
+<text x="1978" y="1580" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">预备数据，按方案试验分析</text>
+</g>
+<g data-band="study" data-node="research_log" data-conversation="">
+<path d="M2558 1243C2558 1216 2982 1216 2982 1243V1415C2982 1442 2558 1442 2558 1415Z" stroke="#435E87" stroke-width="4" fill="#F0F3FA" stroke-linejoin="round" />
+<path d="M2558 1243C2558 1269 2982 1269 2982 1243" stroke="#435E87" stroke-width="2.8" fill="none" stroke-linejoin="round" />
+<text x="2770" y="1305" font-size="26" font-weight="690" fill="#435E87" text-anchor="middle">R24 / R14   ·   记录</text>
+<text x="2770" y="1358" font-size="35" font-weight="720" fill="#162F32" text-anchor="middle">研究记录</text>
+<text x="2770" y="1403" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">复核后归档，含失败与零结果</text>
+</g>
+<g data-band="main" data-node="lead_out" data-conversation="C0">
+<rect x="3317" y="855" width="386" height="184" rx="16" fill="#E2F1E9" stroke="#176755" stroke-width="5"/>
+<text x="3510" y="903" font-size="26" font-weight="690" fill="#176755" text-anchor="middle">C0   ·   仍是原总控</text>
+<text x="3510" y="956" font-size="35" font-weight="720" fill="#162F32" text-anchor="middle">合流与决策</text>
+<text x="3510" y="1001" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">收证据、退修、汇总验收</text>
+</g>
+<g data-band="audit" data-node="audit" data-conversation="C8">
+<rect x="3260" y="296" width="500" height="188" rx="16" fill="#F0F3FA" stroke="#435E87" stroke-width="4"/>
+<text x="3510" y="346" font-size="26" font-weight="690" fill="#435E87" text-anchor="middle">C8   ·   P7   /   E07 · R13</text>
+<text x="3510" y="399" font-size="35" font-weight="720" fill="#162F32" text-anchor="middle">独立审核与复现</text>
+<text x="3510" y="444" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">未参与设计、实现或结果选择</text>
+</g>
+<g data-band="main" data-node="entry_out" data-conversation="">
+<rect x="3891" y="859" width="338" height="176" rx="88" fill="#F4F1EB" stroke="#405D61" stroke-width="4"/>
+<text x="4060" y="903" font-size="26" font-weight="690" fill="#405D61" text-anchor="middle">同一常驻助手</text>
+<text x="4060" y="956" font-size="31" font-weight="720" fill="#162F32" text-anchor="middle">Always On Agent</text>
+<text x="4060" y="1001" font-size="25" font-weight="490" fill="#405D61" text-anchor="middle">向机主汇报</text>
+</g>
+<g data-band="main" >
+<text x="80" y="280" font-size="39" font-weight="720" fill="#162F32" text-anchor="start">同一个入口，各项目独立负责</text>
+<g data-overview="owner">
+<rect x="80" y="430" width="158" height="132" rx="16" fill="#F8EDE0" stroke="#925222" stroke-width="3.5"/>
+<text x="159.0" y="491" font-size="29" font-weight="710" fill="#162F32" text-anchor="middle">机主</text>
+<text x="159.0" y="533" font-size="24" font-weight="520" fill="#405D61" text-anchor="middle">定边界</text>
+</g>
+<g data-overview="entry">
+<rect x="304" y="430" width="320" height="132" rx="64" fill="#F4F1EB" stroke="#405D61" stroke-width="3.5"/>
+<text x="464.0" y="491" font-size="29" font-weight="710" fill="#162F32" text-anchor="middle">Always On Agent</text>
+<text x="464.0" y="533" font-size="24" font-weight="520" fill="#405D61" text-anchor="middle">按项目转派</text>
+</g>
+<g data-overview-edge="s0">
+<path d="M238 496 L304 496" stroke="#176755" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+</g>
+<g data-overview="A0">
+<rect x="752" y="323" width="246" height="132" rx="16" fill="#E2F1E9" stroke="#176755" stroke-width="3.5"/>
+<text x="875.0" y="384" font-size="29" font-weight="710" fill="#162F32" text-anchor="middle">项目 A 总控</text>
+<text x="875.0" y="426" font-size="24" font-weight="520" fill="#405D61" text-anchor="middle">对齐与验收</text>
+</g>
+<g data-overview="A1">
+<rect x="1070" y="323" width="272" height="132" rx="16" fill="#EEF6F0" stroke="#176755" stroke-width="3.5"/>
+<text x="1206.0" y="384" font-size="29" font-weight="710" fill="#162F32" text-anchor="middle">项目 A 分工</text>
+<text x="1206.0" y="426" font-size="24" font-weight="520" fill="#405D61" text-anchor="middle">按交付拆线</text>
+</g>
+<g data-overview-edge="inA">
+<path d="M624 496 L688 496 L688 389 L752 389" stroke="#176755" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+</g>
+<g data-overview-edge="outA">
+<path d="M998 389 L1070 389" stroke="#176755" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+</g>
+<g data-overview="B0">
+<rect x="752" y="537" width="246" height="132" rx="16" fill="#E2F1E9" stroke="#176755" stroke-width="3.5"/>
+<text x="875.0" y="598" font-size="29" font-weight="710" fill="#162F32" text-anchor="middle">项目 B 总控</text>
+<text x="875.0" y="640" font-size="24" font-weight="520" fill="#405D61" text-anchor="middle">对齐与验收</text>
+</g>
+<g data-overview="B1">
+<rect x="1070" y="537" width="272" height="132" rx="16" fill="#EEF6F0" stroke="#176755" stroke-width="3.5"/>
+<text x="1206.0" y="598" font-size="29" font-weight="710" fill="#162F32" text-anchor="middle">项目 B 分工</text>
+<text x="1206.0" y="640" font-size="24" font-weight="520" fill="#405D61" text-anchor="middle">按交付拆线</text>
+</g>
+<g data-overview-edge="inB">
+<path d="M624 496 L688 496 L688 603 L752 603" stroke="#176755" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+</g>
+<g data-overview-edge="outB">
+<path d="M998 603 L1070 603" stroke="#176755" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+</g>
+<circle cx="688" cy="496" r="6.4" fill="#176755"/>
+<text x="80" y="741" font-size="28" font-weight="550" fill="#162F32" text-anchor="start">各项目沿原路回报，授权、记忆和写入范围分别核对。</text>
+<text x="80" y="794" font-size="28" font-weight="520" fill="#405D61" text-anchor="start">一个框代表一步或一项职责，一条对话可以连续做多步。</text>
+<text x="1482" y="243" font-size="31" font-weight="650" fill="#162F32" text-anchor="start">工程与科研可分别选用，也能按同一目标组合</text>
+<text x="3262" y="243" font-size="30" font-weight="660" fill="#162F32" text-anchor="start">需独审时，另由非作者承担</text>
+<text x="80" y="1196" font-size="37" font-weight="700" fill="#162F32" text-anchor="start">怎样区分岗位和对话</text>
+<text x="80" y="1270" font-size="29" font-weight="510" fill="#405D61" text-anchor="start">宿主是运行环境，对话才是工作线。</text>
+<text x="80" y="1331" font-size="29" font-weight="510" fill="#405D61" text-anchor="start">同一条 C2 可兼做交互 P2 和前端 P3。</text>
+<text x="80" y="1392" font-size="29" font-weight="510" fill="#405D61" text-anchor="start">换模型不等于另开对话。</text>
+<text x="80" y="1453" font-size="29" font-weight="510" fill="#405D61" text-anchor="start">按宿主与会话标识核对，跨宿主另记交接。</text>
+<text x="80" y="1561" font-size="29" font-weight="600" fill="#176755" text-anchor="start">C0 负责决策与合流，制作交给执行线。</text>
+<text x="3586" y="1188" font-size="36" font-weight="710" fill="#162F32" text-anchor="start">谁能向外汇报</text>
+<text x="3586" y="1253" font-size="29" font-weight="510" fill="#405D61" text-anchor="start">子线只回直属上级。</text>
+<text x="3586" y="1305" font-size="29" font-weight="510" fill="#405D61" text-anchor="start">项目总控汇总给常驻助手。</text>
+<text x="3586" y="1357" font-size="29" font-weight="510" fill="#405D61" text-anchor="start">常驻助手向机主汇报。</text>
+<text x="3586" y="1485" font-size="32" font-weight="675" fill="#162F32" text-anchor="start">发布另核原许可</text>
+<text x="3586" y="1542" font-size="27" font-weight="510" fill="#405D61" text-anchor="start">P8 核对授权，P9 按许可交付。</text>
+<text x="3586" y="1592" font-size="27" font-weight="510" fill="#405D61" text-anchor="start">独审结论不能代替授权。</text>
+</g>
+</g>
+<path d="M76 1758H4244" stroke="#D6E1DB" stroke-width="2" fill="none" stroke-linejoin="round" />
+<text x="80" y="1849" font-size="41" font-weight="720" fill="#162F32" text-anchor="start">怎样决定开几条线</text>
+<text x="627" y="1849" font-size="29" font-weight="500" fill="#405D61" text-anchor="start">先看交付能否独立，再看写入会不会冲突。编号只帮助读图，不要求把所有对话都开起来。</text>
+<text x="80" y="1931" font-size="30" font-weight="660" fill="#176755" text-anchor="start">任务情况</text>
+<text x="794" y="1931" font-size="30" font-weight="660" fill="#176755" text-anchor="start">怎样组合</text>
+<text x="1945" y="1931" font-size="30" font-weight="660" fill="#176755" text-anchor="start">拆分与等待条件</text>
+<text x="3115" y="1931" font-size="30" font-weight="660" fill="#176755" text-anchor="start">怎样收尾</text>
+<path d="M78 1958H4242" stroke="#D6E1DB" stroke-width="2.5" fill="none" stroke-linejoin="round" />
+<g data-band="light" >
+<text x="80" y="2017" font-size="32" font-weight="680" fill="#162F32" text-anchor="start">轻量单线</text>
+<text x="80" y="2067" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">同一交付，步骤紧密</text>
+<text x="794" y="2017" font-size="29" font-weight="540" fill="#162F32" text-anchor="start">沿用一条获准执行线，连续做完相容工序。</text>
+<text x="794" y="2067" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">不为每一步新开对话。</text>
+<text x="1945" y="2017" font-size="29" font-weight="540" fill="#162F32" text-anchor="start">工作集中在同一文件时，保留原写手。</text>
+<text x="1945" y="2067" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">缺少外部输入，只等相应核验。</text>
+<text x="3115" y="2017" font-size="29" font-weight="540" fill="#162F32" text-anchor="start">自检结果交还原总控。</text>
+<text x="3115" y="2067" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">进入 E07 时仍须由非作者独审。</text>
+</g>
+<path d="M78 2104H4242" stroke="#D6E1DB" stroke-width="2" fill="none" stroke-linejoin="round" />
+<g data-band="eng study" >
+<text x="80" y="2152" font-size="32" font-weight="680" fill="#162F32" text-anchor="start">普通并行</text>
+<text x="80" y="2202" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">有独立产物或可验证假设</text>
+<text x="794" y="2152" font-size="29" font-weight="540" fill="#162F32" text-anchor="start">按独立写入范围分线，可先做草图、替身和夹具。</text>
+<text x="794" y="2202" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">有现成接口或方案时，可省去子规划线。</text>
+<text x="1945" y="2152" font-size="29" font-weight="540" fill="#162F32" text-anchor="start">接口或判据会影响多支时，单独交给子规划线。</text>
+<text x="1945" y="2202" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">各支可先做获准部分，正式合入前核同版。</text>
+<text x="3115" y="2152" font-size="29" font-weight="540" fill="#162F32" text-anchor="start">指定一名集成写手，汇齐同版证据。</text>
+<text x="3115" y="2202" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">失配只退相关分支，先行稿不计完成。</text>
+</g>
+<path d="M78 2239H4242" stroke="#D6E1DB" stroke-width="2" fill="none" stroke-linejoin="round" />
+<g data-band="audit" >
+<text x="80" y="2287" font-size="32" font-weight="680" fill="#162F32" text-anchor="start">需独审的大任务</text>
+<text x="80" y="2337" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">有重要交付或研究结论</text>
+<text x="794" y="2287" font-size="29" font-weight="540" fill="#162F32" text-anchor="start">项目总控保留原对话，按需增加规划与执行线。</text>
+<text x="794" y="2337" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">提前留出独审人，不让作者替自己签核。</text>
+<text x="1945" y="2287" font-size="29" font-weight="540" fill="#162F32" text-anchor="start">独立复现与反证可由同一独审线承担。</text>
+<text x="1945" y="2337" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">同一作者即使换个对话，也不能独审。</text>
+<text x="3115" y="2287" font-size="29" font-weight="540" fill="#162F32" text-anchor="start">独审结论回 C0，未过就原线修复再验。</text>
+<text x="3115" y="2337" font-size="27" font-weight="485" fill="#405D61" text-anchor="start">通过后按既有权限交付，不自动发布。</text>
+</g>
+<path d="M78 2374H4242" stroke="#D6E1DB" stroke-width="2" fill="none" stroke-linejoin="round" />
+<text x="80" y="2479" font-size="39" font-weight="720" fill="#162F32" text-anchor="start">复用、交接与恢复</text>
+<text x="620" y="2479" font-size="29" font-weight="500" fill="#405D61" text-anchor="start">每份交付只设一名写入负责人。交接先核在途，原写手停写、新写手确认接手后再继续。</text>
+<text x="80" y="2580" font-size="32" font-weight="690" fill="#176755" text-anchor="start">先找原线</text>
+<text x="80" y="2641" font-size="28" font-weight="510" fill="#162F32" text-anchor="start">同一事项续原线。新任务优先复用机主</text>
+<text x="80" y="2694" font-size="28" font-weight="510" fill="#162F32" text-anchor="start">已指定、空闲且获准的备用线。</text>
+<path d="M810 2569h160" stroke="#176755" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+<text x="1138" y="2580" font-size="32" font-weight="690" fill="#176755" text-anchor="start">确需分开再新建</text>
+<text x="1138" y="2641" font-size="28" font-weight="510" fill="#162F32" text-anchor="start">独立写入、并行收益或隔离需求明确时再开。</text>
+<text x="1138" y="2694" font-size="28" font-weight="510" fill="#162F32" text-anchor="start">资源紧就分批，避免重复派工。</text>
+<path d="M1868 2569h160" stroke="#176755" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+<text x="2245" y="2580" font-size="32" font-weight="690" fill="#176755" text-anchor="start">交接带原任务</text>
+<text x="2245" y="2641" font-size="28" font-weight="510" fill="#162F32" text-anchor="start">绑定项目、目标、任务、轮次与版本。</text>
+<text x="2245" y="2694" font-size="28" font-weight="510" fill="#162F32" text-anchor="start">写清负责人、产物、证据和下一次核对条件。</text>
+<path d="M2975 2569h160" stroke="#176755" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#control)"/>
+<text x="3348" y="2580" font-size="32" font-weight="690" fill="#176755" text-anchor="start">恢复先读回</text>
+<text x="3348" y="2641" font-size="28" font-weight="510" fill="#162F32" text-anchor="start">找回角色、写手、在途、证据和遗留。</text>
+<text x="3348" y="2694" font-size="28" font-weight="510" fill="#162F32" text-anchor="start">按当前授权续做，结果不明先对账。</text>
+<path d="M76 2780H4244" stroke="#D6E1DB" stroke-width="2" fill="none" stroke-linejoin="round" />
+<text x="78" y="2845" font-size="28" font-weight="570" fill="#162F32" text-anchor="start">机主明确指定项目用 Swarm 时，才在同一主会话内编排子线。并发按实际能力和资源安排，多个顶层对话不能代替 Swarm。</text>
+<text x="4244" y="2845" font-size="25" font-weight="570" fill="#405D61" text-anchor="end">V9.1    /    03    ·    AgentIkaros</text>
+</svg>

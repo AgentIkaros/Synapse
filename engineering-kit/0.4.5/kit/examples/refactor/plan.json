@@ -1,0 +1,97 @@
+{
+  "schema": "work-map/1",
+  "project": "refactor",
+  "version": "r-seven",
+  "lines": [
+    {
+      "id": "lead",
+      "label": "项目总控",
+      "parent": null
+    },
+    {
+      "id": "model",
+      "label": "开发组",
+      "parent": "lead"
+    },
+    {
+      "id": "verify",
+      "label": "测试组",
+      "parent": "model"
+    },
+    {
+      "id": "ship",
+      "label": "交付组",
+      "parent": "lead"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "scope",
+      "label": "确认改造范围",
+      "line": "lead",
+      "round": 1
+    },
+    {
+      "id": "adapter",
+      "label": "替换数据接口",
+      "line": "model",
+      "round": 1
+    },
+    {
+      "id": "sample",
+      "label": "核对样例输出",
+      "line": "verify",
+      "round": 1
+    },
+    {
+      "id": "merge",
+      "label": "合并新接口",
+      "line": "model",
+      "round": 2
+    },
+    {
+      "id": "replay",
+      "label": "复测工作流程",
+      "line": "verify",
+      "round": 2
+    },
+    {
+      "id": "pack",
+      "label": "制作离线包",
+      "line": "ship",
+      "round": 3
+    }
+  ],
+  "edges": [
+    {
+      "source": "scope",
+      "target": "adapter",
+      "kind": "depends"
+    },
+    {
+      "source": "scope",
+      "target": "sample",
+      "kind": "depends"
+    },
+    {
+      "source": "adapter",
+      "target": "merge",
+      "kind": "gate"
+    },
+    {
+      "source": "sample",
+      "target": "merge",
+      "kind": "gate"
+    },
+    {
+      "source": "merge",
+      "target": "replay",
+      "kind": "depends"
+    },
+    {
+      "source": "replay",
+      "target": "pack",
+      "kind": "gate"
+    }
+  ]
+}

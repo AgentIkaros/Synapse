@@ -1,0 +1,53 @@
+{
+  "schema": "synapse-host-config/1",
+  "project_root": "{{PROJECT_ROOT_FWD}}",
+  "automatic_host_binding": false,
+  "documents": [
+    "AGENTS.md",
+    "HOST.md",
+    "README.md",
+    "ENGINEERING-KIT.md",
+    "PROJECT_STATUS.md",
+    "TASK.md",
+    "STATUS.md",
+    "INPUTS.md",
+    "CAPABILITIES.md"
+  ],
+  "events": {
+    "tool.before": [
+      {
+        "id": "core.guard",
+        "handler": ".synapse/hooks/guard.py",
+        "args": [
+          "--config",
+          "project.json"
+        ],
+        "timeout_s": 5
+      }
+    ],
+    "session.start": [
+      {
+        "id": "core.session",
+        "handler": ".synapse/hooks/session_start.py",
+        "args": [],
+        "timeout_s": 20
+      }
+    ],
+    "agent.start": [
+      {
+        "id": "core.agent",
+        "handler": ".synapse/hooks/subagent_start.py",
+        "args": [],
+        "timeout_s": 5
+      }
+    ],
+    "session.compact": [
+      {
+        "id": "core.compact",
+        "handler": ".synapse/hooks/precompact.py",
+        "args": [],
+        "timeout_s": 40
+      }
+    ]
+  }
+}

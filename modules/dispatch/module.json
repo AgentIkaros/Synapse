@@ -1,0 +1,39 @@
+{
+  "name": "dispatch",
+  "version": "1.0.0",
+  "summary": "派活护栏：任务书检查、总协调和派活 skill",
+  "requires": [
+    "kb",
+    "inbox"
+  ],
+  "order": 50,
+  "detect": [
+    "ops/dispatch_check.py"
+  ],
+  "agents_marker": "ops/dispatch_check.py check",
+  "hooks": {
+    "tool.before": [
+      {
+        "id": "dispatch.check",
+        "handler": "ops/dispatch_check.py",
+        "args": [
+          "hook"
+        ],
+        "matcher": [
+          "Agent",
+          "Task",
+          "SendMessage"
+        ],
+        "timeout_s": 5
+      }
+    ]
+  },
+  "project": {
+    "dispatch": {
+      "enforce": true,
+      "stale_hours": 24
+    }
+  },
+  "root": true,
+  "agents": "AGENTS.part.md"
+}

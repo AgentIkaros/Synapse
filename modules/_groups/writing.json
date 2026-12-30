@@ -1,0 +1,11 @@
+{
+  "name": "writing",
+  "summary": "写文档的项目：basic 加在线 LaTeX 和发布包",
+  "includes": [
+    "basic"
+  ],
+  "modules": [
+    "overleaf",
+    "release"
+  ]
+}

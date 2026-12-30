@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Synapse UI · 离线组件示例</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/ux.css">
+  <script src="../js/composer.js" defer></script>
+</head>
+<body class="synapse-stage">
+  <a class="synapse-skip btn btn-primary" href="#main">跳到主要内容</a>
+  <header class="border-bottom">
+    <div class="synapse-frame px-3 px-md-4 py-3 d-flex flex-wrap gap-3 align-items-center justify-content-between">
+      <a class="h5 mb-0 text-reset text-decoration-none" href="#main">Synapse <span class="badge text-bg-secondary">UI</span></a>
+      <nav aria-label="页面导航" class="d-flex flex-wrap align-items-center gap-3">
+        <a href="#components">组件</a><a href="#preview">输入预览</a>
+        <button class="btn btn-outline-primary btn-sm" type="button" data-theme-toggle aria-pressed="false">切换深色 / Dark</button>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="synapse-frame px-3 px-md-4 py-4 py-md-5" tabindex="-1">
+    <section class="mb-5" aria-labelledby="title">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-8">
+          <p class="small text-uppercase synapse-muted mb-2">Bootstrap 5.3.3 · CSS only</p>
+          <h1 id="title" class="display-5 fw-semibold">清晰的组件，<br class="d-none d-md-inline">在本地开始。</h1>
+          <p class="lead synapse-muted mt-3">一套可直接检查的表单与状态示例。明暗主题、键盘操作、输入预览，无需账号或网络。</p>
+          <a class="btn btn-primary btn-lg" href="#preview">试用输入预览</a>
+        </div>
+        <div class="col-lg-4">
+          <div class="card shadow-sm"><div class="card-body p-4">
+            <h2 class="h5">此示例包含</h2>
+            <ul class="list-unstyled mb-0 d-grid gap-2"><li>✓ 本地 Bootstrap 样式</li><li>✓ 标签、焦点与状态提示</li><li>✓ 安全文本预览</li><li>✓ 可复核的色彩令牌</li></ul>
+          </div></div>
+        </div>
+      </div>
+    </section>
+    <section id="components" aria-labelledby="component-title" class="mb-5">
+      <h2 id="component-title" class="h3 mb-3">常用组件</h2>
+      <div class="row g-3">
+        <div class="col-md-6"><article class="card h-100"><div class="card-body">
+          <h3 class="h5">明确的动作</h3>
+          <p class="synapse-muted">主要动作使用按钮，页面位置使用链接。禁用状态以文字说明。</p>
+          <div class="d-flex flex-wrap gap-2"><a class="btn btn-primary" href="#preview">打开预览</a><button class="btn btn-secondary" disabled>等待输入</button></div>
+        </div></article></div>
+        <div class="col-md-6"><article class="card h-100"><div class="card-body">
+          <h3 class="h5">可读的状态</h3>
+          <div class="alert alert-success mb-2" role="note"><strong>就绪。</strong> 示例数据已在本地。</div>
+          <div class="alert alert-warning mb-0" role="note"><strong>演示。</strong> 状态不代表真实项目进度。</div>
+        </div></article></div>
+        <div class="col-md-6"><article class="card h-100"><div class="card-body">
+          <h3 class="h5">进度与说明</h3>
+          <p id="progress-description" class="small synapse-muted">静态演示：三个检查项中，两个已准备。</p>
+          <div class="progress" role="progressbar" aria-label="演示检查项" aria-describedby="progress-description" aria-valuenow="2" aria-valuemin="0" aria-valuemax="3"><div class="progress-bar synapse-demo-progress">2 / 3</div></div>
+        </div></article></div>
+        <div class="col-md-6"><article class="card h-100"><div class="card-body">
+          <h3 class="h5">无需脚本的展开内容</h3>
+          <details><summary>这里会发送数据吗？</summary><p class="mt-2 mb-0">不会。示例无提交地址，脚本只把输入显示在当前页面。宿主自己提供的回调由宿主负责。</p></details>
+        </div></article></div>
+      </div>
+    </section>
+    <section id="preview" aria-labelledby="preview-title" class="mb-5">
+      <div class="card"><div class="card-body p-3 p-md-4">
+        <span class="badge text-bg-secondary mb-2">Interactive / 交互</span>
+        <h2 id="preview-title" class="h3">试一条本地笔记</h2>
+        <p class="synapse-muted">输入文字后按 Enter 或选择按钮。HTML 字样会作为文字显示。</p>
+        <div data-synapse-demo></div>
+        <noscript><p>输入预览需要本地脚本。静态组件与文档仍可阅读；本页面不会提交表单。</p></noscript>
+      </div></div>
+    </section>
+    <aside class="border-top pt-3 small synapse-muted" aria-label="验证边界">颜色对比质检只覆盖声明的令牌配对；完整无障碍验收还需实际键盘、缩放和读屏检查。Bootstrap CSS 与其许可证随本模块本地分发。</aside>
+  </main>
+</body>
+</html>

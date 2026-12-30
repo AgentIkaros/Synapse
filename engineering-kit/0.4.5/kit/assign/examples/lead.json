@@ -1,0 +1,14 @@
+{
+  "project": "north-light",
+  "target": "sample",
+  "task": "demo-7-v1",
+  "round": 1,
+  "version": "v1",
+  "node": "E04",
+  "post": "P0",
+  "options": [
+    "plan-paper"
+  ],
+  "actor": "lead",
+  "profile": "astra"
+}

@@ -1,0 +1,59 @@
+{
+  "methods": [
+    {
+      "id": "M01", "name": "探索与发现",
+      "face": ["现象未知，先寻找线索", "描述分布，比较模式与异常", "选择偏差与偶然发现", "保留搜索记录，另行确认"],
+      "questions": ["explore"], "sources": ["observations", "measurements", "texts", "simulation", "studies"]
+    },
+    {
+      "id": "M02", "name": "理论与证明",
+      "face": ["命题在何种前提下成立", "演绎推导，构造反例", "隐含假设与证明缺口", "列明前提，独立逐步核证"],
+      "questions": ["prove"], "sources": ["axioms"]
+    },
+    {
+      "id": "M03", "name": "观察与因果",
+      "face": ["能观察，难以直接干预", "比较可比组，核因果识别假设", "混杂、选择偏差与反向因果", "留因果图与敏感性分析"],
+      "questions": ["associate", "cause"], "sources": ["observations"]
+    },
+    {
+      "id": "M04", "name": "设计实验",
+      "face": ["可操纵单因素或多因素", "随机化、区组、全因子或分数因子", "交互混杂与样本不足", "存分配表，重复或补组确认"],
+      "questions": ["experiment", "cause"], "sources": ["trial"]
+    },
+    {
+      "id": "M05", "name": "序贯与自适应",
+      "face": ["须分期判断或调整分配", "预设中期分析与适应规则", "反复查看会放大误判风险", "留决策轨迹，复核误差控制"],
+      "questions": ["adapt"], "sources": ["trial", "observations", "simulation", "measurements"]
+    },
+    {
+      "id": "M06", "name": "模拟与数值",
+      "face": ["模型预测或数值求解", "对照解析解或独立观测", "模型偏差与离散误差", "存参数与代码，核收敛性"],
+      "questions": ["simulate"], "sources": ["simulation"]
+    },
+    {
+      "id": "M07", "name": "测量与校准",
+      "face": ["量值是否可信且可追溯", "对照参考标准，重复测量", "漂移、系统偏差与随机误差", "留校准链与不确定度预算"],
+      "questions": ["measure"], "sources": ["measurements"]
+    },
+    {
+      "id": "M08", "name": "文献综合",
+      "face": ["已有研究支持何种结论", "系统综述，分层综合可比研究", "发表偏差与研究异质性", "存检索式与筛选理由，复核提取"],
+      "questions": ["synthesize"], "sources": ["studies"]
+    },
+    {
+      "id": "M09", "name": "定性与案例",
+      "face": ["理解过程、意义与情境", "多源互证，寻找相反案例", "研究者立场与情境局限", "留编码依据与反思记录"],
+      "questions": ["interpret"], "sources": ["texts", "observations"]
+    },
+    {
+      "id": "M10", "name": "混合方法",
+      "face": ["同时解释趋势与形成过程", "整合定量和定性证据", "样本错位与结论冲突", "并列证据，追查不一致"],
+      "questions": ["integrate"], "sources": ["texts", "observations", "measurements", "trial", "simulation", "studies"]
+    },
+    {
+      "id": "M11", "name": "复现与验证",
+      "face": ["已有结果是否独立成立", "同源复算或独立取证", "共享偏差与适用范围变化", "对齐版本，公开差异与边界"],
+      "questions": ["verify"], "sources": ["prior_result"]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schema": "synthetic-schedule/1",
+  "unit": "synthetic_tick",
+  "slots": 3,
+  "version": "candidate-1",
+  "contract": {
+    "id": "contract",
+    "owner": "design",
+    "path": "spec/interface.json",
+    "duration": 12
+  },
+  "branches": [
+    {
+      "id": "notes",
+      "owner": "research",
+      "path": "work/notes.md",
+      "duration": 6,
+      "check": 2,
+      "assumption": "four-state vocabulary",
+      "assumed_version": "v1",
+      "discard_cost": 1
+    },
+    {
+      "id": "sketch",
+      "owner": "visual",
+      "path": "work/sketch.svg",
+      "duration": 8,
+      "check": 2,
+      "assumption": "single-column summary",
+      "assumed_version": "v1",
+      "discard_cost": 2
+    },
+    {
+      "id": "stub",
+      "owner": "adapter",
+      "path": "work/stub.json",
+      "duration": 7,
+      "check": 2,
+      "assumption": "record keyed by id",
+      "assumed_version": "v1",
+      "discard_cost": 2
+    },
+    {
+      "id": "fixture",
+      "owner": "testing",
+      "path": "work/fixture.json",
+      "duration": 5,
+      "check": 3,
+      "assumption": "integer counter",
+      "assumed_version": "v1",
+      "discard_cost": 1
+    }
+  ],
+  "merge": {
+    "id": "merge",
+    "owner": "integrator",
+    "path": "out/package.json",
+    "duration": 3
+  },
+  "host": {
+    "topic": true,
+    "version": "candidate-1",
+    "grants": {
+      "contract": "design",
+      "notes": "research",
+      "sketch": "visual",
+      "stub": "adapter",
+      "fixture": "testing",
+      "merge": "integrator",
+      "alias": "other",
+      "collision": "other",
+      "revoked": "other"
+    },
+    "revoked": [
+      "revoked"
+    ],
+    "paths": {
+      "contract": "spec/interface.json",
+      "notes": "work/notes.md",
+      "sketch": "work/sketch.svg",
+      "stub": "work/stub.json",
+      "fixture": "work/fixture.json",
+      "merge": "out/package.json",
+      "alias": "work/sketch.svg",
+      "collision": "work/notes.md",
+      "missing": "work/new.json",
+      "revoked": "work/revoked.json"
+    }
+  },
+  "intake_probes": [
+    {
+      "id": "alias",
+      "owner": "other",
+      "path": "WORK\\tmp\\..\\Sketch.SVG"
+    },
+    {
+      "id": "collision",
+      "owner": "other",
+      "path": "work/notes.md"
+    },
+    {
+      "id": "missing",
+      "owner": "other",
+      "path": "work/new.json"
+    },
+    {
+      "id": "revoked",
+      "owner": "other",
+      "path": "work/revoked.json"
+    }
+  ],
+  "scenarios": {
+    "baseline": {
+      "slots": 3,
+      "versions": {}
+    },
+    "pressure": {
+      "slots": 2,
+      "versions": {}
+    },
+    "mismatch": {
+      "slots": 3,
+      "versions": {
+        "sketch": "v2"
+      }
+    },
+    "adverse": {
+      "slots": 3,
+      "versions": {
+        "sketch": "v2",
+        "stub": "v2",
+        "notes": "v2",
+        "fixture": "v2"
+      }
+    }
+  }
+}

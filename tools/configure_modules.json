@@ -1,0 +1,121 @@
+{
+  "kb": {
+    "name": "项目知识库",
+    "use": "查决定、依据和出处。可以问「这个方案为什么改过，依据在哪？」",
+    "entry": "knowledge/tools/kb.py",
+    "args": "--help",
+    "requires": "使用本地 Python，无需外部服务。先核准来源范围并建索引，查询可能留下记录。"
+  },
+  "inbox": {
+    "name": "协作收件箱",
+    "use": "汇总进度、阻碍和待决事项。可以问「哪些任务在等我决定？」",
+    "entry": "ops/inbox.py",
+    "args": "--help",
+    "requires": "本地收发，无需邮件服务。写入须获准，唤醒会话另需宿主支持。"
+  },
+  "tasks": {
+    "name": "到期待办",
+    "use": "记录负责人和期限。可以问「今天有哪些事项到期，谁在跟进？」",
+    "entry": "ops/tasks.py",
+    "args": "--help",
+    "requires": "本地使用，无需外部服务。定时提醒需另接调度工具。"
+  },
+  "autocommit": {
+    "name": "本地快照与回退",
+    "use": "核对 Git 状态和快照。可以问「最近有哪些恢复点？先别提交或回退。」",
+    "entry": "ops/autocommit.py",
+    "args": "--help",
+    "requires": "需独立 Git 仓库和已配置的作者身份。提交、快照与回退须明确授权，回退前先备份。"
+  },
+  "dispatch": {
+    "name": "分工冲突检查",
+    "use": "派工前核对写入范围和删减上限。可以问「这两份工单会改到同一文件吗？」",
+    "entry": "ops/dispatch_check.py",
+    "args": "--help",
+    "requires": "需知识库和收件箱。自动检查须宿主接入并执行检查结果，不会自行派工。"
+  },
+  "count": {
+    "name": "文本计数",
+    "use": "统计 W1 词数、句数和汉字数。可以问「两版草稿相差多少个汉字？」",
+    "entry": "ops/count.py",
+    "args": "--help",
+    "requires": "本地文本无需额外工具。读取历史提交需 Git 和仓库读取权限。"
+  },
+  "checks": {
+    "name": "项目检查",
+    "use": "汇总已登记的测试结果。可以问「有哪些检查可跑，哪些还没验证？」",
+    "entry": "ops/checks.py",
+    "args": "--help",
+    "requires": "先登记并核准命令，备好相应测试工具。运行时会调用系统命令解释器。"
+  },
+  "codeindex": {
+    "name": "代码索引",
+    "use": "按符号、文件和依赖定位代码。可以问「这个函数定义在哪个文件里？」",
+    "entry": "knowledge/tools/code_scan.py",
+    "args": "--help",
+    "requires": "仅按本次获准的源码范围定位。不要直接运行全量扫描或修改扫描开关。"
+  },
+  "data": {
+    "name": "数据目录管理",
+    "use": "核对目录用途、占用、保留期限和副本。可以问「哪些数据需要复核？先别删除。」",
+    "entry": "modules/data/tools/data.py",
+    "args": "--help",
+    "requires": "先核准目录范围。查引用可能读取系统计划任务，删除须用户逐项或按明确清单打字确认。"
+  },
+  "kbviz": {
+    "name": "离线知识图谱",
+    "use": "把知识条目与关系绘成网页。可以问「哪些决定影响了这项结论？」",
+    "entry": "knowledge/tools/render.py",
+    "args": "",
+    "requires": "需知识库和有效索引，由知识库的 render 命令生成。页面嵌入条目内容，分享须另获授权。"
+  },
+  "collab": {
+    "name": "团队共享区",
+    "use": "分开本地记录和共享稿。可以问「这份稿件里还留着哪些不宜共享的信息？」",
+    "entry": "modules/collab/tools/setup.py",
+    "args": "",
+    "requires": "需知识库、成员名和分开的本地及共享目录。安装会建目录，设置脚本无帮助模式。外发需另授权。"
+  },
+  "autoloop": {
+    "name": "自主研究迭代",
+    "use": "规划假设、实验和复现。可以问「按这个预算，下一轮能验证什么？先只给计划。」",
+    "entry": "ops/autoloop/auto_driver.py",
+    "args": "--help",
+    "requires": "需知识库。实跑需授权、受控 Antigravity、双模型及独立审计与来源核验，可能计费。空跑也会写文件。"
+  },
+  "coscientist": {
+    "name": "研究构思评选",
+    "use": "记录评审、去重和成对排序。可以问「哪些假设值得先验证，依据是什么？」",
+    "entry": "ops/autoloop/cosci.py",
+    "args": "--help",
+    "requires": "依赖自主研究迭代，默认关闭。完整评审需检索依据。联网和模型调用另需授权，可能计费。"
+  },
+  "release": {
+    "name": "数值版本管理",
+    "use": "固定数值、单位和来源，排查旧数据。可以问「报告里哪些数字还沿用上一版？」",
+    "entry": "modules/release/tools/release.py",
+    "args": "--help",
+    "requires": "需已核准的数值表和扫描范围。历史比较可用 Git，生成本地数据包不会对外发布。"
+  },
+  "overleaf": {
+    "name": "论文协作与编译",
+    "use": "管理写锁、备份和编译。可以问「本地编译后哪一章超页？不要同步远端。」",
+    "entry": "modules/overleaf/tools/shared_doc.py",
+    "args": "--help",
+    "requires": "需配置仓库、远端地址、主文件和本地 LaTeX 编译命令。同步需 Git、联网许可和远端权限。"
+  },
+  "paper": {
+    "name": "论文写作与审稿",
+    "use": "核对立项、证据、引文和审稿意见。可以问「哪些主张还缺复现实验或可靠引用？」",
+    "entry": "ops/paper/paper_gate.py",
+    "args": "--help",
+    "requires": "需知识库、自主研究迭代、数值版本管理和论文协作与编译模块。立项需确认，联网与跨模型审查另需授权，可能计费。"
+  },
+  "uiux": {
+    "name": "界面设计与检查",
+    "use": "预览组件，检查样式和颜色对比度。可以问「深色主题下哪些文字不够清楚？」",
+    "entry": "modules/uiux/tools/uiux_check.py",
+    "args": "--help",
+    "requires": "随附 Bootstrap 样式，浏览器可离线预览。静态检查用 Python，交互脚本测试另需 Node.js。"
+  }
+}

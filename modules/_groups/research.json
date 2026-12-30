@@ -1,0 +1,14 @@
+{
+  "name": "research",
+  "summary": "科研闭环：coordinator 加自主迭代与论文",
+  "includes": [
+    "coordinator"
+  ],
+  "modules": [
+    "autoloop",
+    "coscientist",
+    "release",
+    "overleaf",
+    "paper"
+  ]
+}

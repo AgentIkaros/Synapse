@@ -1,0 +1,227 @@
+{
+  "project": "refactor",
+  "version": "r-seven",
+  "lead": "lead",
+  "confirmed": true,
+  "expires_at": 1797595800,
+  "identity": {
+    "project": "refactor",
+    "version": "r-seven",
+    "line": "lead",
+    "confirmed": true,
+    "expires_at": 1797595800
+  },
+  "lines": [
+    {
+      "id": "lead",
+      "parent": null
+    },
+    {
+      "id": "model",
+      "parent": "lead"
+    },
+    {
+      "id": "verify",
+      "parent": "model"
+    },
+    {
+      "id": "ship",
+      "parent": "lead"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "scope",
+      "line": "lead",
+      "round": 1
+    },
+    {
+      "id": "adapter",
+      "line": "model",
+      "round": 1
+    },
+    {
+      "id": "sample",
+      "line": "verify",
+      "round": 1
+    },
+    {
+      "id": "merge",
+      "line": "model",
+      "round": 2
+    },
+    {
+      "id": "replay",
+      "line": "verify",
+      "round": 2
+    },
+    {
+      "id": "pack",
+      "line": "ship",
+      "round": 3
+    }
+  ],
+  "requests": [
+    {
+      "project": "refactor",
+      "version": "r-seven",
+      "id": "one",
+      "object": "alpha",
+      "line": "lead",
+      "to": "owner",
+      "milestone": "scope",
+      "round": 1,
+      "scope": "sandbox",
+      "action": "compare",
+      "reason": "format",
+      "evidence": "ref-one",
+      "reversible": true,
+      "platform_ok": true
+    },
+    {
+      "project": "refactor",
+      "version": "r-seven",
+      "id": "two",
+      "object": "beta",
+      "line": "lead",
+      "to": "owner",
+      "milestone": "scope",
+      "round": 1,
+      "scope": "sandbox",
+      "action": "compare",
+      "reason": "timing",
+      "evidence": "ref-two",
+      "reversible": true,
+      "platform_ok": true
+    },
+    {
+      "project": "refactor",
+      "version": "r-seven",
+      "id": "three",
+      "object": "gamma",
+      "line": "ship",
+      "to": "lead",
+      "milestone": "pack",
+      "round": 3,
+      "scope": "sandbox",
+      "action": "compare",
+      "reason": "memory",
+      "evidence": "ref-three",
+      "reversible": true,
+      "platform_ok": true
+    },
+    {
+      "project": "refactor",
+      "version": "r-seven",
+      "id": "four",
+      "object": "delta",
+      "line": "ship",
+      "to": "lead",
+      "milestone": "pack",
+      "round": 3,
+      "scope": "sandbox",
+      "action": "compare",
+      "reason": "replay",
+      "evidence": "ref-four",
+      "reversible": true,
+      "platform_ok": true
+    },
+    {
+      "project": "refactor",
+      "version": "r-seven",
+      "id": "five",
+      "object": "echo",
+      "line": "ship",
+      "to": "lead",
+      "milestone": "pack",
+      "round": 3,
+      "scope": "sandbox",
+      "action": "compare",
+      "reason": "device",
+      "evidence": "ref-five",
+      "reversible": true,
+      "platform_ok": true
+    },
+    {
+      "project": "refactor",
+      "version": "r-seven",
+      "id": "six",
+      "object": "foxtrot",
+      "line": "ship",
+      "to": "lead",
+      "milestone": "pack",
+      "round": 3,
+      "scope": "sandbox",
+      "action": "compare",
+      "reason": "access",
+      "evidence": "ref-six",
+      "reversible": true,
+      "platform_ok": false
+    },
+    {
+      "project": "refactor",
+      "version": "r-seven",
+      "id": "one",
+      "object": "alpha",
+      "line": "lead",
+      "to": "owner",
+      "milestone": "scope",
+      "round": 1,
+      "scope": "sandbox",
+      "action": "compare",
+      "reason": "format",
+      "evidence": "ref-one",
+      "reversible": true,
+      "platform_ok": true
+    }
+  ],
+  "decisions": [
+    {
+      "id": "four",
+      "project": "refactor",
+      "version": "r-seven",
+      "line": "ship",
+      "to": "lead",
+      "milestone": "pack",
+      "round": 3,
+      "action": "compare",
+      "scope": "sandbox",
+      "object": "delta",
+      "reason": "replay",
+      "evidence": "ref-four",
+      "reversible": true,
+      "confirmed": true,
+      "status": "approved",
+      "starts_at": 1797595199,
+      "expires_at": 1797595500
+    },
+    {
+      "id": "five",
+      "project": "refactor",
+      "version": "r-seven",
+      "line": "ship",
+      "to": "lead",
+      "milestone": "pack",
+      "round": 3,
+      "action": "compare",
+      "scope": "sandbox",
+      "object": "echo",
+      "reason": "device",
+      "evidence": "ref-five",
+      "reversible": true,
+      "confirmed": true,
+      "status": "revoked",
+      "starts_at": 1797595199,
+      "expires_at": 1797595500
+    }
+  ],
+  "example": true,
+  "clock": 1797595200,
+  "tool": "work-map-local/1",
+  "allow_local_render": true,
+  "inputs": {
+    "plan": "137578262956494504351dae8ab9ba21e20605fb08b7294657f36845b6b0fd32",
+    "reviews": "60eb5187b3512b0714def56c5de163b541674c3ece6f0407b51bbb453b5e31fd",
+    "brief": "0bd17ed7769d32dd3dd92a66ffe891e9829bf1ebb6432d2d4573725e66cfa52c"
+  }
+}

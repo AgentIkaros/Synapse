@@ -1,0 +1,22 @@
+/* Small Bootstrap integration layer; load after vendor/bootstrap.min.css. */
+@import url("./tokens.css");
+body { background: var(--synapse-surface); color: var(--synapse-text); }
+.synapse-muted { color: var(--synapse-muted); }
+.synapse-frame { max-width: 76rem; margin-inline: auto; }
+.synapse-stage { background: var(--synapse-surface); color: var(--synapse-text); }
+.synapse-stage .card, .synapse-stage .form-control { border-color: var(--synapse-border); }
+.synapse-stage .form-control { background: var(--synapse-surface); color: var(--synapse-text); }
+.synapse-stage .form-control::placeholder { color: var(--synapse-muted); opacity: 1; }
+.synapse-stage .btn-primary { --bs-btn-bg: var(--synapse-accent); --bs-btn-border-color: var(--synapse-accent); --bs-btn-color: var(--synapse-on-accent); }
+.synapse-stage .btn-outline-primary { --bs-btn-color: var(--synapse-text); --bs-btn-border-color: var(--synapse-border); --bs-btn-hover-bg: var(--synapse-accent); --bs-btn-hover-border-color: var(--synapse-accent); --bs-btn-hover-color: var(--synapse-on-accent); --bs-btn-active-bg: var(--synapse-accent); --bs-btn-active-border-color: var(--synapse-accent); --bs-btn-active-color: var(--synapse-on-accent); }
+.synapse-stage .progress-bar { background: var(--synapse-accent); color: var(--synapse-on-accent); }
+.synapse-stage :focus-visible { outline: 0.2rem solid var(--synapse-focus); outline-offset: 0.2rem; }
+.synapse-preview { min-height: 4rem; overflow-wrap: anywhere; white-space: pre-wrap; }
+.synapse-demo-progress { width: 66.666667%; }
+.synapse-composer { max-width: 48rem; }
+.synapse-composer .btn { min-height: 2.75rem; }
+.synapse-composer .form-control { min-height: 2.75rem; }
+.synapse-skip { position: absolute; inset-block-start: 0.5rem; inset-inline-start: 0.5rem; transform: translateY(-180%); z-index: 1100; }
+.synapse-skip:focus { transform: none; }
+@media (max-width: 35.99rem) { .synapse-composer .d-flex { flex-direction: column; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

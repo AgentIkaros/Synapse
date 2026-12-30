@@ -1,0 +1,11 @@
+{
+  "name": "coordinator",
+  "summary": "总控派活的项目：basic 加派活护栏和度量",
+  "includes": [
+    "basic"
+  ],
+  "modules": [
+    "dispatch",
+    "count"
+  ]
+}

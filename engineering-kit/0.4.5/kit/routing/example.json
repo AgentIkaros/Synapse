@@ -1,0 +1,151 @@
+{
+  "request": {
+    "task": "demo-7-v1",
+    "role": "execute",
+    "actor": "line-1",
+    "author": "line-1",
+    "profile": "astra",
+    "model": "gpt-6.3-astra",
+    "effort": "medium",
+    "data": "synthetic",
+    "tools": [
+      "read"
+    ],
+    "mode": "offline",
+    "risk": "low",
+    "difficulty": "normal"
+  },
+  "capabilities": [
+    {
+      "harness": "codex",
+      "available": true,
+      "model": "gpt-6.3-astra",
+      "version": "gpt-6.3-astra",
+      "effort": "medium",
+      "tools": [
+        "read"
+      ],
+      "modes": [
+        "offline"
+      ],
+      "no_paid": true,
+      "observed_at": 1800000000,
+      "expires_at": 1800000060,
+      "quota": [
+        {
+          "bucket": "codex-weekly",
+          "remaining_pct": 43,
+          "reset_at": 1800010000
+        },
+        {
+          "bucket": "codex-short",
+          "remaining_pct": 60,
+          "reset_at": 1800001200
+        }
+      ]
+    },
+    {
+      "harness": "codex",
+      "available": true,
+      "model": "gpt-6.3-astra",
+      "version": "gpt-6.3-astra",
+      "effort": "max",
+      "tools": [
+        "read"
+      ],
+      "modes": [
+        "offline"
+      ],
+      "no_paid": true,
+      "observed_at": 1800000000,
+      "expires_at": 1800000060,
+      "quota": [
+        {
+          "bucket": "codex-weekly",
+          "remaining_pct": 43,
+          "reset_at": 1800010000
+        },
+        {
+          "bucket": "codex-short",
+          "remaining_pct": 60,
+          "reset_at": 1800001200
+        }
+      ]
+    },
+    {
+      "harness": "agy",
+      "available": true,
+      "model": "gemini-4-neon-medium",
+      "version": "gemini-4-neon-medium",
+      "effort": "medium",
+      "tools": [
+        "read"
+      ],
+      "modes": [
+        "offline"
+      ],
+      "no_paid": true,
+      "observed_at": 1800000000,
+      "expires_at": 1800000060,
+      "quota": [
+        {
+          "bucket": "agy-weekly",
+          "remaining_pct": 43,
+          "reset_at": 1800010000
+        },
+        {
+          "bucket": "agy-short",
+          "remaining_pct": 60,
+          "reset_at": 1800001200
+        }
+      ]
+    },
+    {
+      "harness": "dsh",
+      "available": true,
+      "model": "deepseek-flash",
+      "version": "DeepSeek-V4.1-Flash-1214",
+      "effort": "high",
+      "tools": [
+        "read"
+      ],
+      "modes": [
+        "offline"
+      ],
+      "no_paid": true,
+      "observed_at": 1800000000,
+      "expires_at": 1800000060,
+      "quota": [
+        {
+          "bucket": "dsh-weekly",
+          "remaining_pct": 43,
+          "reset_at": 1800010000
+        },
+        {
+          "bucket": "dsh-short",
+          "remaining_pct": 60,
+          "reset_at": 1800001200
+        }
+      ]
+    }
+  ],
+  "grant": {
+    "task": "demo-7-v1",
+    "role": "execute",
+    "actor": "line-1",
+    "author": "line-1",
+    "profile": "astra",
+    "model": "gpt-6.3-astra",
+    "effort": "medium",
+    "data": "synthetic",
+    "tools": [
+      "read"
+    ],
+    "mode": "offline",
+    "risk": "low",
+    "difficulty": "normal",
+    "approved": true,
+    "expires_at": 1800000060
+  },
+  "now": 1800000000
+}

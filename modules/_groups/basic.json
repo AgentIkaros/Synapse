@@ -1,0 +1,10 @@
+{
+  "name": "basic",
+  "summary": "多数项目用：知识库、收件箱、待办、自动提交",
+  "modules": [
+    "kb",
+    "inbox",
+    "tasks",
+    "autocommit"
+  ]
+}

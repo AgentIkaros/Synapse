@@ -1,0 +1,420 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>关系图 · Synapse</title>
+<style>body{margin:2%;font:16px/1.6 system-ui;color:#203248;background:#fff}button,input,select{padding:.45rem;margin:3px;font:inherit}svg{width:100%;height:100%;background:#f5f8fa}.node{cursor:pointer}.node:hover rect,.node:focus rect{stroke:#bd4b0d;stroke-width:3px}#map{height:66vh;min-height:360px}text{font-size:16px;fill:#182d43}aside{white-space:pre-wrap}ul{padding-left:22px}</style>
+<nav><select id="pick" aria-label="主题"></select><input id="query" placeholder="检索题名、说明或年份"><button id="mode">切换短签</button><button id="plus">放大</button><button id="minus">缩小</button><button id="reset">还原</button></nav>
+<h1 id="title"></h1><div id="map"><svg aria-label="有向关系图" viewBox="0 0 1380 760"></svg></div><aside id="info" aria-live="polite"></aside><footer>实线为记录支持的关系，虚线为推断。选择节点查看依据。引用地址仅作文字显示。<ul id="rows"></ul></footer>
+<script>
+const docs=[{"version": "1.0", "kind": "人物", "topic": "人物示例", "description": "完全虚构的离线练习，网址是占位符。", "source": "https://example.invalid/demo", "groups": ["主线", "旁支"], "nodes": [{"id": "f0", "title": "虚构人物1", "year": "2026", "kind": "人物", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "direct", "label": "人物1", "detail": "虚构数据，仅验证格式与交互。", "group": 0, "slot": 0}, {"id": "f1", "title": "虚构人物2", "year": "2026", "kind": "人物", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "direct", "label": "人物2", "detail": "虚构数据，仅验证格式与交互。", "group": 0, "slot": 1}, {"id": "f2", "title": "虚构人物3", "year": "2026", "kind": "人物", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "related", "label": "人物3", "detail": "虚构数据，仅验证格式与交互。", "group": 1, "slot": 2}], "edges": [{"a": "root", "b": "f0", "type": "verified", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}, {"a": "root", "b": "f1", "type": "verified", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}, {"a": "root", "b": "f2", "type": "inferred", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}], "coverage": {"asOf": "2026-01-01", "scope": "仅限虚构夹具", "selection": "演示", "displayed": 3, "checked": 2, "related": 1, "pending": 0}, "supplement": []}, {"version": "1.0", "kind": "问题", "topic": "问题示例", "description": "完全虚构的离线练习，网址是占位符。", "source": "https://example.invalid/demo", "groups": ["主线", "旁支"], "nodes": [{"id": "f0", "title": "虚构问题1", "year": "2026", "kind": "问题", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "direct", "label": "问题1", "detail": "虚构数据，仅验证格式与交互。", "group": 0, "slot": 0}, {"id": "f1", "title": "虚构问题2", "year": "2026", "kind": "问题", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "direct", "label": "问题2", "detail": "虚构数据，仅验证格式与交互。", "group": 0, "slot": 1}, {"id": "f2", "title": "虚构问题3", "year": "2026", "kind": "问题", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "related", "label": "问题3", "detail": "虚构数据，仅验证格式与交互。", "group": 1, "slot": 2}], "edges": [{"a": "root", "b": "f0", "type": "verified", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}, {"a": "root", "b": "f1", "type": "verified", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}, {"a": "root", "b": "f2", "type": "inferred", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}], "coverage": {"asOf": "2026-01-01", "scope": "仅限虚构夹具", "selection": "演示", "displayed": 3, "checked": 2, "related": 1, "pending": 0}, "supplement": []}, {"version": "1.0", "kind": "概念", "topic": "概念示例", "description": "完全虚构的离线练习，网址是占位符。", "source": "https://example.invalid/demo", "groups": ["主线", "旁支"], "nodes": [{"id": "f0", "title": "虚构概念1", "year": "2026", "kind": "概念", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "direct", "label": "概念1", "detail": "虚构数据，仅验证格式与交互。", "group": 0, "slot": 0}, {"id": "f1", "title": "虚构概念2", "year": "2026", "kind": "概念", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "direct", "label": "概念2", "detail": "虚构数据，仅验证格式与交互。", "group": 0, "slot": 1}, {"id": "f2", "title": "虚构概念3", "year": "2026", "kind": "概念", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "related", "label": "概念3", "detail": "虚构数据，仅验证格式与交互。", "group": 1, "slot": 2}], "edges": [{"a": "root", "b": "f0", "type": "verified", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}, {"a": "root", "b": "f1", "type": "verified", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}, {"a": "root", "b": "f2", "type": "inferred", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}], "coverage": {"asOf": "2026-01-01", "scope": "仅限虚构夹具", "selection": "演示", "displayed": 3, "checked": 2, "related": 1, "pending": 0}, "supplement": []}, {"version": "1.0", "kind": "文献", "topic": "文献示例", "description": "完全虚构的离线练习，网址是占位符。", "source": "https://example.invalid/demo", "groups": ["主线", "旁支"], "nodes": [{"id": "f0", "title": "虚构文献1", "year": "2026", "kind": "文献", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "direct", "label": "文献1", "detail": "虚构数据，仅验证格式与交互。", "group": 0, "slot": 0}, {"id": "f1", "title": "虚构文献2", "year": "2026", "kind": "文献", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "direct", "label": "文献2", "detail": "虚构数据，仅验证格式与交互。", "group": 0, "slot": 1}, {"id": "f2", "title": "虚构文献3", "year": "2026", "kind": "文献", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "related", "label": "文献3", "detail": "虚构数据，仅验证格式与交互。", "group": 1, "slot": 2}], "edges": [{"a": "root", "b": "f0", "type": "verified", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}, {"a": "root", "b": "f1", "type": "verified", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}, {"a": "root", "b": "f2", "type": "inferred", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}], "coverage": {"asOf": "2026-01-01", "scope": "仅限虚构夹具", "selection": "演示", "displayed": 3, "checked": 2, "related": 1, "pending": 0}, "supplement": []}, {"version": "1.0", "kind": "项目", "topic": "项目示例", "description": "完全虚构的离线练习，网址是占位符。", "source": "https://example.invalid/demo", "groups": ["主线", "旁支"], "nodes": [{"id": "f0", "title": "虚构项目1", "year": "2026", "kind": "项目", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "direct", "label": "项目1", "detail": "虚构数据，仅验证格式与交互。", "group": 0, "slot": 0}, {"id": "f1", "title": "虚构项目2", "year": "2026", "kind": "项目", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "direct", "label": "项目2", "detail": "虚构数据，仅验证格式与交互。", "group": 0, "slot": 1}, {"id": "f2", "title": "虚构项目3", "year": "2026", "kind": "项目", "role": "示例", "basis": "演示数据", "source": {"占位": "https://example.invalid/demo"}, "scope": "related", "label": "项目3", "detail": "虚构数据，仅验证格式与交互。", "group": 1, "slot": 2}], "edges": [{"a": "root", "b": "f0", "type": "verified", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}, {"a": "root", "b": "f1", "type": "verified", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}, {"a": "root", "b": "f2", "type": "inferred", "strength": 1, "why": "演示连接", "source": "https://example.invalid/demo"}], "coverage": {"asOf": "2026-01-01", "scope": "仅限虚构夹具", "selection": "演示", "displayed": 3, "checked": 2, "related": 1, "pending": 0}, "supplement": []}],schema={
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:synapse:relation-atlas:1.0.0",
+  "title": "关系星图 v1.0 · 含覆盖清单",
+  "description": "checked 只计直接条目。图内计 nodes，图外及待核计 supplement。坐标、端点和数量联查使用随附校验器。",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^(?!root$)[a-zA-Z0-9_-]{1,16}$"
+    },
+    "url": {
+      "type": "string",
+      "maxLength": 2048,
+      "pattern": "^https://[a-zA-Z0-9-]+(?:\\.[a-zA-Z0-9-]+)+(?:[/?#][^\\s\\\\]*)?$"
+    },
+    "sources": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 32,
+      "propertyNames": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 60,
+        "pattern": "\\S"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/url"
+      }
+    },
+    "node": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "year",
+        "kind",
+        "role",
+        "basis",
+        "source",
+        "scope",
+        "label",
+        "detail",
+        "group",
+        "slot"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800,
+          "pattern": "\\S"
+        },
+        "year": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20,
+          "pattern": "\\S"
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 10,
+          "pattern": "\\S"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50,
+          "pattern": "\\S"
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "pattern": "\\S"
+        },
+        "authors": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000,
+          "pattern": "\\S"
+        },
+        "source": {
+          "$ref": "#/$defs/sources"
+        },
+        "scope": {
+          "enum": [
+            "direct",
+            "related"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 9,
+          "pattern": "\\S"
+        },
+        "detail": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000,
+          "pattern": "\\S"
+        },
+        "group": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "slot": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7
+        }
+      },
+      "additionalProperties": false
+    },
+    "edge": {
+      "type": "object",
+      "required": [
+        "a",
+        "b",
+        "type",
+        "strength",
+        "why",
+        "source"
+      ],
+      "properties": {
+        "a": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,16}$"
+        },
+        "b": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "enum": [
+            "verified",
+            "inferred"
+          ]
+        },
+        "strength": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "pattern": "\\S"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/url"
+            },
+            {
+              "const": ""
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "type": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "source": {
+            "$ref": "#/$defs/url"
+          }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "asOf",
+        "scope",
+        "selection",
+        "displayed",
+        "checked",
+        "related",
+        "pending"
+      ],
+      "properties": {
+        "asOf": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800,
+          "pattern": "\\S"
+        },
+        "selection": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800,
+          "pattern": "\\S"
+        },
+        "displayed": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 32
+        },
+        "checked": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5032
+        },
+        "related": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5032
+        },
+        "pending": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000
+        }
+      },
+      "additionalProperties": false
+    },
+    "supplement": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "year",
+        "kind",
+        "role",
+        "basis",
+        "source",
+        "status",
+        "reason"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800,
+          "pattern": "\\S"
+        },
+        "year": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20,
+          "pattern": "\\S"
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 10,
+          "pattern": "\\S"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50,
+          "pattern": "\\S"
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "pattern": "\\S"
+        },
+        "authors": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000,
+          "pattern": "\\S"
+        },
+        "source": {
+          "$ref": "#/$defs/sources"
+        },
+        "status": {
+          "enum": [
+            "direct",
+            "related",
+            "pending"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250,
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "required": [
+    "version",
+    "kind",
+    "topic",
+    "description",
+    "source",
+    "groups",
+    "nodes",
+    "edges",
+    "coverage",
+    "supplement"
+  ],
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "kind": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6,
+      "pattern": "\\S"
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 12,
+      "pattern": "\\S"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 800,
+      "pattern": "\\S"
+    },
+    "source": {
+      "$ref": "#/$defs/url"
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 10,
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "maxItems": 4,
+      "uniqueItems": true
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/node"
+      },
+      "minItems": 1,
+      "maxItems": 32
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/edge"
+      },
+      "minItems": 1,
+      "maxItems": 528
+    },
+    "coverage": {
+      "$ref": "#/$defs/coverage"
+    },
+    "supplement": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/supplement"
+      },
+      "minItems": 0,
+      "maxItems": 5000
+    }
+  },
+  "additionalProperties": false
+}
+,get=id=>document.getElementById(id),S=document.querySelector('svg'),M=get('map'),P=get('pick'),Q=get('query');
+let x=0,y=0,z=1,mode='label',drag=null;
+function el(name,attr={},txt='',base=S){const a=document.createElementNS(S.namespaceURI,name);for(const [k,v] of Object.entries(attr))a.setAttribute(k,v);a.textContent=txt;base.appendChild(a);return a}
+function setMode(v){mode=v;render()}
+function render(){
+const d=docs[P.selectedIndex],nodes=d.nodes;
+S.replaceChildren();get('title').textContent=d.topic;get('info').textContent=d.description+' · '+d.coverage.scope+' · '+d.coverage.asOf;
+const h=Math.max(760,nodes.length*74+70);S.setAttribute('viewBox','0 0 1380 '+h);
+const marker=el('marker',{id:'arrow',viewBox:'0 0 10 10',refX:10,refY:5,markerWidth:7,markerHeight:7,orient:'auto'});el('path',{d:'M0 0L10 5L0 10Z',fill:'#456986'},'',marker);
+const layer=el('g',{transform:'translate('+x+' '+y+') scale('+z+')'}),pos=new Map([['root',[175,h/2]]]);
+nodes.forEach((n,i)=>pos.set(n.id,[390+218*n.group,h/(nodes.length+1)*(i+1)]));
+for(const e of d.edges){const [a,b]=pos.get(e.a),[c,f]=pos.get(e.b);let shift=a===c?0:(c>a?1:-1),tail=a+shift*103,tip=c-shift*103;
+let shape=a===c?'M'+(a+103)+' '+b+' C'+(a+290)+' '+b+' '+(a+290)+' '+f+' '+(a+103)+' '+f:'M'+tail+' '+b+' L'+tip+' '+f;
+let path=el('path',{d:shape,stroke:'#456986','stroke-width':2,'stroke-dasharray':e.type==='verified'?'none':'7 6',fill:'none','marker-end':'url(#arrow)'},'',layer);el('title',{},e.why,path)}
+const query=Q.value.toLowerCase();get('rows').replaceChildren();
+for(const n of [{id:'root',title:d.topic,label:d.topic,detail:d.description},...nodes,...d.supplement]){
+ const show=()=>{get('info').textContent=[n.title,d.groups[n.group],n.year,n.role,n.basis,n.detail||n.reason,...Object.values(n.source||{}),...d.edges.filter(e=>e.a===n.id||e.b===n.id).map(e=>e.a+' → '+e.b+'　'+e.type+' · 强度 '+e.strength+' · '+e.why+' · '+(e.source||'无来源'))].filter(Boolean).join('\n')};
+ const match=JSON.stringify(n).toLowerCase().includes(query);
+ if(n.id!=='root'&&match){let li=document.createElement('li'),btn=document.createElement('button');btn.textContent=n.title+' · '+(n.scope||n.status);btn.onclick=show;li.append(btn);get('rows').append(li)}
+ if(!pos.has(n.id))continue;
+ const [u,v]=pos.get(n.id),g=el('g',{class:'node','data-id':n.id,transform:'translate('+u+' '+v+')',tabindex:0,role:'button','aria-label':n.title,opacity:match||n.id==='root'?1:.2},'',layer);
+ el('rect',{x:-102,y:-25,width:204,height:50,rx:5,stroke:'#436d8b',fill:n.id==='root'?'#c5e7db':'white'},'',g);
+ el('text',{'text-anchor':'middle',y:6},mode==='dot'&&n.id!=='root'?n.id:(n.group===undefined?n.label:d.groups[n.group].slice(0,2)+' · '+n.label.slice(0,8)),g);el('title',{},n.title,g);
+ g.onclick=show;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' ')show()};
+}}
+for(const d of docs)P.add(new Option(d.topic));P.onchange=Q.oninput=render;get('mode').onclick=()=>setMode(mode==='dot'?'label':'dot');
+get('plus').onclick=()=>{z=Math.min(6,z*1.22);render()};get('minus').onclick=()=>{z=Math.max(.3,z/1.22);render()};get('reset').onclick=()=>{x=y=0;z=1;Q.value='';render()};
+S.onpointerdown=e=>{if(!e.target.closest('.node')){drag=[e.clientX,e.clientY,x,y];S.setPointerCapture(e.pointerId)}};S.onpointermove=e=>{if(drag){let factor=1/S.getScreenCTM().a;x=drag[2]+(e.clientX-drag[0])*factor;y=drag[3]+(e.clientY-drag[1])*factor;render()}};S.onpointerup=S.onpointercancel=()=>drag=null;render();
+</script></html>

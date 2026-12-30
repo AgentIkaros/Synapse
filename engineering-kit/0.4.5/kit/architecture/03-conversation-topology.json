@@ -1,0 +1,998 @@
+{
+  "edition": "9.1",
+  "supplement": "03",
+  "kit": "0.4.1",
+  "hierarchy": {
+    "owner": "owner",
+    "entry": "always_on_agent",
+    "label": "Always On Agent",
+    "display_zh": "常驻助手",
+    "project_key": "project",
+    "project_lead": "P0",
+    "workers_report_to": "parent",
+    "grants_authority": false,
+    "requires_product": false,
+    "direct_worker_to_owner": false
+  },
+  "overview": {
+    "nodes": [
+      {
+        "id": "owner",
+        "role": "owner",
+        "project": null,
+        "title": "机主",
+        "detail": "定边界"
+      },
+      {
+        "id": "entry",
+        "role": "always_on_agent",
+        "project": null,
+        "title": "Always On Agent",
+        "detail": "按项目转派"
+      },
+      {
+        "id": "A0",
+        "role": "P0",
+        "project": "A",
+        "title": "项目 A 总控",
+        "detail": "对齐与验收"
+      },
+      {
+        "id": "A1",
+        "role": "team",
+        "project": "A",
+        "title": "项目 A 分工",
+        "detail": "按交付拆线"
+      },
+      {
+        "id": "B0",
+        "role": "P0",
+        "project": "B",
+        "title": "项目 B 总控",
+        "detail": "对齐与验收"
+      },
+      {
+        "id": "B1",
+        "role": "team",
+        "project": "B",
+        "title": "项目 B 分工",
+        "detail": "按交付拆线"
+      }
+    ],
+    "edges": [
+      {
+        "id": "s0",
+        "src": "owner",
+        "dst": "entry"
+      },
+      {
+        "id": "inA",
+        "src": "entry",
+        "dst": "A0"
+      },
+      {
+        "id": "outA",
+        "src": "A0",
+        "dst": "A1"
+      },
+      {
+        "id": "inB",
+        "src": "entry",
+        "dst": "B0"
+      },
+      {
+        "id": "outB",
+        "src": "B0",
+        "dst": "B1"
+      }
+    ]
+  },
+  "canvas": [
+    4320,
+    2900
+  ],
+  "type": "illustration",
+  "dispatch": false,
+  "installed": false,
+  "live_threads": [],
+  "nodes": [
+    {
+      "id": "human",
+      "band": "main",
+      "box": [
+        223,
+        947,
+        244,
+        176
+      ],
+      "kind": "human",
+      "ref": "授权来源",
+      "title": "机主",
+      "detail": "目标与边界",
+      "conversation": null,
+      "posts": [],
+      "steps": []
+    },
+    {
+      "id": "entry_in",
+      "band": "main",
+      "box": [
+        650,
+        947,
+        330,
+        176
+      ],
+      "kind": "entry",
+      "ref": "常驻助手",
+      "title": "Always On Agent",
+      "detail": "按项目派工与跟踪",
+      "conversation": null,
+      "posts": [],
+      "steps": [],
+      "role": "always_on_agent"
+    },
+    {
+      "id": "lead_in",
+      "band": "main",
+      "box": [
+        1178,
+        947,
+        372,
+        184
+      ],
+      "kind": "lead",
+      "ref": "C0   ·   P0",
+      "title": "项目总控",
+      "detail": "对齐、拆分与定取舍",
+      "conversation": "C0",
+      "posts": [
+        "P0"
+      ],
+      "steps": [
+        "E02",
+        "E03",
+        "E04",
+        "E27"
+      ]
+    },
+    {
+      "id": "light",
+      "band": "light",
+      "box": [
+        2320,
+        947,
+        630,
+        136
+      ],
+      "kind": "light",
+      "ref": "",
+      "title": "轻量任务   ·   复用一条执行线",
+      "detail": "同一写手连续做完，交回实证",
+      "conversation": null,
+      "posts": [],
+      "steps": []
+    },
+    {
+      "id": "c1",
+      "band": "eng",
+      "box": [
+        1978,
+        365,
+        468,
+        148
+      ],
+      "kind": "action",
+      "ref": "C1   ·   P1   /   可选",
+      "title": "工程子规划",
+      "detail": "拆接口、约束与验收点",
+      "conversation": "C1",
+      "posts": [
+        "P1"
+      ],
+      "steps": [
+        "E05"
+      ]
+    },
+    {
+      "id": "c2",
+      "band": "eng",
+      "box": [
+        1978,
+        566,
+        468,
+        148
+      ],
+      "kind": "action",
+      "ref": "C2   ·   P2 + P3",
+      "title": "视觉与前端",
+      "detail": "画交互、搭页面、核接口",
+      "conversation": "C2",
+      "posts": [
+        "P2",
+        "P3"
+      ],
+      "steps": [
+        "E24",
+        "E25",
+        "E06"
+      ]
+    },
+    {
+      "id": "c3",
+      "band": "eng",
+      "box": [
+        1978,
+        767,
+        468,
+        148
+      ],
+      "kind": "action",
+      "ref": "C3   ·   P4",
+      "title": "后端与数据",
+      "detail": "模拟服务先行，再接真接口",
+      "conversation": "C3",
+      "posts": [
+        "P4"
+      ],
+      "steps": [
+        "E25",
+        "E06"
+      ]
+    },
+    {
+      "id": "c4",
+      "band": "eng",
+      "box": [
+        2770,
+        566,
+        424,
+        166
+      ],
+      "kind": "action",
+      "ref": "C4   ·   P5 + P6",
+      "title": "集成与测试",
+      "detail": "只合必需项，复测同一版",
+      "conversation": "C4",
+      "posts": [
+        "P5",
+        "P6"
+      ],
+      "steps": [
+        "E26",
+        "E06",
+        "E22"
+      ]
+    },
+    {
+      "id": "c5",
+      "band": "study",
+      "box": [
+        1978,
+        1128,
+        468,
+        148
+      ],
+      "kind": "action",
+      "ref": "C5   ·   P1   /   可选",
+      "title": "科研子规划",
+      "detail": "列竞争解释，设计判别试验",
+      "conversation": "C5",
+      "posts": [
+        "P1"
+      ],
+      "steps": [
+        "R05",
+        "R06",
+        "R17"
+      ]
+    },
+    {
+      "id": "c6",
+      "band": "study",
+      "box": [
+        1978,
+        1329,
+        468,
+        148
+      ],
+      "kind": "action",
+      "ref": "C6   ·   执行   /   R15 · R21",
+      "title": "研究情报",
+      "detail": "查原文、负结果与邻域方法",
+      "conversation": "C6",
+      "posts": [],
+      "steps": [
+        "R15",
+        "R21"
+      ]
+    },
+    {
+      "id": "c7",
+      "band": "study",
+      "box": [
+        1978,
+        1530,
+        468,
+        148
+      ],
+      "kind": "action",
+      "ref": "C7   ·   执行   /   R07 · R22",
+      "title": "实施与分析",
+      "detail": "预备数据，按方案试验分析",
+      "conversation": "C7",
+      "posts": [],
+      "steps": [
+        "R07",
+        "R19",
+        "R20",
+        "R22",
+        "R23",
+        "R24"
+      ]
+    },
+    {
+      "id": "research_log",
+      "band": "study",
+      "box": [
+        2770,
+        1329,
+        424,
+        172
+      ],
+      "kind": "store",
+      "ref": "R24 / R14   ·   记录",
+      "title": "研究记录",
+      "detail": "复核后归档，含失败与零结果",
+      "conversation": null,
+      "posts": [],
+      "steps": [
+        "R24",
+        "R14"
+      ]
+    },
+    {
+      "id": "lead_out",
+      "band": "main",
+      "box": [
+        3510,
+        947,
+        386,
+        184
+      ],
+      "kind": "lead",
+      "ref": "C0   ·   仍是原总控",
+      "title": "合流与决策",
+      "detail": "收证据、退修、汇总验收",
+      "conversation": "C0",
+      "posts": [
+        "P0"
+      ],
+      "steps": [
+        "E07",
+        "E08",
+        "E15"
+      ]
+    },
+    {
+      "id": "audit",
+      "band": "audit",
+      "box": [
+        3510,
+        390,
+        500,
+        188
+      ],
+      "kind": "review",
+      "ref": "C8   ·   P7   /   E07 · R13",
+      "title": "独立审核与复现",
+      "detail": "未参与设计、实现或结果选择",
+      "conversation": "C8",
+      "posts": [
+        "P7"
+      ],
+      "steps": [
+        "E07",
+        "R13"
+      ]
+    },
+    {
+      "id": "entry_out",
+      "band": "main",
+      "box": [
+        4060,
+        947,
+        338,
+        176
+      ],
+      "kind": "entry",
+      "ref": "同一常驻助手",
+      "title": "Always On Agent",
+      "detail": "向机主汇报",
+      "conversation": null,
+      "posts": [],
+      "steps": [],
+      "role": "always_on_agent"
+    }
+  ],
+  "edges": [
+    {
+      "id": "w01",
+      "band": "main",
+      "src": "human",
+      "dst": "entry_in",
+      "kind": "permission",
+      "points": [
+        [
+          345,
+          947
+        ],
+        [
+          485,
+          947
+        ]
+      ],
+      "action": "需求",
+      "when": "授权"
+    },
+    {
+      "id": "w02",
+      "band": "main",
+      "src": "entry_in",
+      "dst": "lead_in",
+      "kind": "control",
+      "points": [
+        [
+          815,
+          947
+        ],
+        [
+          992,
+          947
+        ]
+      ],
+      "action": "原工单",
+      "when": "已获准"
+    },
+    {
+      "id": "w03",
+      "band": "light",
+      "src": "lead_in",
+      "dst": "light",
+      "kind": "control",
+      "points": [
+        [
+          1364,
+          947
+        ],
+        [
+          2005,
+          947
+        ]
+      ],
+      "action": "原线继续",
+      "when": "无需拆开时"
+    },
+    {
+      "id": "w04",
+      "band": "light",
+      "src": "light",
+      "dst": "lead_out",
+      "kind": "data",
+      "points": [
+        [
+          2635,
+          947
+        ],
+        [
+          3317,
+          947
+        ]
+      ],
+      "action": "产物与证据",
+      "when": "自检单列"
+    },
+    {
+      "id": "e0",
+      "band": "eng",
+      "src": "lead_in",
+      "dst": "e_dispatch",
+      "kind": "control",
+      "points": [
+        [
+          1364,
+          891
+        ],
+        [
+          1484,
+          891
+        ],
+        [
+          1484,
+          365
+        ]
+      ],
+      "action": "",
+      "when": ""
+    },
+    {
+      "id": "e1",
+      "band": "eng",
+      "src": "e_dispatch",
+      "dst": "c1",
+      "kind": "control",
+      "points": [
+        [
+          1484,
+          365
+        ],
+        [
+          1744,
+          365
+        ]
+      ],
+      "action": "接口复杂时",
+      "when": ""
+    },
+    {
+      "id": "e2",
+      "band": "eng",
+      "src": "e_dispatch",
+      "dst": "c2",
+      "kind": "soft",
+      "points": [
+        [
+          1484,
+          566
+        ],
+        [
+          1744,
+          566
+        ]
+      ],
+      "action": "先画草图",
+      "when": ""
+    },
+    {
+      "id": "e3",
+      "band": "eng",
+      "src": "e_dispatch",
+      "dst": "c3",
+      "kind": "soft",
+      "points": [
+        [
+          1484,
+          767
+        ],
+        [
+          1744,
+          767
+        ]
+      ],
+      "action": "先做替身",
+      "when": ""
+    },
+    {
+      "id": "r0",
+      "band": "study",
+      "src": "lead_in",
+      "dst": "r_dispatch",
+      "kind": "control",
+      "points": [
+        [
+          1364,
+          1003
+        ],
+        [
+          1484,
+          1003
+        ],
+        [
+          1484,
+          1530
+        ]
+      ],
+      "action": "",
+      "when": ""
+    },
+    {
+      "id": "r1",
+      "band": "study",
+      "src": "r_dispatch",
+      "dst": "c5",
+      "kind": "control",
+      "points": [
+        [
+          1484,
+          1128
+        ],
+        [
+          1744,
+          1128
+        ]
+      ],
+      "action": "需定方法时",
+      "when": ""
+    },
+    {
+      "id": "r2",
+      "band": "study",
+      "src": "r_dispatch",
+      "dst": "c6",
+      "kind": "control",
+      "points": [
+        [
+          1484,
+          1329
+        ],
+        [
+          1744,
+          1329
+        ]
+      ],
+      "action": "先查原文",
+      "when": ""
+    },
+    {
+      "id": "r3",
+      "band": "study",
+      "src": "r_dispatch",
+      "dst": "c7",
+      "kind": "soft",
+      "points": [
+        [
+          1484,
+          1530
+        ],
+        [
+          1744,
+          1530
+        ]
+      ],
+      "action": "先备数据",
+      "when": ""
+    },
+    {
+      "id": "e4",
+      "band": "eng",
+      "src": "c1",
+      "dst": "c4",
+      "kind": "data",
+      "points": [
+        [
+          2212,
+          365
+        ],
+        [
+          2770,
+          365
+        ],
+        [
+          2770,
+          483
+        ]
+      ],
+      "action": "接口契约",
+      "when": "可复用已有版本"
+    },
+    {
+      "id": "e5",
+      "band": "eng",
+      "src": "c2",
+      "dst": "c4",
+      "kind": "data",
+      "points": [
+        [
+          2212,
+          566
+        ],
+        [
+          2558,
+          566
+        ]
+      ],
+      "action": "前端构件",
+      "when": "核对接口"
+    },
+    {
+      "id": "e6",
+      "band": "eng",
+      "src": "c3",
+      "dst": "c4",
+      "kind": "data",
+      "points": [
+        [
+          2212,
+          767
+        ],
+        [
+          2770,
+          767
+        ],
+        [
+          2770,
+          649
+        ]
+      ],
+      "action": "后端构件",
+      "when": "核对版本"
+    },
+    {
+      "id": "e7",
+      "band": "eng",
+      "src": "c4",
+      "dst": "lead_out",
+      "kind": "data",
+      "points": [
+        [
+          2982,
+          566
+        ],
+        [
+          3140,
+          566
+        ],
+        [
+          3140,
+          902
+        ],
+        [
+          3317,
+          902
+        ]
+      ],
+      "action": "集成版本",
+      "when": "同版测试证据"
+    },
+    {
+      "id": "r4",
+      "band": "study",
+      "src": "c5",
+      "dst": "research_log",
+      "kind": "data",
+      "points": [
+        [
+          2212,
+          1128
+        ],
+        [
+          2770,
+          1128
+        ],
+        [
+          2770,
+          1223
+        ]
+      ],
+      "action": "方案与判据",
+      "when": "执行前锁定"
+    },
+    {
+      "id": "r5",
+      "band": "study",
+      "src": "c6",
+      "dst": "research_log",
+      "kind": "data",
+      "points": [
+        [
+          2212,
+          1329
+        ],
+        [
+          2558,
+          1329
+        ]
+      ],
+      "action": "来源与局限",
+      "when": "分清已知与未知"
+    },
+    {
+      "id": "r6",
+      "band": "study",
+      "src": "c7",
+      "dst": "research_log",
+      "kind": "data",
+      "points": [
+        [
+          2212,
+          1530
+        ],
+        [
+          2770,
+          1530
+        ],
+        [
+          2770,
+          1435
+        ]
+      ],
+      "action": "观察与反例",
+      "when": "受控换路"
+    },
+    {
+      "id": "r7",
+      "band": "study",
+      "src": "research_log",
+      "dst": "lead_out",
+      "kind": "data",
+      "points": [
+        [
+          2982,
+          1329
+        ],
+        [
+          3140,
+          1329
+        ],
+        [
+          3140,
+          992
+        ],
+        [
+          3317,
+          992
+        ]
+      ],
+      "action": "先交证据",
+      "when": "核齐后回 X02"
+    },
+    {
+      "id": "v1",
+      "band": "audit",
+      "src": "lead_out",
+      "dst": "audit",
+      "kind": "data",
+      "points": [
+        [
+          3424,
+          855
+        ],
+        [
+          3424,
+          484
+        ]
+      ],
+      "action": "送审",
+      "when": "同版证据"
+    },
+    {
+      "id": "v2",
+      "band": "audit",
+      "src": "audit",
+      "dst": "lead_out",
+      "kind": "data",
+      "points": [
+        [
+          3596,
+          484
+        ],
+        [
+          3596,
+          855
+        ]
+      ],
+      "action": "结论与反例",
+      "when": "通过或退修"
+    },
+    {
+      "id": "w05",
+      "band": "main",
+      "src": "lead_out",
+      "dst": "entry_out",
+      "kind": "control",
+      "points": [
+        [
+          3703,
+          947
+        ],
+        [
+          3891,
+          947
+        ]
+      ],
+      "action": "结论",
+      "when": "证据与余项"
+    },
+    {
+      "id": "w06",
+      "band": "audit",
+      "src": "lead_out",
+      "dst": "lead_in",
+      "kind": "control",
+      "points": [
+        [
+          3510,
+          1039
+        ],
+        [
+          3510,
+          1690
+        ],
+        [
+          1178,
+          1690
+        ],
+        [
+          1178,
+          1039
+        ]
+      ],
+      "action": "退修回原单   ·   原写手修受影响的部分，再送同版复验",
+      "when": ""
+    }
+  ],
+  "hubs": {
+    "e_dispatch": "C0",
+    "r_dispatch": "C0"
+  },
+  "policies": [
+    [
+      "light",
+      "轻量单线",
+      "同一交付，步骤紧密",
+      "沿用一条获准执行线，连续做完相容工序。",
+      "不为每一步新开对话。",
+      "工作集中在同一文件时，保留原写手。",
+      "缺少外部输入，只等相应核验。",
+      "自检结果交还原总控。",
+      "进入 E07 时仍须由非作者独审。"
+    ],
+    [
+      "eng study",
+      "普通并行",
+      "有独立产物或可验证假设",
+      "按独立写入范围分线，可先做草图、替身和夹具。",
+      "有现成接口或方案时，可省去子规划线。",
+      "接口或判据会影响多支时，单独交给子规划线。",
+      "各支可先做获准部分，正式合入前核同版。",
+      "指定一名集成写手，汇齐同版证据。",
+      "失配只退相关分支，先行稿不计完成。"
+    ],
+    [
+      "audit",
+      "需独审的大任务",
+      "有重要交付或研究结论",
+      "项目总控保留原对话，按需增加规划与执行线。",
+      "提前留出独审人，不让作者替自己签核。",
+      "独立复现与反证可由同一独审线承担。",
+      "同一作者即使换个对话，也不能独审。",
+      "独审结论回 C0，未过就原线修复再验。",
+      "通过后按既有权限交付，不自动发布。"
+    ]
+  ],
+  "recovery": [
+    [
+      "先找原线",
+      "同一事项续原线。新任务优先复用机主",
+      "已指定、空闲且获准的备用线。"
+    ],
+    [
+      "确需分开再新建",
+      "独立写入、并行收益或隔离需求明确时再开。",
+      "资源紧就分批，避免重复派工。"
+    ],
+    [
+      "交接带原任务",
+      "绑定项目、目标、任务、轮次与版本。",
+      "写清负责人、产物、证据和下一次核对条件。"
+    ],
+    [
+      "恢复先读回",
+      "找回角色、写手、在途、证据和遗留。",
+      "按当前授权续做，结果不明先对账。"
+    ]
+  ],
+  "binding": [
+    "project",
+    "target",
+    "task",
+    "round",
+    "version"
+  ],
+  "checkpoint": [
+    "role",
+    "owner",
+    "in_flight",
+    "evidence",
+    "pending"
+  ]
+}

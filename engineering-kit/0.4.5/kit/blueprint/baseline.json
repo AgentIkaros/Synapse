@@ -1,0 +1,27 @@
+{
+  "approved": false,
+  "samples": {
+    "36259bdce0165226fbbb9d738c16b08df45095526f89bfcd8205984bbb2372fe": {
+      "desktop-dark.svg": "f8b5ce9d5e424353e77840087638aba2cdcd5ddd78862a19200b12e9f54136c1",
+      "desktop-light.svg": "6f7e077c6896a3b877283abf99cd934f73789c8bfcfd8de0bb76e632575d439d",
+      "mobile-dark.svg": "fc98a1b40efa3cb1959aaffde9c7e1ad4fad4d19f5026f5975fa14f118a63afb",
+      "mobile-light.svg": "381529f183d05420f5187129bbc78761aaa60a92b4d43b40107b7e144550fb3a"
+    },
+    "aaaab50b7c076536e0c48723b25e9f6ec0fc191376956f62bfafc3ff58d52121": {
+      "desktop-dark.svg": "55dce2719094e2f37701e9feb5c3a718dfb79f1c26df541ed19f59f1dfaa9f51",
+      "desktop-light.svg": "fca5d0477a271e362a26651016bb8d718ecce7593a531644fd0090be37020efd",
+      "mobile-dark.svg": "6f61882752f31f77f581b3f4a50fb74c05d3e107389c1d6578405beee7b1bfa7",
+      "mobile-light.svg": "4c4739ae8a35bdc327dbc273ec00201e3b40835000be8795df9372b295a38a25"
+    }
+  },
+  "source": {
+    "__init__.py": "5f4833c1da3d60b69861dbf7e60fa88199bdb4ec1b785daa0c5387e4aa309384",
+    "authority.py": "2d9fbc3f742554aaf0950313c9375e9d59a14e88bac4f78be68e25895cf84272",
+    "entry.py": "5ad8941a3a50e8a1f57fc0d4ca7e0b60b9bf5bda6458ef88f4841ce08c8cf53e",
+    "graph.py": "02c8171da73426ce30fa76fd84f5080f6cafd85789899a02951b6a5b70ac1879",
+    "layout.json": "87927f22ee6e6f5d9b951eaef22089b4dd0d9ff639aac62d6eb971fd74175d36",
+    "profiles.json": "f2ac3cd111af4d59cf84a760b1eeea227d4071177e8d3218ef5450852f9ea108",
+    "render.py": "7d21e5776a5e2091658fe1fb230e811ee13ea407b6bc4ec9cb399efb6e819e82"
+  },
+  "version": "paper-1"
+}

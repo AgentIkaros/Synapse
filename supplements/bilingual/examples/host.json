@@ -1,0 +1,56 @@
+{
+  "request": {
+    "task": "check-catalog",
+    "role": "execute",
+    "actor": "worker",
+    "author": "writer",
+    "data": "synthetic",
+    "tools": [],
+    "mode": "offline",
+    "risk": "low",
+    "difficulty": "simple",
+    "profile": "local",
+    "model": "generic",
+    "effort": "medium"
+  },
+  "grant": {
+    "task": "check-catalog",
+    "role": "execute",
+    "actor": "worker",
+    "author": "writer",
+    "data": "synthetic",
+    "tools": [],
+    "mode": "offline",
+    "risk": "low",
+    "difficulty": "simple",
+    "profile": "local",
+    "model": "generic",
+    "effort": "medium",
+    "approved": true,
+    "expires_at": 2000
+  },
+  "capabilities": [
+    {
+      "harness": "local",
+      "model": "generic",
+      "version": "1",
+      "effort": "medium",
+      "available": true,
+      "observed_at": 900,
+      "expires_at": 2000,
+      "no_paid": true,
+      "quota": [
+        {
+          "bucket": "local-demo",
+          "remaining_pct": 100,
+          "reset_at": 2000
+        }
+      ],
+      "tools": [],
+      "modes": [
+        "offline"
+      ]
+    }
+  ],
+  "now": 1000
+}

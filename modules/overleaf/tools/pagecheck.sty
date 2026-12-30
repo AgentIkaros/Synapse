@@ -1,0 +1,14 @@
+% Local page range metadata for shared_doc.py. Compile twice.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{pagecheck}[2026/12/30 Page range metadata]
+\providecommand{\pagecheckfill}[3]{}
+\newcommand{\pc@range}[1]{%
+  \par
+  \label{pagecheck-#1}%
+  \protected@write\@auxout{}{%
+    \string\pagecheckfill{#1}{\the\pagetotal}{\the\pagegoal}%
+  }%
+}
+\newcommand{\bodystart}{\pc@range{start}}
+\newcommand{\bodyend}{\pc@range{end}}
+\endinput

@@ -1,0 +1,25 @@
+{
+  "schema": "profile-catalog/1",
+  "architecture": {
+    "tool": "work-map-local/1",
+    "language": "paper-1",
+    "edition": "0.3.0",
+    "selection": "experiment",
+    "modes": [
+      "light",
+      "dark"
+    ],
+    "layouts": [
+      "desktop",
+      "mobile"
+    ],
+    "approved_design": null
+  },
+  "scholar": {
+    "tool": "relation-atlas/1.0",
+    "approved_design": "relation-atlas/1.0",
+    "selection": "selected",
+    "reference": "atlas/view.html",
+    "inherit": false
+  }
+}

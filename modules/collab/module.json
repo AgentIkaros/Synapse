@@ -1,0 +1,25 @@
+{
+  "name": "collab",
+  "version": "1.1.0",
+  "summary": "多人协作和云端共享区：正式表述上云、原话只存本机",
+  "files": [
+    "RULES.md",
+    "tools/setup.py",
+    "collab-area/README.md"
+  ],
+  "setup": "tools/setup.py",
+  "required": [
+    "member"
+  ],
+  "config": {
+    "dir": "collab",
+    "private_dir": "knowledge/_private",
+    "member": "",
+    "allow_marker": "cloudsafe:ok",
+    "extra_path_patterns": []
+  },
+  "requires": [
+    "kb"
+  ],
+  "root": true
+}

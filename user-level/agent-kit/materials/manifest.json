@@ -1,0 +1,54 @@
+{
+  "schema": "synapse-material-catalog/1",
+  "automatic_host_binding": false,
+  "materials": [
+    {
+      "id": "coordinator",
+      "target": "host",
+      "kind": "role",
+      "path": "materials/roles/coordinator.md"
+    },
+    {
+      "id": "worker",
+      "target": "host",
+      "kind": "role",
+      "path": "materials/roles/worker.md"
+    },
+    {
+      "id": "worker-line",
+      "target": "host",
+      "kind": "role",
+      "path": "materials/roles/worker-line.md"
+    },
+    {
+      "id": "reviewer",
+      "target": "host",
+      "kind": "role",
+      "path": "materials/roles/reviewer.md"
+    },
+    {
+      "id": "dispatch-gate",
+      "target": "host",
+      "kind": "guide",
+      "path": "materials/guides/dispatch-gate.md"
+    },
+    {
+      "id": "codex-AGENTS-snippet",
+      "target": "codex",
+      "kind": "reference",
+      "path": "codex/AGENTS-snippet.md"
+    },
+    {
+      "id": "codex-TASK_template",
+      "target": "codex",
+      "kind": "reference",
+      "path": "codex/TASK_template.md"
+    },
+    {
+      "id": "dsh-TASK_template",
+      "target": "dsh",
+      "kind": "reference",
+      "path": "dsh/TASK_template.md"
+    }
+  ]
+}
