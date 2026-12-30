@@ -36,6 +36,8 @@ Already downloaded the kit? Replace the URL with the extracted folder containing
 
 默认生成离线总览，在本机后台更新获准的内容。总控也会记下您明确拍板的非私密决定及给出的理由。这些都可以关闭。您也可以随时说“这条别记”。启用总览后，总控会发来“打开项目总览”的链接，并说明后台更新是否在运行。重新打开同一链接，就能看最近更新的结果。
 
+**第一次用 Git？** 一句话配置默认不建仓。Git 会记录您提交的版本，方便对照改动、找回旧版。只在本机建仓不会上传文件，也不能代替备份。您可以问总控：“请帮我看看要不要在新工作区用 Git，先告诉我会保存哪些文件。”
+
 手动下载前先检查可用空间。请在 GitHub Releases 核对目标版本，下载对应的 ZIP 附件并解压到项目之外。
 
 Synapse 是我们做研究和开发时给自己临时搭的一套 Swarm 协作工具。简单问题由总控直接答。需要分工且工具支持时，总控安排子智能体协作，汇总进度和冲突，把需要您决定的事尽量一次问完，再由非作者独立复核，向您汇报结果。您也可以直接找专项智能体。Synapse 不保证自动转接或永久记住所有事。按我们自己的标准，它还不够成熟，很多地方都需要再打磨。分工和复核可能比单聊多花不少额度。**Use at your own risk.**
@@ -52,6 +54,8 @@ Synapse 是我们做研究和开发时给自己临时搭的一套 Swarm 协作�
 The agent reviews authorized files read-only and explains its choices, what can wait, costs and where it will read and write. You can change the plan or decline. Only after you approve should it create a sibling folder, install the selected modules, build the knowledge base, verify retrieval and show you how to use it. The original project stays read-only.
 
 The default plan includes an offline overview and local background updates. The coordinator also records explicit, non-private project decisions and reasons you give. You can decline any of these or say “Don’t record this one.” With the overview enabled, your coordinator should send you its link and report whether monitoring is running. Reopen that link to see the latest successful update within the approved scope.
+
+**New to Git?** One-line setup does not create a Git repository by default. Git records the versions you commit so you can compare changes and recover earlier versions. Creating a local repository does not upload files or replace a backup. Ask your coordinator, “Would Git help in this new workspace? Before you do anything, tell me which files you would include.”
 
 For a manual download, check free space first. Choose the published version you want from GitHub Releases and extract it outside your project.
 
