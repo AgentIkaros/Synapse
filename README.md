@@ -28,6 +28,15 @@ Already downloaded the kit? Replace the URL with the extracted folder containing
 
 [许可第 10 条 / License §10](LICENSE)
 
+## 系统架构 / System architecture
+
+[![Synapse v0.4.5 从项目配置、工程与科研分工到独立审查和交付 / Project setup, engineering and research workflows, independent review and delivery](docs/figures/synapse-system-medium.png)](docs/figures/synapse-system.png)
+
+[高清 PNG（8320 × 6200） / Full-resolution PNG](docs/figures/synapse-system.png) · [矢量 SVG / Vector SVG](docs/figures/synapse-system.svg)
+
+您可以先看上方的项目配置与分工，再沿中间的工程或科研流程往下读。  
+Start with setup and coordination at the top, then follow the engineering or research workflow in the middle.
+
 **不用填参数，也不用自己跑命令。** 页首显示这份套件的版本号。查最新正式版需先获准联网。查不到时，智能体应先询问您是否愿意改用本地版。只想离线使用已下载的套件，可以直接说“使用这个本地版本”。
 
 **日常只找一位项目总控。** 认准已确认负责这个项目的那条对话，以后回到那里问“现在做到哪了？还有什么需要我决定？”不用开多个窗口、转消息或挨个催。换对话时，打开配置好的新目录，说“接任这个项目的总控，读 `docs/START-HERE.md`，核对进度，告诉我下一步。”
